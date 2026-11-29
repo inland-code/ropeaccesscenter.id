@@ -11,7 +11,7 @@ import { imageFor } from '@/lib/media';
 import { relatedForPost } from '@/lib/related';
 import { categoryLabel } from '@/lib/labels';
 import { ogPath } from '@/lib/og';
-import { absoluteUrl, breadcrumbSchema, faqSchema, ORG_ID } from '@/lib/seo';
+import { absoluteUrl, breadcrumbSchema, faqSchema, ORG_ID, WEBSITE_ID } from '@/lib/seo';
 import { t } from '@/i18n/ui';
 
 type PostRoute = Extract<Route, { kind: 'post' }>;
@@ -50,6 +50,8 @@ const jsonLd: object[] = [
     author: { '@type': 'Organization', name: data.author, url: absoluteUrl('/') },
     articleSection: categoryLabel[data.category]?.[locale] ?? data.category,
     publisher: { '@id': ORG_ID },
+    isPartOf: { '@id': WEBSITE_ID },
+    wordCount: (route.entry.body ?? '').split(/\s+/).filter(Boolean).length,
     ...(data.sources.length
       ? {
           citation: data.sources.map((c) => ({
