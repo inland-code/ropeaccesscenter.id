@@ -9,3 +9,5 @@ dist/
 *.log
 .DS_Store
 wrangler.localtest.jsonc
+scripts/illustrations/out/
+__pycache__/
