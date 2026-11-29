@@ -1,44 +1,1304 @@
 [
   {
-    "id": "contoh-tkpk-1",
-    "course": "course-tkpk-1",
-    "startDate": "2027-01-11",
-    "endDate": "2027-01-16",
+    "id": "2027-01-18-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-01-18",
+    "endDate": "2027-01-20",
     "location": {
-      "id": "Tempat pelatihan RAC, Tangerang Selatan",
-      "en": "RAC training site, South Tangerang"
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
     },
-    "seatsTotal": 12,
-    "seatsLeft": 12,
+    "seatsTotal": 0,
+    "seatsLeft": 0,
     "status": "open",
-    "published": false
+    "published": true
   },
   {
-    "id": "contoh-tkbt-1",
+    "id": "2027-01-18-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-01-18",
+    "endDate": "2027-01-25",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-01-18-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-01-18",
+    "endDate": "2027-01-25",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-01-22-tkbt-1",
     "course": "course-tkbt-1",
-    "startDate": "2027-01-25",
-    "endDate": "2027-01-28",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-22",
     "location": {
-      "id": "Tempat pelatihan RAC, Tangerang Selatan",
-      "en": "RAC training site, South Tangerang"
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
     },
-    "seatsTotal": 12,
-    "seatsLeft": 12,
+    "seatsTotal": 0,
+    "seatsLeft": 0,
     "status": "open",
-    "published": false
+    "published": true
   },
   {
-    "id": "contoh-tkpk-2",
+    "id": "2027-01-25-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-01-25",
+    "endDate": "2027-01-29",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-01-29-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-29",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-02-08-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-02-08",
+    "endDate": "2027-02-10",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-02-08-tkpk-2",
     "course": "course-tkpk-2",
     "startDate": "2027-02-08",
-    "endDate": "2027-02-13",
+    "endDate": "2027-02-15",
     "location": {
-      "id": "Tempat pelatihan RAC, Tangerang Selatan",
-      "en": "RAC training site, South Tangerang"
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
     },
-    "seatsTotal": 12,
-    "seatsLeft": 12,
+    "seatsTotal": 0,
+    "seatsLeft": 0,
     "status": "open",
-    "published": false
+    "published": true
+  },
+  {
+    "id": "2027-02-08-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-02-08",
+    "endDate": "2027-02-15",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-02-12-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-02-12",
+    "endDate": "2027-02-12",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-02-19-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-02-19",
+    "endDate": "2027-02-19",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-02-22-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-02-22",
+    "endDate": "2027-02-26",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-02-26-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-03-05-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-03-05",
+    "endDate": "2027-03-05",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-03-19-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-03-19",
+    "endDate": "2027-03-19",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-03-22-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-03-22",
+    "endDate": "2027-03-24",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-03-22-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-03-22",
+    "endDate": "2027-03-30",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-03-22-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-03-22",
+    "endDate": "2027-03-31",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-03-22-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-03-22",
+    "endDate": "2027-03-31",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-04-02-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-04-02",
+    "endDate": "2027-04-02",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-04-09-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-04-09",
+    "endDate": "2027-04-09",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-04-12-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-04-12",
+    "endDate": "2027-04-16",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-04-16-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-04-16",
+    "endDate": "2027-04-16",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-04-19-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-04-19",
+    "endDate": "2027-04-21",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-04-19-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-04-19",
+    "endDate": "2027-04-26",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-04-19-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-04-19",
+    "endDate": "2027-04-26",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-04-23-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-04-23",
+    "endDate": "2027-04-23",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-04-30-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-04-30",
+    "endDate": "2027-04-30",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-05-07-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-05-07",
+    "endDate": "2027-05-07",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-05-10-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-05-10",
+    "endDate": "2027-05-12",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-05-14-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-05-14",
+    "endDate": "2027-05-14",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-05-21-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-05-21",
+    "endDate": "2027-05-21",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-05-24-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-05-24",
+    "endDate": "2027-05-28",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-05-24-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-05-24",
+    "endDate": "2027-05-31",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-05-24-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-05-24",
+    "endDate": "2027-05-31",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-05-28-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-05-28",
+    "endDate": "2027-05-28",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-06-04-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-06-04",
+    "endDate": "2027-06-04",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-06-11-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-06-11",
+    "endDate": "2027-06-11",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-06-14-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-06-14",
+    "endDate": "2027-06-16",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-06-14-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-06-14",
+    "endDate": "2027-06-21",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-06-14-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-06-14",
+    "endDate": "2027-06-21",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-06-18-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-06-18",
+    "endDate": "2027-06-18",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-06-21-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-06-21",
+    "endDate": "2027-06-25",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-06-25-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-06-25",
+    "endDate": "2027-06-25",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-07-02-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-07-02",
+    "endDate": "2027-07-02",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-07-05-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-07-05",
+    "endDate": "2027-07-07",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-07-05-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-07-05",
+    "endDate": "2027-07-12",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-07-05-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-07-05",
+    "endDate": "2027-07-12",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-07-09-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-07-09",
+    "endDate": "2027-07-09",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-07-16-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-07-16",
+    "endDate": "2027-07-16",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-07-19-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-07-19",
+    "endDate": "2027-07-23",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-07-23-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-07-23",
+    "endDate": "2027-07-23",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-07-30-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-07-30",
+    "endDate": "2027-07-30",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-08-06-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-08-06",
+    "endDate": "2027-08-06",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-08-09-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-08-09",
+    "endDate": "2027-08-11",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-08-09-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-08-09",
+    "endDate": "2027-08-16",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-08-09-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-08-09",
+    "endDate": "2027-08-16",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-08-13-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-08-13",
+    "endDate": "2027-08-13",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-08-20-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-08-20",
+    "endDate": "2027-08-20",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-08-23-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-08-23",
+    "endDate": "2027-08-27",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-08-27-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-08-27",
+    "endDate": "2027-08-27",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-09-03-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-09-03",
+    "endDate": "2027-09-03",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-09-06-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-09-06",
+    "endDate": "2027-09-13",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-09-06-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-09-06",
+    "endDate": "2027-09-13",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-09-10-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-09-10",
+    "endDate": "2027-09-10",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-09-13-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-09-13",
+    "endDate": "2027-09-15",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-09-17-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-09-17",
+    "endDate": "2027-09-17",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-09-20-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-09-20",
+    "endDate": "2027-09-24",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-09-24-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-09-24",
+    "endDate": "2027-09-24",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-10-01-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-10-01",
+    "endDate": "2027-10-01",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-10-04-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-10-04",
+    "endDate": "2027-10-11",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-10-04-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-10-04",
+    "endDate": "2027-10-11",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-10-08-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-10-08",
+    "endDate": "2027-10-08",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-10-11-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-10-11",
+    "endDate": "2027-10-15",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-10-15-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-10-15",
+    "endDate": "2027-10-15",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-10-18-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-10-18",
+    "endDate": "2027-10-20",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-10-22-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-10-22",
+    "endDate": "2027-10-22",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-10-29-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-10-29",
+    "endDate": "2027-10-29",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-11-01-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-11-01",
+    "endDate": "2027-11-08",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-11-01-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-11-01",
+    "endDate": "2027-11-08",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-11-05-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-11-05",
+    "endDate": "2027-11-05",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-11-12-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-11-12",
+    "endDate": "2027-11-12",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-11-15-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-11-15",
+    "endDate": "2027-11-19",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-11-19-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-11-19",
+    "endDate": "2027-11-19",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-11-22-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-11-22",
+    "endDate": "2027-11-24",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-11-26-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-11-26",
+    "endDate": "2027-11-26",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-12-03-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-12-03",
+    "endDate": "2027-12-03",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-12-06-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2027-12-06",
+    "endDate": "2027-12-08",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-12-06-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2027-12-06",
+    "endDate": "2027-12-13",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-12-06-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2027-12-06",
+    "endDate": "2027-12-13",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-12-10-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-12-10",
+    "endDate": "2027-12-10",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-12-13-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2027-12-13",
+    "endDate": "2027-12-17",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2027-12-17-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2027-12-17",
+    "endDate": "2027-12-17",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
   }
 ]

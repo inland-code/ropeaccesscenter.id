@@ -234,3 +234,11 @@ RAC adalah brand dari grup Inland, jadi kontak memakai data Inland (2026-11-19):
   Kiriman pertama berisi semua URL. Tabel dibuat otomatis oleh Worker (`migrations/0002_indexnow.sql` untuk catatan).
 - Google tidak memakai IndexNow; Google tetap membaca `sitemap_index.xml`.
 - Cek hasil: Cloudflare → Workers → ropeaccesscenter-id → **Logs** (cari `[indexnow]`), atau Bing Webmaster Tools → IndexNow.
+
+## Jadwal kelas 2027 (2026-11-29)
+
+- ✅ `src/content/data/schedule.json`: 93 kelas 2027 bersama mitra pelatihan (Jabodetabek). TKPK 1–3 dan TKBT 2 sekali
+  sebulan; TKBT 1 setiap Jumat (45 kelas). Status "Dibuka" tanpa angka kuota (`seatsTotal: 0`). Contoh kelas lama dihapus.
+- Kelas yang sudah selesai otomatis disembunyikan saat build. Karena build hanya terjadi saat ada perubahan,
+  jalankan ulang build (Cloudflare → Deployments → Retry) bila lama tidak ada perubahan agar kelas lewat ikut hilang.
+- Perubahan tanggal/status bisa dilakukan lewat dashboard → menu **Jadwal**.

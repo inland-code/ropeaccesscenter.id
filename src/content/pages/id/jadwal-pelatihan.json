@@ -26,7 +26,7 @@
       "type": "schedule",
       "eyebrow": "Kalender",
       "title": "Semua kelas terbuka",
-      "intro": "Kelas yang sudah selesai otomatis disembunyikan. Sisa kursi diperbarui oleh tim kami."
+      "intro": "Jadwal 2027 bersama mitra pelatihan kami di Jabodetabek. Kelas yang sudah selesai otomatis disembunyikan; jadwal dapat berubah mengikuti kuota, jadi konfirmasi tanggal lewat WhatsApp."
     },
     {
       "type": "page-cards",
@@ -45,5 +45,5 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-11-29"
 }
