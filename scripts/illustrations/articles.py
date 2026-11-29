@@ -1,0 +1,319 @@
+"""Ilustrasi merek RAC untuk setiap artikel blog.
+
+Pemakaian (dari root repo):
+  python3 scripts/illustrations/articles.py            # semua artikel
+  python3 scripts/illustrations/articles.py slug-a ... # artikel tertentu
+  node scripts/illustrations/render.mjs                # SVG -> src/assets/images/artikel/<slug>.jpg
+
+Artikel baru: tambahkan fungsi yang mengembalikan frame(body, 'LABEL') lalu daftarkan di ARTS dengan slug versi ID.
+Label harus netral bahasa (dipakai versi ID & EN).
+"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from base import *  # noqa: F401,F403
+from textpath import text, width  # noqa: F401
+
+def what_is():
+    b = facade(760, 300, 600, 800, lit={(1, 2), (2, 2), (3, 2), (4, 3), (6, 1)})
+    b += anchor(1000, 250) + anchor(1120, 250)
+    b += rope(1000, 272, 1010, 650) + rope(1120, 272, 1035, 650, RED)
+    b += rope(1010, 650, 1010, 1100, WHITE, 5, '2 16') + rope(1035, 650, 1045, 1100, RED, 5, '2 16')
+    b += tech(1020, 690, 1.25)
+    # badge dua tali
+    b += f'<circle cx="420" cy="640" r="190" fill="{NAVY7}" stroke="{NAVY5}" stroke-width="6"/>'
+    b += rope(360, 500, 360, 780, WHITE, 14) + rope(480, 500, 480, 780, RED, 14)
+    b += f'<circle cx="360" cy="500" r="18" fill="{STEEL3}"/><circle cx="480" cy="500" r="18" fill="{STEEL3}"/>'
+    b += carabiner(420, 700, 0.55, STEEL2, 0)
+    return frame(b, 'ROPE ACCESS')
+
+
+def vs_scaffold():
+    b = scaffold(150, 300, 520, 760, 3, 6, 0.55)
+    b += facade(980, 310, 480, 800, cols=5, rows=9, lit={(2, 1), (5, 3)})
+    b += anchor(1150, 262) + anchor(1260, 262)
+    b += rope(1150, 284, 1150, 700) + rope(1260, 284, 1180, 700, RED)
+    b += tech(1160, 740, 1.15)
+    # bar biaya
+    b += f'<rect x="720" y="560" width="90" height="480" rx="14" fill="{STEEL3}" fill-opacity="0.75"/>'
+    b += f'<rect x="840" y="840" width="90" height="200" rx="14" fill="{RED}"/>'
+    b += f'<path d="M885 610 v150 m-40 -44 l40 44 l40 -44" fill="none" stroke="{RED4}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>'
+    b += text('Rp', 765, 530, 46, STEEL2, 'middle')
+    return frame(b, 'BIAYA · COST')
+
+
+def career():
+    b = ''
+    xs = [(260, 900, 'TKPK 1'), (700, 720, 'TKPK 2'), (1140, 540, 'TKPK 3')]
+    for i, (x, top, lab) in enumerate(xs):
+        b += f'<rect x="{x - 170}" y="{top}" width="340" height="{1100 - top}" rx="18" fill="{NAVY7}" stroke="{NAVY5}" stroke-width="6"/>'
+        b += f'<rect x="{x - 170}" y="{top}" width="340" height="22" rx="11" fill="{RED if i == 2 else NAVY3}"/>'
+    # tali naik dari kiri bawah ke kanan atas
+    b += f'<path d="M160 1060 C 420 980, 520 780, 700 640 S 1020 460, 1300 320" fill="none" stroke="{RED}" stroke-width="12" stroke-linecap="round" stroke-dasharray="4 26"/>'
+    b += f'<path d="M1272 300 l46 14 l-22 42" fill="none" stroke="{RED}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>'
+    b += tech(1140, 420, 0.85)
+    for i, (x, top, lab) in enumerate(xs):
+        b += chip(x, top + 140, lab, WHITE if i < 2 else RED, NAVY9 if i < 2 else WHITE, 44)
+    b += anchor(1140, 250) + rope(1140, 272, 1140, 380)
+    return frame(b, 'KARIER · CAREER')
+
+
+def ppe():
+    b = helmet(470, 560, 1.6)
+    b += carabiner(1000, 520, 1.3, STEEL2, 18) + carabiner(1220, 600, 1.1, STEEL3, -12)
+    # gulungan tali
+    for r in (170, 135, 100, 65):
+        b += f'<ellipse cx="760" cy="880" rx="{r * 1.5}" ry="{r * 0.55}" fill="none" stroke="{WHITE if r % 2 else RED}" stroke-width="16"/>'
+    # kaca pembesar
+    b += f'<circle cx="1180" cy="900" r="110" fill="{NAVY3}" fill-opacity="0.18" stroke="{WHITE}" stroke-width="18"/>'
+    b += rope(1258, 978, 1360, 1080, WHITE, 30)
+    b += check(1130, 900, 1.5)
+    return frame(b, 'APD · PPE')
+
+
+def certification_choice():
+    b = certificate(170, 330, 560, 680, 'TKPK') + certificate(870, 330, 560, 680, 'TKBT', NAVY5)
+    b += f'<circle cx="800" cy="670" r="70" fill="{RED}"/>' + text('?', 800, 700, 90, WHITE, 'middle')
+    return frame(b, 'KEMNAKER RI')
+
+
+def kemnaker_bnsp():
+    b = certificate(160, 330, 560, 680, 'KEMNAKER') + certificate(880, 330, 560, 680, 'BNSP', NAVY5)
+    b += f'<circle cx="800" cy="670" r="74" fill="{WHITE}"/>' + text('VS', 800, 690, 56, RED, 'middle', 2)
+    return frame(b, 'SERTIFIKAT K3')
+
+
+def tkbt():
+    b = tower(560, 240, 480, 860)
+    b += tech(700, 860, 0.8) + tech(905, 470, 0.8, flip=True)
+    b += rope(700, 790, 712, 240, WHITE, 5, '2 14') + rope(905, 400, 880, 240, RED, 5, '2 14')
+    b += chip(330, 860, 'TKBT 1', WHITE, NAVY9, 46) + chip(1250, 480, 'TKBT 2', RED, WHITE, 46)
+    b += rope(470, 840, 610, 840, WHITE, 6, '4 14') + rope(1020, 460, 1110, 460, RED, 6, '4 14')
+    return frame(b, 'TKBT')
+
+
+def rescue():
+    b = facade(150, 230, 520, 880, cols=5, rows=9, lit={(3, 2)})
+    b += anchor(940, 190) + anchor(1060, 190)
+    b += f'<rect x="760" y="160" width="460" height="22" rx="8" fill="{NAVY5}"/>'
+    b += rope(940, 212, 960, 560) + rope(1060, 212, 1000, 560, RED)
+    b += tech(970, 600, 1.0)
+    b += rope(1000, 640, 1010, 760, RED, 7)
+    b += tech(1010, 800, 1.0, helmet=WHITE, flip=True)
+    # palang medis
+    b += f'<circle cx="1330" cy="640" r="120" fill="{RED}"/><rect x="1310" y="580" width="40" height="120" rx="8" fill="{WHITE}"/><rect x="1270" y="620" width="120" height="40" rx="8" fill="{WHITE}"/>'
+    # jam (uji waktu)
+    b += f'<circle cx="1330" cy="930" r="90" fill="none" stroke="{WHITE}" stroke-width="14"/><path d="M1330 930 v-52 m0 52 l40 24" stroke="{WHITE}" stroke-width="12" stroke-linecap="round"/>'
+    return frame(b, 'RESCUE')
+
+
+def audit():
+    # papan klip
+    x, y, w, h = 420, 260, 640, 820
+    b = f'<rect x="{x + 16}" y="{y + 20}" width="{w}" height="{h}" rx="30" fill="{NAVY95}" fill-opacity="0.6"/>'
+    b += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="30" fill="{WHITE}"/>'
+    b += f'<rect x="{x + w / 2 - 120}" y="{y - 40}" width="240" height="90" rx="20" fill="{STEEL3}"/>'
+    for i in range(5):
+        yy = y + 170 + i * 130
+        done = i < 4
+        b += f'<rect x="{x + 60}" y="{yy - 40}" width="64" height="64" rx="12" fill="none" stroke="{NAVY5}" stroke-width="8"/>'
+        if done:
+            b += check(x + 72, yy - 10, 0.9)
+        b += f'<rect x="{x + 160}" y="{yy - 20}" width="{360 - (i % 3) * 60}" height="20" rx="10" fill="{STEEL2}"/>'
+    b += helmet(1260, 900, 0.9)
+    b += f'<circle cx="1250" cy="470" r="110" fill="{RED}"/>' + text('K3', 1250, 500, 84, WHITE, 'middle', 2)
+    return frame(b, 'AUDIT K3')
+
+
+def doc(x, y, w, h, title, rows=6):
+    b = f'<rect x="{x + 16}" y="{y + 20}" width="{w}" height="{h}" rx="22" fill="{NAVY95}" fill-opacity="0.6"/>'
+    b += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="22" fill="{WHITE}"/>'
+    b += f'<path d="M{x + w - 110} {y} h110 v110 Z" fill="{STEEL2}"/>'
+    b += text(title, x + 50, y + 110, 56, NAVY9, track=2)
+    for i in range(rows):
+        b += f'<rect x="{x + 50}" y="{y + 170 + i * 52}" width="{w - 120 - (i % 3) * 60}" height="14" rx="7" fill="{STEEL2}"/>'
+    return b
+
+
+def permenaker():
+    b = doc(150, 270, 560, 780, '9/2016', 9)
+    b += f'<rect x="150" y="270" width="560" height="22" rx="11" fill="{RED}"/>'
+    labels = ['1', '2', '3', '4', '5']
+    for i, l in enumerate(labels):
+        y = 300 + i * 150
+        b += f'<rect x="830" y="{y}" width="620" height="110" rx="24" fill="{NAVY7}" stroke="{NAVY5}" stroke-width="5"/>'
+        b += f'<circle cx="900" cy="{y + 55}" r="38" fill="{RED}"/>' + text(l, 900, y + 72, 46, WHITE, 'middle')
+        b += f'<rect x="970" y="{y + 40}" width="{380 - (i % 3) * 70}" height="16" rx="8" fill="{STEEL2}"/>'
+        b += f'<rect x="970" y="{y + 68}" width="{220 - (i % 2) * 50}" height="12" rx="6" fill="{NAVY3}"/>'
+        b += check(1380, y + 58, 0.8)
+    return frame(b, 'PERMENAKER')
+
+
+def descender(x, y, s=1.0):
+    return (f'<g transform="translate({x} {y}) scale({s})">'
+            f'<rect x="-60" y="-120" width="120" height="240" rx="50" fill="{STEEL2}"/>'
+            f'<rect x="-36" y="-90" width="72" height="150" rx="30" fill="{NAVY7}"/>'
+            f'<circle cx="0" cy="-40" r="20" fill="{STEEL3}"/><circle cx="0" cy="30" r="20" fill="{STEEL3}"/>'
+            f'<path d="M50 -60 L150 -150" stroke="{RED}" stroke-width="26" stroke-linecap="round"/>'
+            f'<circle cx="0" cy="96" r="14" fill="{NAVY9}"/></g>')
+
+
+def ascender(x, y, s=1.0):
+    return (f'<g transform="translate({x} {y}) scale({s})">'
+            f'<path d="M-40 -130 h80 v170 a40 40 0 0 1 -80 0 Z" fill="{NAVY3}"/>'
+            f'<rect x="-30" y="-120" width="34" height="120" rx="10" fill="{NAVY7}"/>'
+            f'<path d="M40 -60 q90 20 80 140 q-10 80 -90 70" fill="none" stroke="{RED}" stroke-width="30" stroke-linecap="round"/>'
+            f'</g>')
+
+
+def equipment():
+    b = helmet(360, 470, 1.1)
+    b += descender(760, 560, 1.0) + ascender(1100, 560, 1.0)
+    b += carabiner(1380, 560, 0.9, STEEL2, 15)
+    for r in (150, 115, 80):
+        b += f'<ellipse cx="470" cy="900" rx="{r * 1.5}" ry="{r * 0.5}" fill="none" stroke="{WHITE if r != 115 else RED}" stroke-width="16"/>'
+    # harness sederhana
+    b += f'<g transform="translate(1050 930)"><path d="M-160 -90 Q0 40 160 -90" fill="none" stroke="{RED}" stroke-width="26" stroke-linecap="round"/>'
+    b += f'<path d="M-150 -60 Q-180 60 -90 110 M150 -60 Q180 60 90 110" fill="none" stroke="{RED7}" stroke-width="22" stroke-linecap="round"/>'
+    b += f'<circle cx="0" cy="-30" r="26" fill="none" stroke="{STEEL2}" stroke-width="10"/></g>'
+    return frame(b, 'GEAR')
+
+
+def harness_fig():
+    # torso siluet dengan harness
+    cx = 760
+    b = f'<circle cx="{cx}" cy="300" r="80" fill="{NAVY5}"/>'
+    b += f'<path d="M{cx - 190} 1100 L{cx - 170} 470 Q{cx} 380 {cx + 170} 470 L{cx + 190} 1100 Z" fill="{NAVY5}"/>'
+    b += f'<path d="M{cx - 120} 430 L{cx - 60} 760 M{cx + 120} 430 L{cx + 60} 760" stroke="{RED}" stroke-width="34" stroke-linecap="round"/>'
+    b += f'<rect x="{cx - 150}" y="600" width="300" height="36" rx="18" fill="{RED}"/>'
+    b += f'<path d="M{cx - 60} 760 Q{cx - 160} 900 {cx - 120} 1060 M{cx + 60} 760 Q{cx + 160} 900 {cx + 120} 1060" fill="none" stroke="{RED}" stroke-width="34" stroke-linecap="round"/>'
+    b += f'<rect x="{cx - 170}" y="860" width="340" height="36" rx="18" fill="{RED7}"/>'
+    b += f'<circle cx="{cx}" cy="618" r="30" fill="none" stroke="{STEEL2}" stroke-width="12"/>'
+    b += f'<circle cx="{cx}" cy="760" r="34" fill="none" stroke="{STEEL2}" stroke-width="12"/>'
+    b += chip(1200, 640, 'A', WHITE, NAVY9, 60) + rope(1150, 620, cx + 40, 620, WHITE, 6, '4 14')
+    b += f'<circle cx="1260" cy="900" r="100" fill="{RED}"/>' + check(1210, 910, 1.6, WHITE)
+    return frame(b, 'HARNESS')
+
+
+def salary():
+    b = ''
+    for i, h in enumerate([280, 420, 600]):
+        x = 380 + i * 300
+        b += f'<rect x="{x}" y="{1060 - h}" width="200" height="{h}" rx="20" fill="{RED if i == 2 else NAVY5}"/>'
+        b += text(f'TKPK {i + 1}', x + 100, 1040 - h - 30, 44, WHITE, 'middle', 2)
+    b += f'<path d="M330 900 L700 740 L980 620 L1300 380" fill="none" stroke="{WHITE}" stroke-width="12" stroke-linecap="round" stroke-dasharray="4 24"/>'
+    b += f'<path d="M1262 368 l50 6 l-14 48" fill="none" stroke="{WHITE}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>'
+    b += f'<circle cx="1330" cy="760" r="120" fill="{WHITE}"/>' + text('Rp', 1330, 790, 84, RED, 'middle')
+    return frame(b, 'GAJI · SALARY')
+
+
+def irata():
+    b = certificate(160, 330, 560, 680, 'IRATA', NAVY5) + certificate(880, 330, 560, 680, 'TKPK')
+    # globe pada IRATA
+    b += f'<circle cx="420" cy="760" r="0" fill="none"/>'
+    b += f'<circle cx="800" cy="670" r="74" fill="{WHITE}"/>' + text('VS', 800, 690, 56, RED, 'middle', 2)
+    return frame(b, 'INTERNATIONAL · KEMNAKER')
+
+
+def gondola():
+    b = facade(560, 300, 480, 800, cols=5, rows=9, lit={(2, 1), (4, 3)})
+    # gondola kiri
+    b += f'<rect x="300" y="250" width="320" height="40" rx="10" fill="{STEEL3}"/>'
+    b += rope(340, 290, 340, 620, STEEL2, 6) + rope(520, 290, 520, 620, STEEL2, 6)
+    b += f'<rect x="300" y="620" width="260" height="110" rx="10" fill="{STEEL3}"/><rect x="300" y="620" width="260" height="20" fill="{STEEL2}"/>'
+    b += f'<circle cx="380" cy="590" r="22" fill="#f1c7a5"/><path d="M354 586 a26 26 0 0 1 52 0 Z" fill="{WHITE}"/>'
+    # rope access kanan
+    b += anchor(940, 262) + anchor(1010, 262)
+    b += rope(940, 284, 1060, 640) + rope(1010, 284, 1080, 640, RED)
+    b += tech(1075, 690, 0.9)
+    b += f'<circle cx="1330" cy="560" r="80" fill="{RED}"/>' + text('VS', 1330, 580, 54, WHITE, 'middle', 2)
+    return frame(b, 'GONDOLA · ROPE')
+
+
+def anchors():
+    b = f'<rect x="100" y="620" width="1400" height="480" fill="{NAVY7}"/><rect x="100" y="590" width="1400" height="40" fill="{NAVY5}"/>'
+    for i in range(6):
+        b += f'<rect x="{150 + i * 230}" y="700" width="190" height="120" fill="{NAVY3}" fill-opacity="0.15"/>'
+    # dua angkur
+    for x, col in ((560, WHITE), (1040, RED)):
+        b += f'<rect x="{x - 60}" y="560" width="120" height="40" rx="8" fill="{STEEL3}"/>'
+        b += f'<circle cx="{x}" cy="520" r="44" fill="none" stroke="{STEEL2}" stroke-width="18"/>'
+        b += carabiner(x, 420, 0.5, STEEL2, 0)
+    b += rope(560, 460, 760, 1100, WHITE, 9) + rope(1040, 460, 840, 1100, RED, 9)
+    b += chip(800, 330, '12 kN', RED, WHITE, 48)
+    return frame(b, 'ANCHOR')
+
+
+def training_choice():
+    b = tower(150, 300, 420, 800)
+    x, y, w, h = 760, 270, 640, 800
+    b += f'<rect x="{x + 16}" y="{y + 20}" width="{w}" height="{h}" rx="30" fill="{NAVY95}" fill-opacity="0.6"/>'
+    b += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="30" fill="{WHITE}"/>'
+    for i in range(7):
+        yy = y + 110 + i * 100
+        b += f'<rect x="{x + 50}" y="{yy - 36}" width="56" height="56" rx="12" fill="none" stroke="{NAVY5}" stroke-width="7"/>'
+        b += check(x + 60, yy - 10, 0.8)
+        b += f'<rect x="{x + 140}" y="{yy - 18}" width="{380 - (i % 3) * 70}" height="18" rx="9" fill="{STEEL2}"/>'
+    return frame(b, 'PJK3 · KEMNAKER')
+
+
+def fall_systems():
+    b = ''
+    titles = ['RESTRAINT', 'POSITIONING', 'ARREST']
+    for i, t in enumerate(titles):
+        x = 160 + i * 440
+        b += f'<rect x="{x}" y="320" width="400" height="760" rx="26" fill="{NAVY7}" stroke="{NAVY5}" stroke-width="6"/>'
+        b += text(t, x + 200, 400, 40 if len(t) < 10 else 34, WHITE, 'middle', 2)
+    # 1 restraint: atap + tepi, orang ditahan
+    x = 160
+    b += f'<rect x="{x + 20}" y="760" width="300" height="24" fill="{STEEL3}"/>'
+    b += f'<path d="M{x + 320} 784 v260" stroke="{RED}" stroke-width="8" stroke-dasharray="6 14"/>'
+    b += f'<circle cx="{x + 60}" cy="740" r="18" fill="{STEEL2}"/>' + rope(x + 60, 740, x + 200, 640, WHITE, 6)
+    b += tech(x + 210, 560, 0.55)
+    b += f'<rect x="{x + 260}" y="700" width="10" height="60" fill="{RED}"/>'
+    # 2 positioning: tiang + lanyard
+    x = 600
+    b += f'<rect x="{x + 230}" y="460" width="40" height="600" fill="{STEEL3}"/>'
+    b += tech(x + 160, 700, 0.6)
+    b += f'<path d="M{x + 160} 690 Q{x + 270} 640 {x + 250} 720" fill="none" stroke="{RED}" stroke-width="10"/>'
+    # 3 arrest: angkur + lanyard + jarak bebas
+    x = 1040
+    b += anchor(x + 200, 470) + rope(x + 200, 492, x + 200, 640, RED, 8)
+    b += tech(x + 200, 690, 0.6)
+    b += f'<path d="M{x + 330} 520 v460 m-24 -36 l24 36 l24 -36 M{x + 306} 556 l24 -36 l24 36" fill="none" stroke="{WHITE}" stroke-width="8" stroke-linecap="round"/>'
+    b += f'<rect x="{x + 40}" y="1000" width="320" height="16" fill="{STEEL3}"/>'
+    return frame(b, 'FALL PROTECTION')
+
+
+ARTS = {
+    'apa-itu-rope-access': what_is,
+    'inspeksi-tanpa-perancah': vs_scaffold,
+    'karier-akses-tali-indonesia': career,
+    'memeriksa-apd-akses-tali': ppe,
+    'memilih-sertifikasi-akses-tali': certification_choice,
+    'sertifikasi-k3-kemnaker-vs-bnsp': kemnaker_bnsp,
+    'perbedaan-tkbt-1-dan-tkbt-2': tkbt,
+    'rencana-penyelamatan-yang-teruji': rescue,
+    'kesiapan-audit-k3-ketinggian': audit,
+    'permenaker-9-tahun-2016-k3-ketinggian': permenaker,
+    'peralatan-rope-access-dan-fungsinya': equipment,
+    'cara-memakai-full-body-harness': harness_fig,
+    'gaji-teknisi-rope-access': salary,
+    'sertifikat-irata-vs-tkpk-kemnaker': irata,
+    'rope-access-vs-gondola': gondola,
+    'titik-angkur-rope-access': anchors,
+    'cara-memilih-tempat-pelatihan-rope-access': training_choice,
+    'fall-arrest-vs-fall-restraint': fall_systems,
+}
+
+
+if __name__ == '__main__':
+    out = Path(__file__).resolve().parent / 'out'
+    out.mkdir(exist_ok=True)
+    wanted = sys.argv[1:] or list(ARTS)
+    for slug in wanted:
+        if slug not in ARTS:
+            sys.exit(f'Slug tidak dikenal: {slug}. Tambahkan dulu ke ARTS.')
+        (out / f'{slug}.svg').write_text(ARTS[slug]())
+        print(f'out/{slug}.svg')
