@@ -248,3 +248,14 @@ RAC adalah brand dari grup Inland, jadi kontak memakai data Inland (2026-11-19):
 - ✅ 5 artikel baru (ID & EN, total 23 per bahasa) + ilustrasi: suspension trauma · persiapan pelatihan TKPK 1 ·
   rope access untuk industri · simpul dasar rope access · izin kerja di ketinggian. Tautan "Baca juga" ditambahkan
   ke 5 artikel lama terkait (ID & EN).
+
+## Audit SEO & GEO/AI (2026-11-29)
+
+- Sudah baik: robots.txt mengizinkan crawler AI (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, dll.), `llms.txt` +
+  `llms-full.txt` + versi `.md` setiap halaman, canonical & hreflang, meta robots `max-snippet:-1`, OG/Twitter lengkap,
+  JSON-LD (organisasi, Course/CourseInstance, EducationEvent, FAQPage, BlogPosting + citation, Breadcrumb), sitemap, IndexNow,
+  0 halaman yatim, semua gambar punya dimensi (gambar tanpa alt = dekoratif).
+- ✅ Ditambahkan: `contactPoint` di organisasi; BlogPosting `isPartOf`, `wordCount`; `x-default` juga untuk halaman satu bahasa;
+  bagian **Fakta singkat** di `llms.txt` (program, sertifikasi, sejak 2024, jadwal, jasa, jam buka, grup Inland).
+- ⏳ Pemilik: cek Cloudflare → Security → Bots: pastikan **Block AI bots** tidak aktif dan robots.txt tidak dikelola Cloudflare;
+  daftarkan situs di **Bing Webmaster Tools** (impor dari Search Console) karena ChatGPT/Copilot memakai indeks Bing.
