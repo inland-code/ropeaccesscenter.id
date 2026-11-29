@@ -48,3 +48,5 @@ Scaffolding consumes floor space, obstructs escape routes, and reshapes traffic 
 Honesty demands we say this. Scaffolding wins when the work requires very long dwell time at a single point, when a broad working platform is needed for heavy material, or when equipment loads exceed what a suspended technician can manage.
 
 For inspection, [thickness](/en/ndt-inspection-services/) measurement, localised repair, and medium-scale [coating](/en/building-facade-maintenance/) work, rope access wins on all three lines above almost every time.
+
+**Read also:** [industrial rope access](/en/industrial-rope-access-tanks-stacks-towers/)

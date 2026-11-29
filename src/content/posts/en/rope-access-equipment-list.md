@@ -67,3 +67,5 @@ A helmet with chin strap (EN 12492, or EN 397 with chin strap), gloves, safety b
 ## Before you buy
 
 Buy from authorised distributors, keep proof of purchase and serial numbers, and log every item in a [PPE inspection system](/en/rope-access-ppe-inspection/). In our [TKPK Level 1](/en/tkpk-level-1-training/) class, trainees practise with all of this equipment before deciding what to buy.
+
+**Read also:** [basic rope access knots](/en/rope-access-knots/)

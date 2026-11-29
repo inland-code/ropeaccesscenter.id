@@ -67,3 +67,5 @@ Helm dengan tali dagu (EN 12492 atau EN 397 dengan tali dagu), sarung tangan, se
 ## Sebelum membeli
 
 Beli dari distributor resmi, simpan bukti pembelian dan nomor seri, lalu catat setiap alat dalam [sistem pemeriksaan APD](/memeriksa-apd-akses-tali/). Di kelas [TKPK 1](/pelatihan-tkpk-tingkat-1/), peserta berlatih memakai seluruh peralatan ini sebelum memutuskan membeli sendiri.
+
+**Baca juga:** [simpul dasar rope access](/simpul-dasar-rope-access/)
