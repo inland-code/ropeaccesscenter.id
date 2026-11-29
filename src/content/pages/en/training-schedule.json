@@ -26,7 +26,7 @@
       "type": "schedule",
       "eyebrow": "Calendar",
       "title": "All open courses",
-      "intro": "Courses that have finished are hidden automatically. Remaining seats are updated by our team."
+      "intro": "2027 dates with our training partner in Greater Jakarta (Jabodetabek). Finished courses are hidden automatically; dates may change with enrolment, so please confirm via WhatsApp."
     },
     {
       "type": "page-cards",
@@ -45,5 +45,5 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-11-29"
 }
