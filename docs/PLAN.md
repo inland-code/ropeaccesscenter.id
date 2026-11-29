@@ -242,3 +242,9 @@ RAC adalah brand dari grup Inland, jadi kontak memakai data Inland (2026-11-19):
 - Kelas yang sudah selesai otomatis disembunyikan saat build. Karena build hanya terjadi saat ada perubahan,
   jalankan ulang build (Cloudflare → Deployments → Retry) bila lama tidak ada perubahan agar kelas lewat ikut hilang.
 - Perubahan tanggal/status bisa dilakukan lewat dashboard → menu **Jadwal**.
+
+## Artikel tambahan (2026-11-29)
+
+- ✅ 5 artikel baru (ID & EN, total 23 per bahasa) + ilustrasi: suspension trauma · persiapan pelatihan TKPK 1 ·
+  rope access untuk industri · simpul dasar rope access · izin kerja di ketinggian. Tautan "Baca juga" ditambahkan
+  ke 5 artikel lama terkait (ID & EN).

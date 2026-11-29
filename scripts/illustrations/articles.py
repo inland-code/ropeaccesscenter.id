@@ -286,6 +286,91 @@ def fall_systems():
     return frame(b, 'FALL PROTECTION')
 
 
+def suspension():
+    b = f'<rect x="560" y="200" width="700" height="24" rx="8" fill="{NAVY5}"/>'
+    b += anchor(900, 250) + rope(900, 272, 905, 600, RED, 8)
+    b += tech(905, 640, 1.25)
+    b += f'<circle cx="370" cy="560" r="170" fill="none" stroke="{WHITE}" stroke-width="22"/>'
+    b += f'<path d="M370 560 v-110 m0 110 l80 50" stroke="{RED}" stroke-width="18" stroke-linecap="round"/>'
+    b += f'<path d="M1330 760 l110 190 h-220 Z" fill="{RED}"/>' + text('!', 1330, 925, 120, WHITE, 'middle')
+    b += f'<path d="M820 980 q85 40 170 0" fill="none" stroke="{STEEL3}" stroke-width="10" stroke-dasharray="4 18"/>'
+    return frame(b, 'SUSPENSION')
+
+
+def prepare_tkpk1():
+    x, y, w, h = 160, 280, 560, 780
+    b = f'<rect x="{x + 16}" y="{y + 20}" width="{w}" height="{h}" rx="30" fill="{NAVY95}" fill-opacity="0.6"/>'
+    b += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="30" fill="{WHITE}"/>'
+    b += f'<rect x="{x + w / 2 - 110}" y="{y - 40}" width="220" height="86" rx="20" fill="{STEEL3}"/>'
+    for i in range(6):
+        yy = y + 130 + i * 105
+        b += f'<rect x="{x + 50}" y="{yy - 34}" width="56" height="56" rx="12" fill="none" stroke="{NAVY5}" stroke-width="7"/>'
+        if i < 5:
+            b += check(x + 60, yy - 8, 0.8)
+        b += f'<rect x="{x + 140}" y="{yy - 16}" width="{330 - (i % 3) * 60}" height="18" rx="9" fill="{STEEL2}"/>'
+    b += helmet(1080, 520, 1.3)
+    # sepatu safety
+    b += f'<path d="M880 900 h170 v-110 h90 v110 q120 10 150 70 v40 h-410 Z" fill="{NAVY3}"/>'
+    b += f'<rect x="880" y="980" width="410" height="34" rx="12" fill="{RED}"/>'
+    return frame(b, 'TKPK 1')
+
+
+def industrial():
+    # tangki
+    b = f'<rect x="180" y="560" width="620" height="520" fill="{NAVY7}" stroke="{NAVY5}" stroke-width="6"/>'
+    b += f'<path d="M180 560 Q490 430 800 560 Z" fill="{NAVY5}"/>'
+    for i in range(1, 5):
+        b += f'<line x1="180" y1="{560 + i * 104}" x2="800" y2="{560 + i * 104}" stroke="{NAVY3}" stroke-opacity="0.35" stroke-width="4"/>'
+    b += anchor(470, 470) + rope(470, 492, 560, 760) + rope(510, 488, 585, 760, RED)
+    b += tech(575, 800, 0.85)
+    # cerobong
+    b += f'<path d="M1040 1080 L1080 300 h140 L1260 1080 Z" fill="{NAVY7}" stroke="{NAVY5}" stroke-width="6"/>'
+    for yy in (380, 460):
+        b += f'<rect x="1072" y="{yy}" width="156" height="26" fill="{RED}"/>'
+    b += f'<ellipse cx="1180" cy="250" rx="70" ry="36" fill="{STEEL3}" fill-opacity="0.35"/>'
+    b += f'<ellipse cx="1240" cy="200" rx="50" ry="26" fill="{STEEL3}" fill-opacity="0.25"/>'
+    b += f'<circle cx="1390" cy="760" r="90" fill="none" stroke="{WHITE}" stroke-width="16"/>' + rope(1454, 824, 1520, 890, WHITE, 24)
+    return frame(b, 'INDUSTRY')
+
+
+def knots():
+    b = ''
+    # tali vertikal dengan tiga simpul bergaya
+    for x, col in ((420, WHITE), (800, RED), (1180, WHITE)):
+        b += rope(x, 260, x, 1080, col, 14)
+    # figure eight
+    b += f'<path d="M420 430 c120 0 120 160 0 160 c-120 0 -120 160 0 160 c120 0 120 -160 0 -160 c-120 0 -120 -160 0 -160" fill="none" stroke="{WHITE}" stroke-width="22"/>'
+    b += f'<ellipse cx="420" cy="860" rx="60" ry="90" fill="none" stroke="{WHITE}" stroke-width="18"/>'
+    # butterfly
+    b += f'<path d="M800 520 c160 -40 160 220 0 160 c-160 60 -160 -200 0 -160" fill="none" stroke="{RED}" stroke-width="22"/>'
+    b += f'<ellipse cx="800" cy="440" rx="70" ry="80" fill="none" stroke="{RED}" stroke-width="18"/>'
+    # stopper knot di ujung
+    b += f'<rect x="1140" y="900" width="80" height="120" rx="34" fill="{WHITE}"/>'
+    b += f'<path d="M1140 930 h80 M1140 965 h80 M1140 1000 h80" stroke="{NAVY7}" stroke-width="8"/>'
+    b += chip(420, 330, '8', WHITE, NAVY9, 44) + chip(800, 330, 'BUTTERFLY', RED, WHITE, 34) + chip(1180, 330, 'STOPPER', WHITE, NAVY9, 34)
+    return frame(b, 'KNOTS')
+
+
+def permit():
+    x, y, w, h = 200, 260, 640, 820
+    b = f'<rect x="{x + 16}" y="{y + 20}" width="{w}" height="{h}" rx="26" fill="{NAVY95}" fill-opacity="0.6"/>'
+    b += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="26" fill="{WHITE}"/>'
+    b += f'<rect x="{x}" y="{y}" width="{w}" height="24" rx="12" fill="{RED}"/><rect x="{x}" y="{y + 12}" width="{w}" height="12" fill="{RED}"/>'
+    b += text('PERMIT', x + 50, y + 120, 60, NAVY9, track=3)
+    for i in range(5):
+        yy = y + 210 + i * 90
+        b += check(x + 55, yy, 0.75)
+        b += f'<rect x="{x + 130}" y="{yy - 18}" width="{400 - (i % 3) * 70}" height="18" rx="9" fill="{STEEL2}"/>'
+    b += f'<path d="M{x + 60} {y + h - 110} c40 -50 70 30 110 -10 s60 -40 90 10" fill="none" stroke="{NAVY5}" stroke-width="7"/>'
+    b += f'<rect x="{x + 50}" y="{y + h - 80}" width="260" height="6" fill="{NAVY3}"/>'
+    b += f'<rect x="{x + 360}" y="{y + h - 80}" width="230" height="6" fill="{NAVY3}"/>'
+    # angin & helm
+    for i, yy in enumerate((430, 510, 590)):
+        b += f'<path d="M1000 {yy} h{260 - i * 50} q60 0 60 -40 t-60 -40" fill="none" stroke="{WHITE}" stroke-width="14" stroke-linecap="round"/>'
+    b += helmet(1180, 900, 1.0)
+    return frame(b, 'PERMIT')
+
+
 ARTS = {
     'apa-itu-rope-access': what_is,
     'inspeksi-tanpa-perancah': vs_scaffold,
@@ -305,6 +390,11 @@ ARTS = {
     'titik-angkur-rope-access': anchors,
     'cara-memilih-tempat-pelatihan-rope-access': training_choice,
     'fall-arrest-vs-fall-restraint': fall_systems,
+    'suspension-trauma-bahaya-tergantung-di-harness': suspension,
+    'persiapan-ikut-pelatihan-tkpk-1': prepare_tkpk1,
+    'rope-access-industri-tangki-cerobong-menara': industrial,
+    'simpul-dasar-rope-access': knots,
+    'izin-kerja-di-ketinggian': permit,
 }
 
 
