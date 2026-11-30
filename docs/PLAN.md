@@ -261,3 +261,8 @@ RAC adalah brand dari grup Inland, jadi kontak memakai data Inland (2026-11-19):
   bagian **Fakta singkat** di `llms.txt` (program, sertifikasi, sejak 2024, jadwal, jasa, jam buka, grup Inland).
 - ⏳ Pemilik: cek Cloudflare → Security → Bots: pastikan **Block AI bots** tidak aktif dan robots.txt tidak dikelola Cloudflare;
   daftarkan situs di **Bing Webmaster Tools** (impor dari Search Console) karena ChatGPT/Copilot memakai indeks Bing.
+
+## Artikel tambahan (2026-11-30)
+
+- ✅ 5 artikel baru (ID & EN, total 28 per bahasa) + ilustrasi: pelatihan in-house untuk perusahaan · bekerja di ketinggian
+  saat cuaca buruk · perawatan tali rope access · cara memilih vendor rope access · kamus istilah rope access.

@@ -65,3 +65,5 @@ Hampir setiap gedung komersial, pabrik, dan fasilitas industri mewajibkan **izin
 Dalam tim rope access, izin biasanya disiapkan oleh pengawas [TKPK 3](/pelatihan-tkpk-tingkat-3/) bersama penanggung jawab area. Dokumen izin yang tersimpan rapi juga menjadi bukti penting saat [audit K3](/kesiapan-audit-k3-ketinggian/).
 
 Butuh tim yang terbiasa bekerja dengan sistem izin kerja? Lihat [jasa perawatan fasad](/jasa-perawatan-fasad-gedung/) dan [standby rescue](/jasa-standby-rescue/) kami, atau latih tim Anda lewat [jadwal pelatihan](/jadwal-pelatihan/).
+
+**Baca juga:** [bekerja di ketinggian saat cuaca buruk](/bekerja-di-ketinggian-saat-cuaca-buruk/)

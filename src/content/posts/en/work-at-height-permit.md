@@ -65,3 +65,5 @@ Almost every commercial building, plant, and industrial facility requires a **pe
 In a rope access team, the permit is usually prepared by the [TKPK Level 3](/en/tkpk-level-3-training/) supervisor with the area owner. Well-kept permits are also key evidence in an [audit](/en/work-at-height-audit-checklist/).
 
 Need a team used to working under permit systems? See our [facade maintenance](/en/building-facade-maintenance/) and [standby rescue](/en/standby-rescue-services/) services, or train your team via the [training schedule](/en/training-schedule/).
+
+**Read also:** [working at height in bad weather](/en/working-at-height-bad-weather/)
