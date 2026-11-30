@@ -242,6 +242,8 @@ RAC adalah brand dari grup Inland, jadi kontak memakai data Inland (2026-11-19):
 - Kelas yang sudah selesai otomatis disembunyikan saat build. Karena build hanya terjadi saat ada perubahan,
   jalankan ulang build (Cloudflare → Deployments → Retry) bila lama tidak ada perubahan agar kelas lewat ikut hilang.
 - Perubahan tanggal/status bisa dilakukan lewat dashboard → menu **Jadwal**.
+- ✅ (2026-11-30) Ditambah 7 kelas Desember 2026 dari tabel 2026 mitra (TKPK 1 7–11, TKPK 2 & 3 7–14, TKBT 2 14–16,
+  TKBT 1 4/11/18 Des). Versi TKPK 1 8–12 Des tidak dimasukkan (berakhir hari Sabtu, janggal). Total 100 kelas.
 
 ## Artikel tambahan (2026-11-29)
 
