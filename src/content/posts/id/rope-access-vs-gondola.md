@@ -58,3 +58,5 @@ Hitungan biayanya mirip dengan perbandingan [rope access dan perancah](/inspeksi
 Apa pun metodenya, pekerjaan tetap tunduk pada [Permenaker 9 Tahun 2016](/permenaker-9-tahun-2016-k3-ketinggian/): perencanaan, prosedur, peralatan, dan pekerja yang kompeten. Untuk rope access, pastikan teknisi memegang sertifikat TKPK yang berlaku dan ada [rencana penyelamatan](/rencana-penyelamatan-yang-teruji/).
 
 RAC menyediakan [jasa pembersihan kaca dan perawatan fasad](/jasa-perawatan-fasad-gedung/) dengan rope access. Untuk proyek renovasi dan perawatan gedung yang lebih luas, kami bekerja bersama [Inland](https://inland.co.id/jasa-rope-access/), perusahaan induk kami. [Hubungi kami](/kontak/) untuk survei gratis.
+
+**Baca juga:** [cara memilih vendor rope access](/cara-memilih-vendor-rope-access/)

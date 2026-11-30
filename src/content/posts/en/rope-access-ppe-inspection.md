@@ -44,4 +44,4 @@ Paper logbooks get lost. Spreadsheets branch into five versions. What survives i
 
 When the auditor asks, you should not be searching — you should be opening.
 
-**Read also:** [rope access equipment list](/en/rope-access-equipment-list/) · [how to wear a full body harness](/en/how-to-wear-full-body-harness/) · [rope access anchor points](/en/rope-access-anchor-points/)
+**Read also:** [rope access equipment list](/en/rope-access-equipment-list/) · [how to wear a full body harness](/en/how-to-wear-full-body-harness/) · [rope access anchor points](/en/rope-access-anchor-points/) · [rope access rope care](/en/rope-access-rope-care/)

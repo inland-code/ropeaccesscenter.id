@@ -371,6 +371,81 @@ def permit():
     return frame(b, 'PERMIT')
 
 
+def inhouse():
+    # papan tulis + tiga peserta
+    b = f'<rect x="180" y="300" width="760" height="460" rx="20" fill="{NAVY7}" stroke="{NAVY5}" stroke-width="8"/>'
+    b += text('TKPK · TKBT', 240, 410, 64, WHITE, track=3)
+    for i in range(3):
+        b += f'<rect x="240" y="{470 + i * 70}" width="{520 - i * 90}" height="20" rx="10" fill="{STEEL3}"/>'
+    b += check(780, 650, 1.4)
+    for k, x in enumerate((300, 560, 820)):
+        b += f'<circle cx="{x}" cy="880" r="46" fill="#f1c7a5"/>'
+        b += f'<path d="M{x - 52} 880 a52 52 0 0 1 104 0 Z" fill="{RED if k == 1 else WHITE}"/>'
+        b += f'<rect x="{x - 70}" y="940" width="140" height="160" rx="50" fill="{STEEL2}"/>'
+    b += tower(1080, 300, 340, 780)
+    return frame(b, 'IN-HOUSE')
+
+
+def weather():
+    b = facade(160, 420, 460, 680, cols=4, rows=7, lit={(2, 1)})
+    b += anchor(500, 380) + rope(500, 402, 520, 720) + rope(560, 402, 545, 720, RED)
+    b += tech(535, 760, 0.85)
+    # awan
+    b += f'<g fill="{STEEL3}"><circle cx="980" cy="380" r="110"/><circle cx="1120" cy="330" r="140"/><circle cx="1270" cy="390" r="100"/><rect x="900" y="380" width="460" height="110" rx="55"/></g>'
+    b += f'<path d="M1110 500 l-60 150 h70 l-50 160 l140 -200 h-80 l50 -110 Z" fill="{RED}"/>'
+    for x in (940, 1000, 1240, 1300, 1180):
+        b += rope(x, 540, x - 30, 620, WHITE, 8)
+    for i, yy in enumerate((880, 950)):
+        b += f'<path d="M820 {yy} h{360 - i * 80} q60 0 60 -40 t-60 -40" fill="none" stroke="{WHITE}" stroke-width="14" stroke-linecap="round"/>'
+    return frame(b, 'WEATHER')
+
+
+def rope_care():
+    for r, c in ((210, WHITE), (165, RED), (120, WHITE), (75, RED)):
+        pass
+    b = ''
+    for r in (200, 160, 120, 80):
+        b += f'<ellipse cx="560" cy="700" rx="{r * 1.5}" ry="{r * 0.6}" fill="none" stroke="{WHITE if r % 80 else RED}" stroke-width="18"/>'
+    b += f'<circle cx="900" cy="520" r="130" fill="{NAVY3}" fill-opacity="0.18" stroke="{WHITE}" stroke-width="20"/>' + rope(992, 612, 1100, 720, WHITE, 32)
+    b += check(845, 525, 1.6)
+    # ember
+    b += f'<path d="M1150 760 h300 l-40 300 h-220 Z" fill="{NAVY5}"/><rect x="1140" y="740" width="320" height="34" rx="12" fill="{STEEL3}"/>'
+    b += f'<path d="M1170 760 q130 -160 260 0" fill="none" stroke="{STEEL2}" stroke-width="10"/>'
+    for x, y in ((1230, 700), (1300, 670), (1370, 705)):
+        b += f'<circle cx="{x}" cy="{y}" r="18" fill="{WHITE}" fill-opacity="0.8"/>'
+    b += f'<circle cx="1330" cy="380" r="80" fill="{RED}"/>' + text('UV', 1330, 405, 64, WHITE, 'middle', 2)
+    b += rope(1270, 320, 1390, 440, WHITE, 12)
+    return frame(b, 'ROPE CARE')
+
+
+def vendor():
+    b = facade(1040, 300, 380, 800, cols=4, rows=9, lit={(3, 2)})
+    b += anchor(1200, 262) + rope(1200, 284, 1215, 640) + rope(1260, 284, 1240, 640, RED)
+    b += tech(1230, 680, 0.75)
+    # map dokumen
+    b += f'<path d="M160 360 h220 l40 50 h400 v640 h-660 Z" fill="{RED7}"/>'
+    b += f'<rect x="200" y="420" width="560" height="620" rx="16" fill="{WHITE}"/>'
+    for i in range(8):
+        yy = 490 + i * 70
+        b += check(235, yy, 0.6)
+        b += f'<rect x="300" y="{yy - 14}" width="{380 - (i % 3) * 70}" height="16" rx="8" fill="{STEEL2}"/>'
+    b += chip(480, 380, '8', RED, WHITE, 44)
+    return frame(b, 'VENDOR')
+
+
+def glossary():
+    # buku terbuka
+    b = f'<path d="M800 380 C 650 320 360 320 220 360 V 1020 C 360 980 650 980 800 1040 Z" fill="{WHITE}"/>'
+    b += f'<path d="M800 380 C 950 320 1240 320 1380 360 V 1020 C 1240 980 950 980 800 1040 Z" fill="{STEEL2}"/>'
+    b += rope(800, 380, 800, 1040, NAVY5, 8)
+    b += text('A–Z', 510, 520, 110, NAVY9, 'middle', 4)
+    for i in range(4):
+        b += f'<rect x="300" y="{600 + i * 80}" width="{420 - (i % 2) * 90}" height="18" rx="9" fill="{STEEL3}"/>'
+    b += carabiner(960, 640, 0.9, NAVY5, 10) + helmet(1180, 600, 0.75)
+    b += f'<path d="M920 900 q80 -80 160 0 t160 0" fill="none" stroke="{RED}" stroke-width="16"/>'
+    return frame(b, 'GLOSSARY')
+
+
 ARTS = {
     'apa-itu-rope-access': what_is,
     'inspeksi-tanpa-perancah': vs_scaffold,
@@ -395,6 +470,11 @@ ARTS = {
     'rope-access-industri-tangki-cerobong-menara': industrial,
     'simpul-dasar-rope-access': knots,
     'izin-kerja-di-ketinggian': permit,
+    'pelatihan-k3-ketinggian-in-house-perusahaan': inhouse,
+    'bekerja-di-ketinggian-saat-cuaca-buruk': weather,
+    'perawatan-tali-rope-access': rope_care,
+    'cara-memilih-vendor-rope-access': vendor,
+    'istilah-rope-access': glossary,
 }
 
 

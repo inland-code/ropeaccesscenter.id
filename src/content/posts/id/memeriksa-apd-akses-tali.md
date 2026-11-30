@@ -44,4 +44,4 @@ Buku catatan kertas hilang. Berkas lembar kerja bercabang menjadi lima versi. Ya
 
 Ketika auditor bertanya, Anda tidak sedang mencari — Anda sedang membuka.
 
-**Baca juga:** [peralatan rope access dan fungsinya](/peralatan-rope-access-dan-fungsinya/) · [cara memakai full body harness](/cara-memakai-full-body-harness/) · [titik angkur rope access](/titik-angkur-rope-access/)
+**Baca juga:** [peralatan rope access dan fungsinya](/peralatan-rope-access-dan-fungsinya/) · [cara memakai full body harness](/cara-memakai-full-body-harness/) · [titik angkur rope access](/titik-angkur-rope-access/) · [perawatan tali rope access](/perawatan-tali-rope-access/)

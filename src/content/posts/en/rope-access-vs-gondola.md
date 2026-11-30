@@ -58,3 +58,5 @@ The cost logic mirrors [rope access versus scaffolding](/en/rope-access-vs-scaff
 Whatever the method, the work falls under [Regulation 9/2016](/en/permenaker-9-2016-work-at-height/): planning, procedures, equipment, and competent workers. For rope access, make sure technicians hold a valid TKPK certificate and that there is a [rescue plan](/en/tested-rescue-plan/).
 
 RAC provides [window cleaning and facade maintenance](/en/building-facade-maintenance/) by rope access. For wider renovation and building maintenance projects we work with [Inland](https://inland.co.id/en/rope-access-services/), our parent company. [Contact us](/en/contact/) for a free survey.
+
+**Read also:** [choosing a rope access contractor](/en/choosing-a-rope-access-contractor/)
