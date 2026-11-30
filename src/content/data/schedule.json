@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-12-04-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-04",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2026-12-07-tkpk-1",
+    "course": "course-tkpk-1",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-11",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2026-12-07-tkpk-2",
+    "course": "course-tkpk-2",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-14",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2026-12-07-tkpk-3",
+    "course": "course-tkpk-3",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-14",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2026-12-11-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2026-12-14-tkbt-2",
+    "course": "course-tkbt-2",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-16",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
+    "id": "2026-12-18-tkbt-1",
+    "course": "course-tkbt-1",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "location": {
+      "id": "Jabodetabek",
+      "en": "Greater Jakarta (Jabodetabek)"
+    },
+    "seatsTotal": 0,
+    "seatsLeft": 0,
+    "status": "open",
+    "published": true
+  },
+  {
     "id": "2027-01-18-tkbt-2",
     "course": "course-tkbt-2",
     "startDate": "2027-01-18",
