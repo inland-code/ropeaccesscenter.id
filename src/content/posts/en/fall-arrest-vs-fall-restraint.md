@@ -62,3 +62,5 @@ Following the planning principle in [Regulation 9/2016](/en/permenaker-9-2016-wo
 ## Where this is taught
 
 These concepts are the foundation of our [TKBT Level 1](/en/tkbt-level-1-training/) and [TKPK Level 1](/en/tkpk-level-1-training/) classes. To pick the right certificate, read [TKPK or TKBT](/en/choosing-rope-access-certification/).
+
+**Read also:** [ladder safety at work](/en/ladder-safety-at-work/)

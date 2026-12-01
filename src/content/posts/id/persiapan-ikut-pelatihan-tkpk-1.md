@@ -71,3 +71,5 @@ Instruktur akan meminta Anda mengulang gerakan sampai benar — itu bagian dari 
 ## Daftar kelas
 
 Pilih tanggal di [jadwal pelatihan](/jadwal-pelatihan/), lalu daftar lewat tombol WhatsApp. Setelah lulus dan bekerja, langkah berikutnya bisa dibaca di [jenjang karier teknisi akses tali](/karier-akses-tali-indonesia/).
+
+**Baca juga:** [syarat kesehatan pekerja ketinggian](/syarat-kesehatan-pekerja-ketinggian/)

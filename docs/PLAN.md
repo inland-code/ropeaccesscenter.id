@@ -266,3 +266,9 @@ RAC adalah brand dari grup Inland, jadi kontak memakai data Inland (2026-11-19):
 
 - ✅ 5 artikel baru (ID & EN, total 28 per bahasa) + ilustrasi: pelatihan in-house untuk perusahaan · bekerja di ketinggian
   saat cuaca buruk · perawatan tali rope access · cara memilih vendor rope access · kamus istilah rope access.
+
+## Artikel tambahan (2026-12-01)
+
+- ✅ 5 artikel baru (ID & EN, total 33 per bahasa) + ilustrasi: cara cek keaslian sertifikat & lisensi K3 · syarat
+  kesehatan pekerja ketinggian (fit to work) · cara aman bekerja dengan tangga · dasar penyelamatan rekan di tali
+  (pick-off) · tugas & tanggung jawab TKPK 3. Tanpa klaim portal cek online (belum terverifikasi).

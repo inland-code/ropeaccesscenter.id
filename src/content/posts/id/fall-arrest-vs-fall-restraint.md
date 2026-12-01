@@ -62,3 +62,5 @@ Mengikuti prinsip perencanaan dalam [Permenaker 9 Tahun 2016](/permenaker-9-tahu
 ## Di mana ini dipelajari
 
 Konsep ini menjadi dasar kelas [TKBT 1](/pelatihan-tkbt-tingkat-1/) dan [TKPK 1](/pelatihan-tkpk-tingkat-1/). Untuk memilih sertifikasi yang tepat, baca [TKPK atau TKBT](/memilih-sertifikasi-akses-tali/).
+
+**Baca juga:** [cara aman bekerja dengan tangga](/cara-aman-bekerja-dengan-tangga/)
