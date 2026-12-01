@@ -71,3 +71,5 @@ Instructors will ask you to repeat moves until they are right — that is learni
 ## Class dates
 
 Pick a date on the [training schedule](/en/training-schedule/) and enrol via the WhatsApp button. After you qualify and start working, read about the next steps in [the rope access career ladder](/en/rope-access-career-indonesia/).
+
+**Read also:** [fitness to work at height](/en/work-at-height-fitness-requirements/)

@@ -446,6 +446,80 @@ def glossary():
     return frame(b, 'GLOSSARY')
 
 
+def verify_cert():
+    b = certificate(220, 300, 760, 560, 'K3', RED)
+    # kaca pembesar
+    b += f'<circle cx="1120" cy="640" r="190" fill="{NAVY7}" fill-opacity="0.6" stroke="{WHITE}" stroke-width="30"/>'
+    b += f'<line x1="1255" y1="775" x2="1420" y2="940" stroke="{WHITE}" stroke-width="54" stroke-linecap="round"/>'
+    b += check(1120, 640, 1.4)
+    b += chip(600, 960, 'ID · No. · EXP', WHITE, NAVY9, 40)
+    return frame(b, 'VERIFY')
+
+
+def fitness():
+    b = helmet(420, 520, 1.6)
+    # garis detak jantung
+    b += f'<path d="M160 860 H520 L580 760 L650 980 L720 700 L780 860 H1000" fill="none" stroke="{RED}" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>'
+    # papan klip
+    x, y = 1020, 300
+    b += f'<rect x="{x}" y="{y}" width="420" height="600" rx="26" fill="{WHITE}"/>'
+    b += f'<rect x="{x + 130}" y="{y - 34}" width="160" height="70" rx="16" fill="{STEEL3}"/>'
+    for i in range(5):
+        yy = y + 120 + i * 95
+        b += check(x + 60, yy, 0.6)
+        b += f'<rect x="{x + 120}" y="{yy - 10}" width="{240 - (i % 2) * 60}" height="18" rx="9" fill="{STEEL2}"/>'
+    return frame(b, 'FIT TO WORK')
+
+
+def ladder():
+    b = facade(820, 260, 600, 840, cols=5, rows=8)
+    # tangga sandar (sudut ~75 derajat)
+    x0, y0, x1, y1 = 600, 1090, 820, 300
+    for dx in (0, 110):
+        b += f'<line x1="{x0 + dx}" y1="{y0}" x2="{x1 + dx}" y2="{y1}" stroke="{RED}" stroke-width="22" stroke-linecap="round"/>'
+    for i in range(1, 10):
+        t = i / 10
+        xa, ya = x0 + (x1 - x0) * t, y0 + (y1 - y0) * t
+        b += f'<line x1="{xa:.0f}" y1="{ya:.0f}" x2="{xa + 110:.0f}" y2="{ya:.0f}" stroke="{WHITE}" stroke-width="14"/>'
+    # penanda sudut 1:4
+    b += f'<path d="M600 1090 H820 V900" fill="none" stroke="{STEEL3}" stroke-width="6" stroke-dasharray="18 14"/>'
+    b += f'<circle cx="340" cy="700" r="150" fill="{RED}"/>' + text('75°', 340, 735, 96, WHITE, 'middle', 2)
+    b += chip(340, 960, '1 : 4', WHITE, NAVY9, 52)
+    return frame(b, 'LADDER')
+
+
+def pickoff():
+    b = facade(150, 260, 520, 840, cols=5, rows=9)
+    b += f'<rect x="760" y="160" width="520" height="22" rx="8" fill="{NAVY5}"/>'
+    b += anchor(900, 190) + anchor(1000, 190) + anchor(1130, 190) + anchor(1230, 190)
+    # tali korban
+    b += rope(900, 212, 930, 720) + rope(1000, 212, 970, 720, RED)
+    b += tech(950, 760, 0.95, helmet=WHITE)
+    # tali penolong
+    b += rope(1130, 212, 1110, 620) + rope(1230, 212, 1170, 620, RED)
+    b += tech(1140, 660, 0.95, flip=True)
+    b += rope(1140, 700, 960, 790, STEEL2, 8, '16 12')
+    return frame(b, 'PICK-OFF')
+
+
+def supervisor():
+    b = facade(820, 300, 600, 800, cols=5, rows=8)
+    b += anchor(980, 262) + anchor(1260, 262)
+    b += rope(980, 284, 990, 640) + rope(1020, 284, 1010, 640, RED)
+    b += tech(1000, 680, 0.75)
+    b += rope(1260, 284, 1250, 520) + rope(1300, 284, 1280, 520, RED)
+    b += tech(1265, 560, 0.75, helmet=WHITE, flip=True)
+    # papan rencana kerja
+    b += f'<rect x="200" y="380" width="480" height="620" rx="26" fill="{WHITE}"/>'
+    b += f'<rect x="340" y="346" width="200" height="70" rx="16" fill="{STEEL3}"/>'
+    for i in range(5):
+        yy = 500 + i * 95
+        b += check(260, yy, 0.6)
+        b += f'<rect x="320" y="{yy - 10}" width="{300 - (i % 2) * 80}" height="18" rx="9" fill="{STEEL2}"/>'
+    b += chip(440, 1040, 'TKPK 3', RED, WHITE, 44)
+    return frame(b, 'SUPERVISOR')
+
+
 ARTS = {
     'apa-itu-rope-access': what_is,
     'inspeksi-tanpa-perancah': vs_scaffold,
@@ -475,6 +549,11 @@ ARTS = {
     'perawatan-tali-rope-access': rope_care,
     'cara-memilih-vendor-rope-access': vendor,
     'istilah-rope-access': glossary,
+    'cara-cek-keaslian-sertifikat-k3-ketinggian': verify_cert,
+    'syarat-kesehatan-pekerja-ketinggian': fitness,
+    'cara-aman-bekerja-dengan-tangga': ladder,
+    'dasar-penyelamatan-rekan-di-tali': pickoff,
+    'tugas-dan-tanggung-jawab-tkpk-tingkat-3': supervisor,
 }
 
 
