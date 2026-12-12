@@ -5,6 +5,9 @@ dengan dashboard pemilik di `/admin`. Dibangun dengan teknologi & pola yang sama
 Rencana & status: [`docs/PLAN.md`](docs/PLAN.md) · Dashboard: [`docs/DASHBOARD.md`](docs/DASHBOARD.md) ·
 Identitas visual: [`docs/brand-guidelines.webp`](docs/brand-guidelines.webp) · Source code lama: branch `rac-original`.
 
+> **Developer/engineer baru?** Mulai dari [`docs/DEVELOPER.md`](docs/DEVELOPER.md): aturan wajib, arsitektur,
+> model konten, alur kerja, dan masalah umum untuk ketiga situs grup Inland.
+
 ## Perintah
 
 ```bash
