@@ -34,6 +34,7 @@ export const GET: APIRoute = async () => {
     '- Jasa rope access: pembersihan kaca & fasad gedung, perawatan dan perbaikan di ketinggian, inspeksi visual & NDT, standby rescue, penyediaan teknisi bersertifikat.',
     `- Jam buka: ${jamBuka}.`,
     '- Bagian dari grup Inland (https://inland.co.id): jasa arsitek, kontraktor, dan perawatan gedung.',
+    '- Satu grup dengan Kanopikaca (https://kanopikaca.id): fabrikasi dan pemasangan kanopi kaca rangka besi hollow.',
     '',
     '## Halaman (Bahasa Indonesia)',
     ...routes.filter((r) => r.kind === 'page' && r.locale === 'id').map(line),

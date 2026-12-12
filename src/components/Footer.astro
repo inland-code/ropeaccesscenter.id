@@ -60,6 +60,16 @@ const cols = [
           {locale === 'en' ? ' group' : ''}
         </p>
       )}
+      <p class="mt-1 text-sm">
+        {t(locale, 'footer.sister')}{' '}
+        <a
+          class="font-semibold text-white underline decoration-brand-600 underline-offset-2 hover:text-brand-400"
+          href={locale === 'en' ? 'https://kanopikaca.id/en/' : 'https://kanopikaca.id/'}
+        >
+          Kanopikaca
+        </a>
+        {locale === 'en' ? ' (glass canopies)' : ' (kanopi kaca)'}
+      </p>
       <div class="mt-5">
         <SocialLinks />
       </div>
