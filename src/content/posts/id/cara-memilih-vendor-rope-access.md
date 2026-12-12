@@ -3,8 +3,8 @@ translationKey: post-choose-vendor
 slug: cara-memilih-vendor-rope-access
 title: "Cara Memilih Vendor Rope Access untuk Gedung dan Industri: 8 Dokumen yang Harus Diminta"
 seo:
-  title: "Cara Memilih Vendor Rope Access: 8 Dokumen Wajib"
-  description: "Panduan memilih vendor rope access untuk pengelola gedung dan HSE: sertifikat teknisi, prosedur kerja, rencana penyelamatan, catatan alat, dan asuransi."
+  title: "Cara Memilih Vendor Rope Access: Checklist HSE"
+  description: "Checklist memilih vendor rope access: kompetensi personel, metode kerja, penilaian risiko, rencana rescue, alat, asuransi, dan dokumentasi."
 excerpt: "Harga termurah bukan ukuran vendor rope access yang baik. Delapan dokumen yang sebaiknya diminta pengelola gedung dan tim HSE sebelum menandatangani kontrak."
 category: layanan
 image: artikel/cara-memilih-vendor-rope-access.jpg

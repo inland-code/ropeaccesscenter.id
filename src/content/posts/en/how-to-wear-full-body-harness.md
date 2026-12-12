@@ -3,8 +3,8 @@ translationKey: post-wear-harness
 slug: how-to-wear-full-body-harness
 title: "How to Wear a Full Body Harness Correctly: 7 Steps and Common Mistakes"
 seo:
-  title: "How to Wear a Full Body Harness Correctly (7 Steps)"
-  description: "How to put on a full body harness for work at height: inspection, strap position, tightness, a hang test, and the mistakes we see most often."
+  title: "How to Inspect and Wear a Full Body Harness"
+  description: "A guide to inspecting and wearing a full body harness based on the manufacturer’s instructions, correct fit, inspection, and user training."
 excerpt: "A loose or upside-down harness can injure you when it arrests a fall. Seven steps to wear it correctly, plus the mistakes we see most often."
 category: peralatan
 image: artikel/cara-memakai-full-body-harness.jpg

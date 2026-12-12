@@ -3,8 +3,8 @@ translationKey: post-fit-to-work
 slug: work-at-height-fitness-requirements
 title: "Health Requirements for Work at Height: Medicals and Fitness to Work"
 seo:
-  title: "Fitness to Work at Height: Medical Requirements"
-  description: "Health checks for work at height in Indonesia: the legal basis, what doctors usually assess, conditions to watch, and a simple daily check on site."
+  title: "Health Requirements for Work at Height | Fit to Work"
+  description: "What to know about health readiness for work at height: medical checks, conditions that need assessment, and daily monitoring."
 excerpt: "Workers at height need to be healthy and physically ready. The legal basis, what doctors usually check, and a simple check before going up each day."
 category: keselamatan
 image: artikel/syarat-kesehatan-pekerja-ketinggian.jpg

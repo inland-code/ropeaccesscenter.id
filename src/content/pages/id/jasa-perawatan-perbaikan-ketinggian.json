@@ -4,13 +4,13 @@
   "template": "service",
   "contentStatus": "review",
   "seo": {
-    "title": "Jasa Perawatan & Perbaikan di Ketinggian (Rope Access) | RAC",
-    "description": "Pengecatan, perbaikan atap, pemasangan, dan perawatan menara, tangki, cerobong, serta struktur tinggi dengan rope access — tanpa perancah, operasional tetap jalan."
+    "title": "Jasa Perawatan & Perbaikan di Ketinggian | Rope Access RAC",
+    "description": "Perawatan dan perbaikan struktur tinggi dengan rope access: menara, tangki, cerobong, atap, dan fasilitas industri. Minta penilaian awal proyek."
   },
   "hero": {
     "eyebrow": "Layanan Industri",
-    "title": "Jasa Perawatan & Perbaikan di Ketinggian",
-    "body": "Pengecatan, perbaikan, pemasangan, dan pembongkaran pada menara, tangki, cerobong, atap, dan struktur tinggi lain — tanpa perancah dan tanpa menghentikan operasional lebih lama dari perlu.",
+    "title": "Perawatan dan Perbaikan pada Struktur di Ketinggian",
+    "body": "RAC mendukung pekerjaan perawatan, pemasangan, dan perbaikan pada struktur gedung maupun fasilitas industri. Ruang lingkup dan metode pelaksanaan ditentukan berdasarkan kondisi aset dan hasil peninjauan lokasi.",
     "ctas": [
       {
         "label": "Minta penawaran",
@@ -26,12 +26,12 @@
   },
   "card": {
     "icon": "wrench",
-    "summary": "Pengecatan, perbaikan, pemasangan, dan pembongkaran pada menara, tangki, cerobong, atap, dan struktur tinggi lain — tanpa perancah dan tanpa menghentikan operasional lebih lama dari perlu."
+    "summary": "Pengecatan, perbaikan, pemasangan, dan pembongkaran pada menara, tangki, cerobong, atap, dan struktur tinggi lain, sesuai hasil peninjauan lokasi."
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## Mengapa tanpa perancah\n\nPerancah pada struktur tinggi bisa memakan waktu berhari-hari untuk dipasang dan dibongkar, memakan ruang, dan menambah paparan risiko bagi pekerja lain. Untuk pekerjaan perbaikan setempat, pengecatan, atau pemasangan ringan, tim akses tali memasang sistem dalam hitungan jam dan langsung bekerja. Hitungan biayanya kami bahas di artikel [akses tali versus perancah](/inspeksi-tanpa-perancah/).\n\n## Kapan perancah tetap lebih tepat\n\nKami akan menyampaikannya dengan jujur: pekerjaan yang membutuhkan platform luas untuk material berat atau waktu kerja sangat lama di satu titik biasanya lebih cocok dengan perancah. Survei awal kami akan menentukan metode yang paling efisien.\n\n## Pekerjaan di area beroperasi\n\nDi pabrik, gudang, atau gedung yang tetap beroperasi, pekerjaan diatur bersama pengelola lokasi: izin kerja, isolasi energi bila diperlukan, dan pengamanan area di bawah titik kerja.\n\n## Butuh renovasi atau pekerjaan konstruksi?\n\nUntuk pekerjaan yang lebih besar dari perbaikan di ketinggian — renovasi, konstruksi, atau desain — tim grup kami di [Inland](https://inland.co.id/layanan-kami/) menangani [jasa kontraktor](https://inland.co.id/jasa-kontraktor/) dan [perawatan gedung](https://inland.co.id/jasa-perawatan-gedung/), sementara RAC mengerjakan bagian yang membutuhkan akses tali."
+      "body": "## Perencanaan sebelum pelaksanaan\n\nSetiap pekerjaan perlu ditinjau dari beban dan alat yang digunakan, kondisi struktur, titik tambat, potensi paparan bahan kimia, sumber energi, area eksklusi, cuaca, serta kebutuhan isolasi atau penghentian operasi. Tidak semua pekerjaan atau beban dapat ditangani dengan rope access; untuk material berat atau pekerjaan lama di satu titik, perancah bisa lebih tepat. Pertimbangan biayanya kami bahas di artikel [akses tali versus perancah](/inspeksi-tanpa-perancah/).\n\n## Dokumentasi\n\nDokumen proyek disesuaikan dengan persyaratan klien, termasuk metode kerja, penilaian risiko, izin kerja, catatan personel, pemeriksaan alat, dan laporan penyelesaian jika termasuk dalam kesepakatan.\n\n## Data untuk penawaran\n\nSampaikan jenis aset, lokasi, foto, detail kerusakan atau pekerjaan, material, akses, perkiraan volume, serta target waktu.\n\n## Butuh renovasi atau konstruksi?\n\nUntuk pekerjaan yang lebih besar dari perbaikan di ketinggian, tim grup kami di [Inland](https://inland.co.id/layanan-kami/) menangani [jasa kontraktor](https://inland.co.id/jasa-kontraktor/) dan [perawatan gedung](https://inland.co.id/jasa-perawatan-gedung/), sementara RAC mengerjakan bagian yang membutuhkan akses tali."
     },
     {
       "type": "lists",
@@ -42,12 +42,10 @@
           "icon": "clipboard",
           "title": "Lingkup pekerjaan",
           "items": [
-            "Pengecatan menara, tangki, cerobong, dan struktur baja",
-            "Perbaikan atap, talang, dan penutup dinding",
-            "Pemasangan dan pembongkaran signage, kabel, jaring, dan penangkal petir",
-            "Perbaikan beton dan korosi setempat",
-            "Sealant dan waterproofing pada dinding tinggi",
-            "Pembersihan struktur dan saluran di ketinggian"
+            "Pengecatan dan pelapisan permukaan sesuai spesifikasi",
+            "Perbaikan minor pada elemen bangunan atau struktur sesuai hasil inspeksi dan kompetensi personel",
+            "Pemasangan atau pembongkaran komponen yang dapat dikerjakan dengan metode akses tali",
+            "Perawatan area atap, menara, tangki, cerobong, dan struktur tinggi lainnya"
           ]
         },
         {
@@ -105,7 +103,7 @@
         },
         {
           "title": "3. Pelaksanaan",
-          "text": "Tim teknisi bersertifikat Kemnaker bekerja dengan pengawas di lokasi; area di bawah titik kerja diamankan.",
+          "text": "Tim teknisi akses tali bekerja sesuai kompetensi dan tugasnya, dengan pengawas di lokasi; area di bawah titik kerja diamankan.",
           "bullets": []
         },
         {
@@ -122,22 +120,22 @@
       "items": [
         {
           "q": "Pekerjaan apa yang cocok dengan rope access?",
-          "a": "Pekerjaan setempat yang tersebar di banyak titik — pengecatan ulang, perbaikan, pemasangan ringan, pembersihan — biasanya paling efisien dengan rope access. Pekerjaan dengan material berat atau durasi sangat panjang di satu titik bisa lebih cocok dengan perancah."
+          "a": "Pekerjaan setempat yang tersebar di banyak titik, seperti pengecatan ulang, perbaikan, pemasangan ringan, dan pembersihan, sering cocok dengan rope access. Pekerjaan dengan material berat atau durasi panjang di satu titik bisa lebih cocok dengan perancah. Keputusan diambil setelah peninjauan."
         },
         {
-          "q": "Apakah operasional pabrik harus berhenti?",
-          "a": "Biasanya tidak. Pekerjaan dijadwalkan bersama pengelola lokasi, dengan pengamanan area kerja dan isolasi energi hanya pada bagian yang diperlukan."
+          "q": "Apakah operasional harus berhenti?",
+          "a": "Tergantung hasil penilaian risiko. Pekerjaan dijadwalkan bersama pengelola lokasi, termasuk pengamanan area kerja dan isolasi energi bila diperlukan."
         },
         {
           "q": "Siapa yang menyediakan material?",
-          "a": "Bisa disepakati: material dari pemilik gedung, atau kami pengadaan sesuai spesifikasi yang disetujui. Semua tercantum di penawaran."
+          "a": "Bisa disepakati: material dari pemilik aset, atau pengadaan oleh kami sesuai spesifikasi yang disetujui. Semua dicantumkan di penawaran."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Ceritakan pekerjaan Anda",
-      "text": "Kirim lokasi, jenis bangunan atau aset, dan target waktu. Kami balas dengan penawaran tertulis, umumnya pada hari kerja yang sama.",
+      "text": "Kirim lokasi, jenis bangunan atau aset, foto area kerja, dan target waktu. Tim kami akan meninjau kebutuhan dan menyiapkan penawaran tertulis.",
       "button": {
         "label": "Diskusikan via WhatsApp",
         "href": "#whatsapp"
@@ -145,5 +143,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "Perawatan & Perbaikan"
 }

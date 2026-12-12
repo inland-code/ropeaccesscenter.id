@@ -3,8 +3,8 @@ translationKey: post-tkbt-1-vs-2
 slug: perbedaan-tkbt-1-dan-tkbt-2
 title: "Perbedaan TKBT 1 dan TKBT 2: Peran, Syarat, dan Kapan Naik Tingkat"
 seo:
-  title: "Perbedaan TKBT 1 dan TKBT 2: Peran, Syarat & Jenjangnya"
-  description: "Perbedaan sertifikasi Kemnaker TKBT Tingkat 1 dan Tingkat 2 untuk pekerja bangunan tinggi: peran di lapangan, persyaratan, materi pelatihan, dan kapan naik tingkat."
+  title: "Perbedaan TKBT Tingkat 1 dan Tingkat 2 | RAC"
+  description: "Bandingkan TKBT Tingkat 1 dan 2 berdasarkan peran, kompetensi, prasyarat, materi, dan tanggung jawab sesuai skema yang berlaku."
 excerpt: "Dua tingkat sertifikasi Kemnaker untuk pekerja yang memanjat menara, rangka baja, dan perancah. Apa bedanya, dan kapan saatnya naik ke Tingkat 2."
 category: sertifikasi
 image: artikel/perbedaan-tkbt-1-dan-tkbt-2.jpg

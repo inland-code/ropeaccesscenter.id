@@ -3,8 +3,8 @@ translationKey: post-work-at-height-permit
 slug: izin-kerja-di-ketinggian
 title: "Izin Kerja di Ketinggian (Work Permit): Isi Wajib dan Cara Menggunakannya"
 seo:
-  title: "Izin Kerja di Ketinggian: Isi Wajib & Cara Pakai"
-  description: "Panduan izin kerja di ketinggian: isi wajib, siapa yang menandatangani, batas cuaca, rencana penyelamatan, dan kesalahan yang sering terjadi."
+  title: "Izin Kerja di Ketinggian: Komponen dan Proses"
+  description: "Kenali komponen izin kerja di ketinggian, penanggung jawab, penilaian risiko, pengendalian bahaya, rencana rescue, dan koordinasi lokasi."
 excerpt: "Izin kerja bukan sekadar formulir untuk ditandatangani. Dipakai dengan benar, izin kerja memaksa tim memeriksa semua hal penting sebelum ada yang naik."
 category: kepatuhan
 image: artikel/izin-kerja-di-ketinggian.jpg

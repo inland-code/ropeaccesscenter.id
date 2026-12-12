@@ -3,8 +3,8 @@ translationKey: post-fit-to-work
 slug: syarat-kesehatan-pekerja-ketinggian
 title: "Syarat Kesehatan Pekerja Ketinggian: Medical Check Up dan Fit to Work"
 seo:
-  title: "Syarat Kesehatan Pekerja Ketinggian (Fit to Work)"
-  description: "Pemeriksaan kesehatan untuk pekerja ketinggian: dasar aturan, apa yang biasanya diperiksa dokter, kondisi yang perlu diwaspadai, dan cek harian di lokasi."
+  title: "Syarat Kesehatan Pekerja di Ketinggian | Fit to Work"
+  description: "Hal yang perlu diketahui tentang kesiapan kesehatan pekerja di ketinggian, pemeriksaan medis, kondisi yang perlu dinilai, dan pemantauan harian."
 excerpt: "Pekerja ketinggian perlu sehat dan siap secara fisik. Ini dasar aturannya, apa yang biasa diperiksa dokter, dan cek sederhana sebelum naik setiap hari."
 category: keselamatan
 image: artikel/syarat-kesehatan-pekerja-ketinggian.jpg

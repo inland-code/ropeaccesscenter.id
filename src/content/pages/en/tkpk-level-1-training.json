@@ -5,15 +5,15 @@
   "contentStatus": "review",
   "seo": {
     "title": "TKPK Level 1 Rope Access Training (Kemnaker) | RAC",
-    "description": "Kemnaker-certified TKPK Level 1 rope access training in Indonesia: height safety, PPE, rope manoeuvres, and basic rescue. No prior experience needed."
+    "description": "Learn about TKPK Level 1 training for basic rope access competence: participant requirements, content, practice, assessment, and enrolment."
   },
   "hero": {
     "eyebrow": "Kemnaker RI · TKPK Level 1",
-    "title": "TKPK Level 1 Training — Entry-Level Rope Access Technician",
-    "body": "The entry programme for rope access work under Ministry of Manpower Regulation 9/2016: height safety, PPE inspection, rope manoeuvres, and basic rescue — closing with a Kemnaker RI competency test.",
+    "title": "TKPK Level 1 Training — Basic Rope Access Competence",
+    "body": "TKPK Level 1 is for participants learning the safety basics and techniques of working on a rope access system, under Permenaker No. 9 of 2016. Participant requirements and the certification scheme are confirmed before enrolment.",
     "ctas": [
       {
-        "label": "Enrol via WhatsApp",
+        "label": "Ask about TKPK Level 1 dates",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -81,7 +81,7 @@
   "sections": [
     {
       "type": "prose",
-      "body": "## Who this programme is for\n\nThis programme is for people starting out on rope access — building technicians, façade crews, tower technicians, welders, or inspectors — who need to reach areas scaffolding or a gondola cannot.\n\n## Why a Kemnaker certificate\n\n[Ministry of Manpower Regulation 9/2016](https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-ketenagakerjaan-nomor-9-tahun-2016) requires work at height to be carried out by competent workers. The certificate and K3 licence issued by Indonesia’s Ministry of Manpower (Kemnaker RI) are nationally recognised proof of competence, checked by labour inspectors, contractors, and building managers alike. Read more about the [TKPK and TKBT schemes](/en/certification/).\n\n## How we teach\n\nTheory and practice run side by side: every topic is practised at height under instructor supervision and repeated until it is right. Training equipment is provided; trainees only need safety boots and work clothing.\n\n## After you qualify\n\nOnce you have built up enough working experience, the next step is [TKPK Level 2](/en/tkpk-level-2-training/)."
+      "body": "## Learning focus\n\n- K3 principles for work at height and hazard awareness.\n- Identifying, inspecting, and using PPE and rope access equipment.\n- Rope system basics, manoeuvres, movement, and work positioning per the official syllabus.\n- Communication, work procedures, and an introduction to basic rescue.\n\n## Who should attend?\n\nCandidates who will carry out rope access tasks at a basic level, such as building technicians, facade maintenance workers, tower technicians, or inspectors. Eligibility follows the official requirements, including occupational fitness and documents.\n\n## Preparing to attend\n\nPrepare your ID, enrolment documents, a medical certificate if required, and the personal kit the organiser tells you about. Do not practise rope techniques on your own without an instructor and proper safety systems. See also [preparing for TKPK Level 1](/en/preparing-for-tkpk-level-1-training/).\n\n## Passing and documents\n\nCertificates or licences are issued based on attendance, meeting the requirements, assessment results, and Kemnaker RI rules. Details of the documents you receive are confirmed before enrolment. Learn more about the [TKPK and TKBT schemes](/en/certification/).\n\n## After you pass\n\nOnce you have enough work experience, the next step is [TKPK Level 2](/en/tkpk-level-2-training/)."
     },
     {
       "type": "lists",
@@ -130,7 +130,7 @@
         },
         {
           "q": "What is tested for TKPK Level 1?",
-          "a": "The competency test covers theory and practice: work-at-height regulation, equipment inspection, technique for the grade, and rescue. Successful candidates receive a competency certificate and K3 licence from Kemnaker RI."
+          "a": "The competence assessment covers theory and practice under the Kemnaker scheme: K3 regulations for work at height, equipment inspection, techniques for the level, and rescue. K3 certificates and licences are issued to participants who meet the requirements and are assessed as competent."
         },
         {
           "q": "How is TKPK Level 1 different from TKBT Level 1?",
@@ -160,5 +160,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "TKPK Level 1"
 }

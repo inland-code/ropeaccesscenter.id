@@ -4,13 +4,13 @@
   "template": "service",
   "contentStatus": "review",
   "seo": {
-    "title": "Jasa Standby Rescue & Rencana Penyelamatan Ketinggian | RAC",
-    "description": "Tim standby rescue bersertifikat Kemnaker untuk pekerjaan di ketinggian, penyusunan dan uji rencana penyelamatan, serta pendampingan K3 ketinggian di lokasi Anda."
+    "title": "Standby Rescue & Rencana Penyelamatan Ketinggian | RAC",
+    "description": "Dukungan standby rescue untuk pekerjaan di ketinggian, termasuk peninjauan skenario dan rencana penyelamatan sesuai kondisi lokasi dan kebutuhan proyek."
   },
   "hero": {
     "eyebrow": "Layanan Industri",
-    "title": "Jasa Standby Rescue & Rencana Penyelamatan Ketinggian",
-    "body": "Tim penyelamat siaga selama pekerjaan di ketinggian, penyusunan dan uji rencana penyelamatan, serta pendampingan K3 ketinggian — agar setiap pekerjaan punya jawaban jika terjadi keadaan darurat.",
+    "title": "Standby Rescue dan Rencana Penyelamatan Kerja di Ketinggian",
+    "body": "RAC mendukung perusahaan dalam menyiapkan personel penyelamat siaga dan rencana penyelamatan untuk pekerjaan di ketinggian. Susunan tim, peralatan, dan skenario ditentukan berdasarkan penilaian lokasi dan risiko pekerjaan.",
     "ctas": [
       {
         "label": "Minta penawaran",
@@ -26,12 +26,12 @@
   },
   "card": {
     "icon": "lifebuoy",
-    "summary": "Tim penyelamat siaga selama pekerjaan di ketinggian, penyusunan dan uji rencana penyelamatan, serta pendampingan K3 ketinggian — agar setiap pekerjaan punya jawaban jika terjadi keadaan darurat."
+    "summary": "Personel penyelamat siaga dan penyusunan atau peninjauan rencana penyelamatan untuk pekerjaan di ketinggian, sesuai penilaian lokasi dan risiko."
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## Mengapa rencana penyelamatan harus teruji\n\nPekerja yang tergantung tidak sadarkan diri pada harness harus diturunkan dalam hitungan menit. Mengandalkan bantuan dari luar lokasi hampir selalu terlalu lambat. Karena itu setiap pekerjaan di ketinggian membutuhkan rencana penyelamatan yang ditulis untuk lokasi itu dan sudah dilatihkan — kami membahasnya di artikel [rencana penyelamatan yang belum diuji bukanlah rencana](/rencana-penyelamatan-yang-teruji/).\n\n## Apa yang kami lakukan di lokasi\n\nTim siaga kami hadir dengan peralatan penyelamatan yang sudah diperiksa, mengikuti briefing harian bersama pekerja Anda, dan siap bertindak selama pekerjaan berlangsung. Kami juga dapat menguji rencana penyelamatan yang sudah Anda miliki dan memberi masukan perbaikan.\n\n## Pendampingan K3 ketinggian\n\nUntuk kontraktor dan pemilik lokasi, kami membantu menyiapkan dokumen K3 pekerjaan pada ketinggian — penilaian risiko, izin kerja, dan daftar periksa — mengacu pada Permenaker No. 9 Tahun 2016."
+      "body": "## Rencana harus sesuai lokasi\n\nRencana penyelamatan perlu mempertimbangkan konfigurasi akses, jumlah pekerja, potensi keadaan darurat, jalur evakuasi, peralatan yang tersedia, komunikasi, akses layanan medis, dan koordinasi dengan tim tanggap darurat lokasi. Kami membahas alasannya di artikel [rencana penyelamatan yang teruji](/rencana-penyelamatan-yang-teruji/).\n\n## Batas layanan\n\nStandby rescue bukan pengganti sistem tanggap darurat perusahaan atau kewajiban pengendalian risiko oleh pemberi kerja. Peran, komando, waktu siaga, cakupan area, dan prosedur eskalasi ditetapkan tertulis.\n\n## Informasi untuk penawaran\n\nKirim metode kerja utama, tinggi dan konfigurasi lokasi, jumlah pekerja, durasi pekerjaan, skenario risiko, prosedur darurat lokasi, dan persyaratan HSE klien."
     },
     {
       "type": "lists",
@@ -42,12 +42,10 @@
           "icon": "clipboard",
           "title": "Lingkup pekerjaan",
           "items": [
-            "Tim standby rescue selama pekerjaan di ketinggian",
-            "Penyusunan rencana penyelamatan khusus lokasi",
-            "Uji coba dan latihan penyelamatan bersama tim Anda",
-            "Penyediaan peralatan penyelamatan",
-            "Pendampingan dokumen K3 ketinggian dan izin kerja",
-            "Briefing keselamatan harian (toolbox talk)"
+            "Peninjauan skenario keadaan darurat yang relevan dengan pekerjaan",
+            "Penyusunan atau peninjauan rencana penyelamatan",
+            "Penempatan personel standby rescue selama periode pekerjaan sesuai kesepakatan",
+            "Simulasi atau pengujian rencana penyelamatan bila termasuk ruang lingkup"
           ]
         },
         {
@@ -65,10 +63,10 @@
           "icon": "check-circle",
           "title": "Yang Anda terima",
           "items": [
-            "Rencana penyelamatan tertulis untuk lokasi Anda",
-            "Catatan latihan dan waktu penyelamatan",
-            "Tim siaga bersertifikat Kemnaker",
-            "Laporan harian selama penugasan"
+            "Rencana penyelamatan tertulis sesuai lokasi",
+            "Catatan simulasi bila termasuk lingkup",
+            "Personel siaga sesuai kompetensi yang disepakati",
+            "Laporan selama penugasan"
           ]
         }
       ]
@@ -90,7 +88,7 @@
         },
         {
           "title": "3. Pelaksanaan",
-          "text": "Tim teknisi bersertifikat Kemnaker bekerja dengan pengawas di lokasi; area di bawah titik kerja diamankan.",
+          "text": "Tim teknisi akses tali bekerja sesuai kompetensi dan tugasnya, dengan pengawas di lokasi; area di bawah titik kerja diamankan.",
           "bullets": []
         },
         {
@@ -107,22 +105,22 @@
       "items": [
         {
           "q": "Kapan proyek membutuhkan standby rescue?",
-          "a": "Setiap pekerjaan di ketinggian membutuhkan kemampuan penyelamatan di lokasi. Standby rescue terutama diperlukan bila tim pelaksana belum memiliki personel penyelamat yang kompeten, atau saat pekerjaan berisiko tinggi seperti shutdown dan konstruksi gedung tinggi."
+          "a": "Setiap pekerjaan di ketinggian membutuhkan kemampuan penyelamatan di lokasi. Standby rescue dipertimbangkan bila tim pelaksana belum memiliki personel penyelamat yang kompeten, atau pada pekerjaan dengan risiko tinggi berdasarkan penilaian lokasi."
         },
         {
-          "q": "Bisakah Anda menguji rencana penyelamatan yang sudah ada?",
-          "a": "Bisa. Kami menjalankannya di lokasi sesungguhnya dengan peralatan yang tersedia, mengukur waktunya, lalu memberi rekomendasi perbaikan tertulis."
+          "q": "Bisakah Anda meninjau rencana penyelamatan yang sudah ada?",
+          "a": "Bisa dibahas. Peninjauan dan simulasi dilakukan sesuai ruang lingkup yang disepakati, lalu masukan perbaikan diberikan secara tertulis."
         },
         {
           "q": "Berapa lama penugasan tim siaga?",
-          "a": "Fleksibel — harian, mingguan, atau selama durasi proyek, disesuaikan dengan jadwal pekerjaan Anda."
+          "a": "Disesuaikan dengan jadwal pekerjaan Anda, misalnya harian, mingguan, atau selama durasi proyek."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Ceritakan pekerjaan Anda",
-      "text": "Kirim lokasi, jenis bangunan atau aset, dan target waktu. Kami balas dengan penawaran tertulis, umumnya pada hari kerja yang sama.",
+      "text": "Kirim lokasi, jenis bangunan atau aset, foto area kerja, dan target waktu. Tim kami akan meninjau kebutuhan dan menyiapkan penawaran tertulis.",
       "button": {
         "label": "Diskusikan via WhatsApp",
         "href": "#whatsapp"
@@ -130,5 +128,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "Standby Rescue"
 }

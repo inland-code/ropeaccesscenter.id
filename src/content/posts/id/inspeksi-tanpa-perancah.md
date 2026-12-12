@@ -3,8 +3,8 @@ translationKey: post-rope-access-vs-scaffolding
 slug: inspeksi-tanpa-perancah
 title: "Menghitung Ulang Biaya Inspeksi: Akses Tali versus Perancah"
 seo:
-  title: "Biaya Inspeksi: Akses Tali vs Perancah, Dihitung Ulang"
-  description: "Analisis biaya inspeksi akses tali versus perancah, termasuk biaya waktu henti, paparan risiko, dan waktu pemasangan yang sering terlewat."
+  title: "Inspeksi dengan Rope Access vs Perancah: Biaya & Waktu"
+  description: "Pertimbangkan biaya total inspeksi dengan rope access atau perancah, termasuk mobilisasi, waktu pemasangan, akses, gangguan operasi, dan risiko."
 excerpt: "Perbandingan biaya yang jujur tidak berhenti pada harga sewa perancah. Ada tiga pos biaya yang hampir selalu terlewat dalam perhitungan."
 category: layanan
 image: artikel/inspeksi-tanpa-perancah.jpg

@@ -5,25 +5,30 @@
   "navLabel": "About Us",
   "contentStatus": "review",
   "seo": {
-    "title": "About Rope Access Center | Rope Access Training Indonesia",
-    "description": "About Rope Access Center (RAC): the rope access training and services brand of the Inland group, running Kemnaker-certified height safety training since 2024."
+    "title": "About Rope Access Center (RAC) | Training & Rope Access",
+    "description": "Get to know Rope Access Center, the Inland group’s work-at-height training and rope access services brand for buildings and industry."
   },
   "hero": {
     "eyebrow": "About Us",
-    "title": "Part of the Inland Group, Focused on Work at Height",
-    "body": "We train technicians to the same standard we apply on site — for companies that refuse to compromise on safety.",
+    "title": "Rope Access Training and Services Grounded in Field Practice",
+    "body": "RAC develops work-at-height competence and provides rope access support for buildings and industry. Our approach puts planning, personnel competence, and documentation first.",
     "ctas": [
       {
-        "label": "Training programmes",
+        "label": "Explore RAC programmes",
         "href": "training",
         "variant": "dark"
+      },
+      {
+        "label": "Contact the team",
+        "href": "#whatsapp",
+        "variant": "outline"
       }
     ]
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## Who we are\n\nRope Access Center (RAC) is the rope access training and services brand of the [Inland](https://inland.co.id) group — an architecture, construction, and building maintenance company based in South Tangerang. At Inland, work at height is everyday work: glass cleaning, façade maintenance, and repairs on multi-storey buildings. RAC brings that expertise together under one roof, both to train workers and to deliver projects.\n\n## Training since 2024\n\nSince 2024 RAC has run work-at-height safety training certified by Indonesia’s Ministry of Manpower: [TKPK Levels 1–3](/en/tkpk-level-1-training/) for rope access and [TKBT Levels 1–2](/en/tkbt-level-1-training/) for high structures. Our aim is simple: trainees leave with competence they can really use on site, not just a pass on the exam.\n\n## What we believe\n\n### Safety is not a slogan — it is a repeated decision\n\nSafety is not settled once in a policy meeting. It is decided every morning when someone chooses to check a harness thoroughly despite being in a hurry. We train that decision, not merely the procedure around it.\n\n### Competence must be provable\n\nThe Kemnaker certificate and K3 licence are nationally recognised proof of competence, checked by labour inspectors, contractors, and building managers. That is why every programme we run follows that official scheme.\n\n### One standard for training and for work\n\nOur services teams work to the standard we teach in the classroom. If we teach daily equipment checks, our project teams perform them — including on busy days and on projects running behind schedule.\n\n## Our services\n\nAlongside training, RAC teams deliver [glass cleaning and façade maintenance](/en/building-facade-maintenance/), [maintenance and repair at height](/en/maintenance-repair-at-height/), [visual inspection and NDT](/en/ndt-inspection-services/), [standby rescue](/en/standby-rescue-services/), and [certified technician supply](/en/rope-access-technician-supply/).\n\nLearn more about the [TKPK and TKBT certification schemes](/en/certification/) we follow."
+      "body": "## Who we are\n\nRope Access Center (RAC) is the rope access training and services brand of the [Inland](https://inland.co.id/en/) group, based in South Tangerang. RAC focuses on work-at-height K3 training and jobs that call for rope access.\n\n## Training and services\n\nSince 2024 RAC has run work-at-height training under the Kemnaker RI scheme: [TKPK Levels 1–3](/en/tkpk-level-1-training/) for rope access and [TKBT Levels 1–2](/en/tkbt-level-1-training/) for tall buildings, subject to programme availability. On the [services](/en/services/) side, RAC handles visual inspection and NDT support, facade maintenance, repairs at height, standby rescue, and technician supply.\n\n## How we work\n\n- We understand the scope and site conditions before setting the work method.\n- Personnel competence is matched to each person’s tasks and responsibilities.\n- Risk assessment and rescue planning are part of planning every job.\n- Documentation is prepared to suit the project and the client’s requirements.\n\n## Our link with Inland\n\nFor architecture, construction, renovation, and building maintenance outside rope access, contact [Inland](https://inland.co.id/en/services/), the parent company in the same group."
     },
     {
       "type": "team",
@@ -38,7 +43,7 @@
     {
       "type": "cta",
       "title": "Talk directly to our team",
-      "text": "Questions about programmes, requirements, or your project — we answer the same working day.",
+      "text": "Questions about a programme, requirements, or your project? Include a short summary so our team can guide the conversation.",
       "button": {
         "label": "Talk to us on WhatsApp",
         "href": "#whatsapp"
@@ -46,5 +51,5 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12"
 }

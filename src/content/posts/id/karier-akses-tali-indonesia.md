@@ -3,8 +3,8 @@ translationKey: post-career-map
 slug: karier-akses-tali-indonesia
 title: "Jenjang Karier Teknisi Akses Tali di Indonesia: dari TKPK 1 ke TKPK 3"
 seo:
-  title: "Jenjang Karier Teknisi Akses Tali: TKPK 1 sampai TKPK 3"
-  description: "Peta karier teknisi akses tali di Indonesia: tingkat sertifikasi Kemnaker TKPK, jam kerja yang perlu dikumpulkan, peran di lapangan, dan keahlian tambahan."
+  title: "Karier Teknisi Akses Tali di Indonesia: Jalur TKPK"
+  description: "Kenali jalur karier teknisi akses tali, peningkatan kompetensi, pengalaman kerja, tanggung jawab, dan keterampilan pendukung."
 excerpt: "Dari teknisi pemula hingga supervisor: tingkat sertifikasi, pengalaman yang perlu dikumpulkan, dan keahlian tambahan yang membuat teknisi akses tali dicari."
 category: karier
 image: artikel/karier-akses-tali-indonesia.jpg

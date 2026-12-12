@@ -3,8 +3,8 @@ translationKey: post-rope-access-salary
 slug: rope-access-technician-salary-indonesia
 title: "Rope Access Technician Salary in Indonesia (2026): Ranges, Factors, and How to Grow"
 seo:
-  title: "Rope Access Technician Salary in Indonesia (2026)"
-  description: "Rope access and gondola technician pay ranges in Indonesia from public 2026 job ads, what drives pay up, and how TKPK certification affects earnings."
+  title: "Rope Access Technician Pay in Indonesia: Key Factors"
+  description: "What affects a rope access technician’s income in Indonesia, such as competence, experience, location, project type, and work pattern."
 excerpt: "How much do rope access technicians earn in Indonesia? Ranges from public job ads, what pushes pay up, and the role of TKPK certification in your career."
 category: karier
 image: artikel/gaji-teknisi-rope-access.jpg

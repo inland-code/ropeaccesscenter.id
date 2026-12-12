@@ -3,8 +3,8 @@ translationKey: post-tkpk3-duties
 slug: tkpk-level-3-duties
 title: "TKPK Level 3 Duties and Responsibilities on Site"
 seo:
-  title: "TKPK Level 3 Duties: The Rope Access Supervisor Role"
-  description: "What a TKPK Level 3 rope access supervisor does: planning, risk assessment, rescue plans, inspections, and leading the team on site in Indonesia."
+  title: "TKPK Level 3 Duties as a Rope Access Supervisor"
+  description: "The TKPK Level 3 supervisor’s role in planning, risk assessment, supervising personnel, inspection, and rescue planning."
 excerpt: "TKPK Level 3 is the rope access supervisor. Their daily duties on site, how they differ from TKPK 1 and 2, and when a project must have one."
 category: karier
 image: artikel/tugas-dan-tanggung-jawab-tkpk-tingkat-3.jpg

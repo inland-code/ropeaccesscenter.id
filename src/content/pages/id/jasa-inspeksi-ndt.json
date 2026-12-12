@@ -5,12 +5,12 @@
   "contentStatus": "review",
   "seo": {
     "title": "Jasa Inspeksi Visual & NDT dengan Rope Access | RAC",
-    "description": "Inspeksi visual jarak dekat dan NDT (ketebalan ultrasonik, las) pada struktur, tangki, menara, dan cerobong dengan akses tali — tanpa perancah, data siap diaudit."
+    "description": "Inspeksi visual dan dukungan akses rope access untuk pemeriksaan struktur, tangki, pipa, menara, dan cerobong. NDT dilakukan personel berkualifikasi."
   },
   "hero": {
     "eyebrow": "Layanan Industri",
-    "title": "Jasa Inspeksi Visual & NDT dengan Akses Tali",
-    "body": "Inspeksi visual jarak dekat dan pengujian tak merusak (NDT) pada struktur, tangki, menara, dan cerobong — menjangkau titik inspeksi tanpa perancah, dengan dokumentasi yang siap diaudit.",
+    "title": "Inspeksi Visual dan NDT pada Area Sulit Dijangkau",
+    "body": "RAC mendukung inspeksi pada titik tinggi atau sulit dijangkau dengan metode rope access. Ruang lingkup pemeriksaan, metode NDT, kualifikasi personel, dan format laporan ditetapkan sesuai kebutuhan proyek.",
     "ctas": [
       {
         "label": "Minta penawaran",
@@ -26,12 +26,12 @@
   },
   "card": {
     "icon": "search",
-    "summary": "Inspeksi visual jarak dekat dan pengujian tak merusak (NDT) pada struktur, tangki, menara, dan cerobong — menjangkau titik inspeksi tanpa perancah, dengan dokumentasi yang siap diaudit."
+    "summary": "Inspeksi visual jarak dekat dan dukungan akses NDT pada struktur, tangki, menara, dan cerobong, dengan lingkup dan kualifikasi personel sesuai proyek."
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## Mengapa akses tali untuk inspeksi\n\nInspeksi sering hanya membutuhkan waktu singkat di setiap titik, tetapi titiknya tersebar di ketinggian. Membangun perancah untuk itu memakan waktu dan biaya yang tidak sebanding. Tim akses tali menjangkau titik demi titik dalam satu hari kerja dan menyerahkan data pada hari yang sama atau berikutnya.\n\n## Siapa yang melakukan pengujian\n\nInspeksi visual dilakukan oleh teknisi akses tali yang terlatih membaca kondisi struktur. Untuk metode NDT seperti pengukuran ketebalan ultrasonik (UT), magnetic particle (MPI), atau penetrant (PT), pengujian dilakukan oleh personel yang memiliki kualifikasi untuk metode tersebut, dengan teknisi akses tali menyiapkan akses dan keselamatannya.\n\n## Data yang dapat dipakai\n\nSetiap temuan dicatat dengan lokasi, foto, dan hasil pengukuran, sehingga laporan dapat dipakai untuk keputusan perawatan, audit, maupun perbandingan inspeksi berikutnya."
+      "body": "## Pembagian tanggung jawab\n\nTeknisi akses tali bertugas menyediakan akses dan menjaga keselamatan sistem kerja sesuai kompetensinya. Pengujian NDT dilakukan dan/atau disahkan oleh personel yang memiliki kualifikasi sesuai metode yang digunakan. Nama metode dan kualifikasi aktual dijelaskan dalam penawaran.\n\n## Hasil pekerjaan\n\nKeluaran dapat mencakup catatan inspeksi, foto temuan, lokasi pemeriksaan, hasil pengukuran, serta rekomendasi tindak lanjut apabila termasuk dalam lingkup kontrak. Standar, format laporan, dan pemeriksaan mutu disepakati sebelum pekerjaan dimulai.\n\n## Informasi yang dibutuhkan\n\nSampaikan jenis aset, material, area inspeksi, metode yang diminta, akses yang tersedia, riwayat inspeksi, standar acuan klien, dan jadwal pekerjaan."
     },
     {
       "type": "lists",
@@ -42,12 +42,10 @@
           "icon": "clipboard",
           "title": "Lingkup pekerjaan",
           "items": [
-            "Inspeksi visual jarak dekat struktur baja dan beton",
-            "Pengukuran ketebalan ultrasonik (UT) pada tangki, pipa, dan cerobong",
-            "Inspeksi las dengan MPI atau PT oleh personel berkualifikasi",
-            "Pemetaan korosi dan retak",
-            "Inspeksi fasad dan elemen gedung",
-            "Dokumentasi foto dan video per titik"
+            "Inspeksi visual jarak dekat pada struktur baja, beton, dan elemen gedung",
+            "Dukungan akses untuk pengukuran ketebalan ultrasonik (UT), sesuai ruang lingkup dan personel yang kompeten",
+            "Dukungan akses untuk MPI atau PT bila termasuk dalam penawaran dan dilakukan personel berkualifikasi",
+            "Dokumentasi foto, lokasi temuan, dan pencatatan hasil sesuai format yang disepakati"
           ]
         },
         {
@@ -65,10 +63,10 @@
           "icon": "check-circle",
           "title": "Yang Anda terima",
           "items": [
-            "Laporan inspeksi dengan foto per temuan",
-            "Data pengukuran dalam format yang dapat diaudit",
-            "Rekomendasi tindakan dengan skala prioritas",
-            "Arsip foto dan video terindeks"
+            "Catatan inspeksi dan foto temuan",
+            "Lokasi pemeriksaan dan hasil pengukuran",
+            "Rekomendasi tindak lanjut bila termasuk lingkup",
+            "Format laporan sesuai kesepakatan"
           ]
         }
       ]
@@ -90,7 +88,7 @@
         },
         {
           "title": "3. Pelaksanaan",
-          "text": "Tim teknisi bersertifikat Kemnaker bekerja dengan pengawas di lokasi; area di bawah titik kerja diamankan.",
+          "text": "Tim teknisi akses tali bekerja sesuai kompetensi dan tugasnya, dengan pengawas di lokasi; area di bawah titik kerja diamankan.",
           "bullets": []
         },
         {
@@ -107,22 +105,22 @@
       "items": [
         {
           "q": "Apakah hasil inspeksi bisa dipakai untuk audit?",
-          "a": "Ya. Laporan mencantumkan lokasi, metode, foto, dan hasil pengukuran setiap titik, sehingga dapat ditelusuri dan dibandingkan dengan inspeksi berikutnya."
+          "a": "Laporan dapat mencantumkan lokasi, metode, foto, dan hasil pengukuran setiap titik. Apakah laporan memenuhi kebutuhan audit Anda bergantung pada standar acuan, format, dan pemeriksaan mutu yang disepakati di awal."
         },
         {
           "q": "Berapa lama inspeksi berlangsung?",
-          "a": "Tergantung jumlah titik dan ketinggian. Sebagai gambaran, pemasangan sistem akses tali biasanya hanya beberapa jam, sehingga sebagian besar waktu dipakai untuk inspeksi itu sendiri."
+          "a": "Tergantung jumlah titik, ketinggian, akses, dan metode pemeriksaan. Perkiraan waktu disampaikan dalam penawaran setelah peninjauan awal."
         },
         {
-          "q": "Apakah perlu shutdown?",
-          "a": "Inspeksi visual dan sebagian besar NDT dapat dilakukan saat aset beroperasi, selama izin kerja dan kondisi keselamatan terpenuhi."
+          "q": "Apakah aset perlu berhenti beroperasi?",
+          "a": "Tergantung jenis aset, metode, dan hasil penilaian risiko. Kebutuhan isolasi atau penghentian operasi dibahas bersama pengelola lokasi sebelum pekerjaan."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Ceritakan pekerjaan Anda",
-      "text": "Kirim lokasi, jenis bangunan atau aset, dan target waktu. Kami balas dengan penawaran tertulis, umumnya pada hari kerja yang sama.",
+      "text": "Kirim lokasi, jenis bangunan atau aset, foto area kerja, dan target waktu. Tim kami akan meninjau kebutuhan dan menyiapkan penawaran tertulis.",
       "button": {
         "label": "Diskusikan via WhatsApp",
         "href": "#whatsapp"
@@ -130,5 +128,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "Inspeksi Visual & NDT"
 }

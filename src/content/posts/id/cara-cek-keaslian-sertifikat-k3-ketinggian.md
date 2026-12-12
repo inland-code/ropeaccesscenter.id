@@ -3,8 +3,8 @@ translationKey: post-verify-certificate
 slug: cara-cek-keaslian-sertifikat-k3-ketinggian
 title: "Cara Memeriksa Keaslian Sertifikat dan Lisensi K3 Ketinggian"
 seo:
-  title: "Cara Cek Keaslian Sertifikat & Lisensi K3 Ketinggian"
-  description: "Panduan memeriksa sertifikat dan lisensi K3 TKPK atau TKBT: dokumen yang harus ada, data yang dicocokkan, tanda bahaya, dan ke mana konfirmasi."
+  title: "Cara Memeriksa Sertifikat K3 Ketinggian | TKPK & TKBT"
+  description: "Periksa sertifikat dan lisensi K3 ketinggian melalui data penerbit, identitas, skema, nomor dokumen, masa berlaku, dan kanal verifikasi resmi."
 excerpt: "Sebelum menugaskan teknisi di ketinggian, pastikan sertifikat dan lisensi K3-nya asli dan masih berlaku. Ini langkah praktis yang bisa dilakukan perusahaan."
 category: kepatuhan
 image: artikel/cara-cek-keaslian-sertifikat-k3-ketinggian.jpg

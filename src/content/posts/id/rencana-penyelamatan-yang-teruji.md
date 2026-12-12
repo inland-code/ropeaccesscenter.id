@@ -3,8 +3,8 @@ translationKey: post-tested-rescue-plan
 slug: rencana-penyelamatan-yang-teruji
 title: "Rencana Penyelamatan yang Belum Diuji Bukanlah Rencana"
 seo:
-  title: "Rencana Penyelamatan yang Belum Diuji Bukanlah Rencana"
-  description: "Mengapa rencana penyelamatan harus diuji di lokasi nyata, cara mengukur waktu respons, dan tiga kesalahan yang paling sering ditemukan saat audit."
+  title: "Rencana Penyelamatan Kerja di Ketinggian Harus Diuji"
+  description: "Mengapa rencana penyelamatan perlu diuji dan disesuaikan dengan lokasi, personel, peralatan, komunikasi, serta skenario darurat yang realistis."
 excerpt: "Suspension trauma dapat menjadi fatal dalam belasan menit. Namun sebagian besar dokumen rencana penyelamatan tidak pernah dijalankan sekali pun sebelum insiden nyata."
 category: keselamatan
 image: artikel/rencana-penyelamatan-yang-teruji.jpg

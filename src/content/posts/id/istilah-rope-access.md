@@ -3,8 +3,8 @@ translationKey: post-glossary
 slug: istilah-rope-access
 title: "Kamus Istilah Rope Access: 30 Istilah Penting dari Angkur sampai Y-Hang"
 seo:
-  title: "Kamus Istilah Rope Access: 30 Istilah Penting"
-  description: "Kamus istilah rope access dan K3 ketinggian dalam bahasa Indonesia: angkur, rebelay, descender, ascender, backup device, TKPK, TKBT, lisensi K3, dan lainnya."
+  title: "Kamus Istilah Rope Access dan K3 Ketinggian"
+  description: "Pahami istilah penting rope access dan K3 ketinggian, mulai dari angkur dan descender hingga TKPK, TKBT, serta perangkat keselamatan."
 excerpt: "Baru mengenal dunia akses tali? Kumpulan istilah yang paling sering dipakai teknisi, pengawas, dan HSE — dijelaskan singkat dalam bahasa sehari-hari."
 category: sertifikasi
 image: artikel/istilah-rope-access.jpg

@@ -6,12 +6,12 @@
   "contentStatus": "review",
   "seo": {
     "title": "Pelatihan K3 Ketinggian TKPK & TKBT Kemnaker | RAC",
-    "description": "Program pelatihan RAC bersertifikat Kemnaker RI: TKPK Tingkat 1–3 untuk akses tali dan TKBT Tingkat 1–2 untuk bangunan tinggi. Kelas reguler dan in-house."
+    "description": "Pelatihan TKPK Tingkat 1–3 dan TKBT Tingkat 1–2 untuk pekerjaan di ketinggian. Pelajari program, prasyarat, jadwal, dan proses pendaftaran RAC."
   },
   "hero": {
-    "eyebrow": "Pelatihan",
-    "title": "Pelatihan yang Menyiapkan Anda untuk Hari Kerja, Bukan Hanya Ujian",
-    "body": "Pelatihan K3 kerja di ketinggian bersertifikat Kemnaker RI — dari nol pengalaman hingga supervisor, untuk akses tali (TKPK) maupun bangunan tinggi (TKBT).",
+    "eyebrow": "Pelatihan K3 ketinggian yang berorientasi pada kompetensi kerja",
+    "title": "Pilih Program Pelatihan sesuai Jenis Pekerjaan",
+    "body": "RAC menyelenggarakan program pelatihan TKPK dan TKBT bersertifikat Kemnaker RI sesuai skema yang tersedia. Pilihan program ditentukan oleh jenis pekerjaan, pengalaman, persyaratan peserta, dan tingkat kompetensi yang dituju.",
     "ctas": [
       {
         "label": "Lihat jadwal kelas",
@@ -19,7 +19,7 @@
         "variant": "dark"
       },
       {
-        "label": "Tanya via WhatsApp",
+        "label": "Konsultasi program",
         "href": "#whatsapp",
         "variant": "outline"
       }
@@ -55,26 +55,26 @@
     {
       "type": "value-cards",
       "eyebrow": "Cara mendaftar",
-      "title": "Empat langkah menuju sertifikat Kemnaker",
+      "title": "Alur pendaftaran",
       "items": [
         {
-          "title": "1. Konsultasi",
-          "text": "Ceritakan pekerjaan dan pengalaman Anda; kami bantu memilih program dan tingkat yang tepat.",
+          "title": "1. Pilih program",
+          "text": "Hubungi RAC dan tentukan program yang sesuai dengan tugas yang akan dijalankan.",
           "bullets": []
         },
         {
-          "title": "2. Pendaftaran & berkas",
-          "text": "Kirim data diri, surat keterangan sehat, dan bukti pengalaman (untuk Tingkat 2 dan 3).",
+          "title": "2. Periksa persyaratan",
+          "text": "Periksa persyaratan usia, kesehatan, pengalaman, dan dokumen peserta.",
           "bullets": []
         },
         {
-          "title": "3. Pelatihan",
-          "text": "Teori dan praktik di ketinggian dengan pendampingan instruktur hingga siap uji.",
+          "title": "3. Konfirmasi",
+          "text": "Konfirmasi jadwal, lokasi, biaya, dan ketentuan penyelenggaraan sebelum pembayaran.",
           "bullets": []
         },
         {
-          "title": "4. Uji & sertifikat",
-          "text": "Uji kompetensi sesuai ketentuan Kemnaker; peserta yang lulus menerima sertifikat dan lisensi K3.",
+          "title": "4. Pelatihan & asesmen",
+          "text": "Lengkapi pendaftaran, lalu ikuti pelatihan serta uji kompetensi sesuai ketentuan Kemnaker.",
           "bullets": []
         }
       ]
@@ -110,5 +110,5 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12"
 }

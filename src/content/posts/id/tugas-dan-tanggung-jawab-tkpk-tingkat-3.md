@@ -3,8 +3,8 @@ translationKey: post-tkpk3-duties
 slug: tugas-dan-tanggung-jawab-tkpk-tingkat-3
 title: "Tugas dan Tanggung Jawab TKPK Tingkat 3 di Lokasi Kerja"
 seo:
-  title: "Tugas dan Tanggung Jawab TKPK Tingkat 3 (Pengawas)"
-  description: "Apa saja tugas TKPK Tingkat 3 sebagai pengawas akses tali: perencanaan, penilaian risiko, rencana penyelamatan, inspeksi, dan memimpin tim di lapangan."
+  title: "Tugas TKPK Tingkat 3 sebagai Supervisor Akses Tali"
+  description: "Pelajari peran supervisor TKPK Tingkat 3 dalam perencanaan, penilaian risiko, pengawasan personel, inspeksi, dan rencana penyelamatan."
 excerpt: "TKPK Tingkat 3 adalah pengawas akses tali. Inilah tugas hariannya di lapangan, bedanya dengan TKPK 1 dan 2, dan kapan sebuah proyek wajib memilikinya."
 category: karier
 image: artikel/tugas-dan-tanggung-jawab-tkpk-tingkat-3.jpg

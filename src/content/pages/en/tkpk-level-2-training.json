@@ -5,15 +5,15 @@
   "contentStatus": "review",
   "seo": {
     "title": "TKPK Level 2 Rope Access Training (Kemnaker) | RAC",
-    "description": "For TKPK Level 1 holders ready to rig their own anchor systems, handle loads with pulley systems, perform advanced rescues, and supervise Level 1 technicians."
+    "description": "TKPK Level 2 training for advanced rope access competence. Check the prerequisites, content, assessment, and class schedule with Rope Access Center."
   },
   "hero": {
     "eyebrow": "Kemnaker RI · TKPK Level 2",
-    "title": "TKPK Level 2 Training — Advanced Rope Access Technician",
-    "body": "For TKPK Level 1 holders ready to rig their own anchor systems, handle loads with pulley systems, perform advanced rescues, and supervise Level 1 technicians.",
+    "title": "TKPK Level 2 Training — Advanced Rope Access Competence",
+    "body": "TKPK Level 2 is for personnel who meet the previous level’s prerequisites and are ready to raise their technical competence and responsibilities under the scheme.",
     "ctas": [
       {
-        "label": "Enrol via WhatsApp",
+        "label": "Discuss TKPK 2 requirements",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -81,7 +81,7 @@
   "sections": [
     {
       "type": "prose",
-      "body": "## Who this programme is for\n\nThis programme is for TKPK Level 1 technicians who already work on rope regularly and are taking on rigging and responsibility for a teammate’s safety.\n\n## Why a Kemnaker certificate\n\n[Ministry of Manpower Regulation 9/2016](https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-ketenagakerjaan-nomor-9-tahun-2016) requires work at height to be carried out by competent workers. The certificate and K3 licence issued by Indonesia’s Ministry of Manpower (Kemnaker RI) are nationally recognised proof of competence, checked by labour inspectors, contractors, and building managers alike. Read more about the [TKPK and TKBT schemes](/en/certification/).\n\n## How we teach\n\nTheory and practice run side by side: every topic is practised at height under instructor supervision and repeated until it is right. Training equipment is provided; trainees only need safety boots and work clothing.\n\n## After you qualify\n\nOnce you have built up enough working experience, the next step is [TKPK Level 3](/en/tkpk-level-3-training/)."
+      "body": "## Core competences\n\n- Setting up and inspecting rope access systems within the scope of competence.\n- Using hauling or pulley systems per the syllabus and procedures.\n- Handling emergencies and rescue under the training scheme.\n- Coordinating and supervising entry-level technicians within the limits of authority.\n\n## Prerequisites\n\nParticipants need to show proof of the previous level and any experience or documents the scheme requires. RAC checks participant documents before confirming eligibility.\n\n## Training outcome\n\nCompetence is assessed through the process set by the organiser and the Kemnaker scheme. Attending does not automatically guarantee a pass or a licence. Learn more about the [TKPK and TKBT schemes](/en/certification/).\n\n## After you pass\n\nOnce you have enough work experience, the next step is [TKPK Level 3](/en/tkpk-level-3-training/)."
     },
     {
       "type": "lists",
@@ -130,7 +130,7 @@
         },
         {
           "q": "What is tested for TKPK Level 2?",
-          "a": "The competency test covers theory and practice: work-at-height regulation, equipment inspection, technique for the grade, and rescue. Successful candidates receive a competency certificate and K3 licence from Kemnaker RI."
+          "a": "The competence assessment covers theory and practice under the Kemnaker scheme: K3 regulations for work at height, equipment inspection, techniques for the level, and rescue. K3 certificates and licences are issued to participants who meet the requirements and are assessed as competent."
         },
         {
           "q": "How do I prove my hours for TKPK Level 2?",
@@ -160,5 +160,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "TKPK Level 2"
 }

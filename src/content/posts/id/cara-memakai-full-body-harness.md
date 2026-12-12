@@ -3,8 +3,8 @@ translationKey: post-wear-harness
 slug: cara-memakai-full-body-harness
 title: "Cara Memakai Full Body Harness dengan Benar: 7 Langkah dan Kesalahan Umum"
 seo:
-  title: "Cara Memakai Full Body Harness dengan Benar (7 Langkah)"
-  description: "Langkah memakai full body harness dengan benar: pemeriksaan, posisi tali bahu dan paha, kekencangan, uji gantung, dan kesalahan yang sering terjadi."
+  title: "Cara Memeriksa dan Memakai Full Body Harness"
+  description: "Panduan pemeriksaan dan pemakaian full body harness berdasarkan instruksi produsen, kecocokan ukuran, inspeksi, dan pelatihan pengguna."
 excerpt: "Harness yang longgar atau terpasang terbalik bisa melukai saat menahan jatuh. Tujuh langkah memakainya dengan benar, plus kesalahan yang paling sering kami temui."
 category: peralatan
 image: artikel/cara-memakai-full-body-harness.jpg

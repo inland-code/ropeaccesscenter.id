@@ -5,12 +5,12 @@
   "contentStatus": "review",
   "seo": {
     "title": "Visual Inspection & NDT by Rope Access | RAC",
-    "description": "Close visual inspection and NDT (ultrasonic thickness, weld testing) on structures, tanks, towers, and chimneys by rope access — no scaffolding, audit-ready data."
+    "description": "Visual inspection and rope access support for examining structures, tanks, pipes, towers, and stacks. NDT is carried out by qualified personnel."
   },
   "hero": {
     "eyebrow": "Industrial Services",
-    "title": "Visual Inspection & NDT by Rope Access",
-    "body": "Close visual inspection and non-destructive testing (NDT) of structures, tanks, towers, and chimneys — reaching inspection points without scaffolding, with audit-ready records.",
+    "title": "Visual Inspection and NDT in Hard-to-Reach Areas",
+    "body": "RAC supports inspections at high or hard-to-reach points using rope access. The inspection scope, NDT methods, personnel qualifications, and report format are set to suit the project.",
     "ctas": [
       {
         "label": "Request a quotation",
@@ -26,12 +26,12 @@
   },
   "card": {
     "icon": "search",
-    "summary": "Close visual inspection and non-destructive testing (NDT) of structures, tanks, towers, and chimneys — reaching inspection points without scaffolding, with audit-ready records."
+    "summary": "Close visual inspection and NDT access support on structures, tanks, towers, and stacks, with scope and personnel qualifications set per project."
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## Why rope access for inspection\n\nInspection often needs only a short time at each point, but the points are spread out at height. Scaffolding for that costs time and money out of proportion to the job. A rope access team reaches point after point in a working day and hands over data the same or next day.\n\n## Who does the testing\n\nVisual inspection is carried out by rope access technicians trained to read structural condition. For NDT methods such as ultrasonic thickness (UT), magnetic particle (MPI), or penetrant testing (PT), testing is done by personnel qualified in that method, with the rope access technicians providing access and safety.\n\n## Data you can use\n\nEvery finding is logged with location, photos, and measurements, so the report supports maintenance decisions, audits, and comparison with the next inspection."
+      "body": "## Division of responsibilities\n\nRope access technicians provide access and keep the work system safe within their competence. NDT is performed and/or signed off by personnel qualified for the method used. The method and actual qualifications are stated in the quotation.\n\n## Deliverables\n\nOutputs can include inspection notes, photos of findings, inspection locations, measurement results, and follow-up recommendations where included in the contract. The standard, report format, and quality checks are agreed before work starts.\n\n## Information we need\n\nShare the asset type, material, inspection area, requested methods, available access, inspection history, your reference standards, and the work schedule."
     },
     {
       "type": "lists",
@@ -42,12 +42,10 @@
           "icon": "clipboard",
           "title": "Scope of work",
           "items": [
-            "Close visual inspection of steel and concrete structures",
-            "Ultrasonic thickness (UT) on tanks, pipes, and chimneys",
-            "Weld inspection by MPI or PT by qualified personnel",
-            "Corrosion and crack mapping",
-            "Façade and building element inspection",
-            "Photo and video records per point"
+            "Close visual inspection of steel, concrete, and building elements",
+            "Access support for ultrasonic thickness testing (UT), within scope and with competent personnel",
+            "Access support for MPI or PT where included in the quote and performed by qualified personnel",
+            "Photo documentation, finding locations, and results recorded in the agreed format"
           ]
         },
         {
@@ -65,10 +63,10 @@
           "icon": "check-circle",
           "title": "What you receive",
           "items": [
-            "An inspection report with photos per finding",
-            "Measurement data in an auditable format",
-            "Prioritised recommendations",
-            "An indexed photo and video archive"
+            "Inspection notes and photos of findings",
+            "Inspection locations and measurement results",
+            "Follow-up recommendations where in scope",
+            "Report format as agreed"
           ]
         }
       ]
@@ -90,7 +88,7 @@
         },
         {
           "title": "3. Delivery",
-          "text": "A team of Kemnaker-certified technicians works with a supervisor on site; the area below the work zone is secured.",
+          "text": "Rope access technicians work within their competence and assigned role, with a supervisor on site; the area below the work is secured.",
           "bullets": []
         },
         {
@@ -107,22 +105,22 @@
       "items": [
         {
           "q": "Can the inspection results be used for audits?",
-          "a": "Yes. The report lists location, method, photos, and measurements for every point, so it is traceable and comparable with the next inspection."
+          "a": "Reports can record the location, method, photos, and measurements for each point. Whether a report meets your audit needs depends on the reference standard, format, and quality checks agreed at the start."
         },
         {
           "q": "How long does an inspection take?",
-          "a": "It depends on the number of points and the height. Rigging a rope access system usually takes only a few hours, so most of the time goes into the inspection itself."
+          "a": "It depends on the number of points, height, access, and inspection methods. An estimate is given in the quotation after the initial review."
         },
         {
-          "q": "Is a shutdown needed?",
-          "a": "Visual inspection and most NDT can be done while the asset is operating, provided the permit to work and safety conditions are met."
+          "q": "Does the asset need to stop operating?",
+          "a": "It depends on the asset, the method, and the risk assessment. Any isolation or shutdown needs are discussed with site management before work starts."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Tell us about the job",
-      "text": "Send the location, the type of building or asset, and your target dates. We reply with a written quotation, usually the same working day.",
+      "text": "Send the location, building or asset type, photos of the work area, and target dates. Our team will review your needs and prepare a written quotation.",
       "button": {
         "label": "Discuss on WhatsApp",
         "href": "#whatsapp"
@@ -130,5 +128,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "Visual Inspection & NDT"
 }

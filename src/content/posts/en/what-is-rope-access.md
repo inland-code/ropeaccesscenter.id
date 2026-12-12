@@ -3,8 +3,8 @@ translationKey: post-what-is-rope-access
 slug: what-is-rope-access
 title: "What Is Rope Access? Meaning, How It Works, and the Rules in Indonesia"
 seo:
-  title: "What Is Rope Access? How It Works & Rules in Indonesia"
-  description: "What rope access means, how the two-rope system works, when it beats a gondola or scaffolding, and the work-at-height safety rules that apply in Indonesia."
+  title: "What Is Rope Access? Meaning and Working Principles"
+  description: "Learn what rope access is, how the working and safety systems function, example uses, the method’s limits, and K3 planning for the work."
 excerpt: "A method of working at height with two independent rope systems. How it works, when it is the right choice, and the rules that apply in Indonesia."
 category: keselamatan
 image: artikel/apa-itu-rope-access.jpg

@@ -5,16 +5,16 @@
   "navLabel": "Layanan",
   "contentStatus": "review",
   "seo": {
-    "title": "Jasa Akses Tali Industri: Inspeksi, Perawatan & Rescue · RAC",
-    "description": "Jasa rope access RAC: pembersihan kaca & fasad gedung, perawatan dan perbaikan di ketinggian, inspeksi & NDT, standby rescue, dan penyediaan teknisi Kemnaker."
+    "title": "Jasa Rope Access Industri: Inspeksi, Perawatan & Rescue | RAC",
+    "description": "Jasa rope access untuk inspeksi, perawatan fasad, perbaikan struktur, standby rescue, dan penyediaan teknisi. Diskusikan kebutuhan proyek bersama RAC."
   },
   "hero": {
-    "eyebrow": "Layanan",
-    "title": "Pekerjaan di Ketinggian, Dikerjakan dengan Benar",
-    "body": "Pembersihan kaca, perawatan fasad, perbaikan, inspeksi, dan penyelamatan di ketinggian — tanpa perancah, tanpa gondola, dikerjakan teknisi bersertifikat Kemnaker.",
+    "eyebrow": "Layanan Rope Access untuk Gedung dan Industri",
+    "title": "Pekerjaan di Ketinggian dengan Perencanaan yang Jelas",
+    "body": "RAC mendukung pekerjaan pada area tinggi atau sulit dijangkau melalui metode akses tali. Setiap kebutuhan ditinjau berdasarkan jenis aset, akses, kondisi lokasi, ruang lingkup, dan persyaratan keselamatan.",
     "ctas": [
       {
-        "label": "Minta penawaran",
+        "label": "Minta konsultasi dan penawaran",
         "href": "#whatsapp",
         "variant": "whatsapp"
       }
@@ -25,8 +25,39 @@
       "type": "page-cards",
       "eyebrow": "Layanan",
       "title": "Layanan akses tali industri",
-      "intro": "Setiap penugasan dimulai dengan penilaian risiko tertulis dan rencana penyelamatan yang disetujui pengawas — sebelum satu orang pun menyentuh tali.",
+      "intro": "Inspeksi visual dan dukungan NDT, pembersihan kaca dan perawatan fasad, perbaikan di ketinggian, standby rescue, serta penyediaan teknisi TKPK/TKBT sesuai kebutuhan dan kualifikasi proyek.",
       "of": "service"
+    },
+    {
+      "type": "value-cards",
+      "eyebrow": "Cara kerja",
+      "title": "Tahapan penanganan proyek",
+      "items": [
+        {
+          "title": "1. Informasi awal",
+          "text": "Pengumpulan informasi aset, lokasi, jenis pekerjaan, dan target waktu.",
+          "bullets": []
+        },
+        {
+          "title": "2. Peninjauan",
+          "text": "Peninjauan akses, potensi bahaya, serta kelayakan metode rope access.",
+          "bullets": []
+        },
+        {
+          "title": "3. Perencanaan",
+          "text": "Penetapan personel, metode kerja, pengendalian risiko, dan rencana penyelamatan.",
+          "bullets": []
+        },
+        {
+          "title": "4. Pelaksanaan",
+          "text": "Pelaksanaan, pemeriksaan hasil, dan penyerahan dokumentasi sesuai kesepakatan.",
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "body": "## Kapan rope access dipertimbangkan?\n\nMetode ini dapat dipertimbangkan ketika titik kerja sulit dijangkau, kebutuhan akses bersifat sementara, atau pemasangan perancah/gondola tidak praktis. Pemilihan metode tetap harus didasarkan pada penilaian teknis dan risiko lokasi.\n\n## Informasi untuk penawaran\n\nSiapkan lokasi proyek, jenis aset, foto area kerja, ruang lingkup, perkiraan volume, jadwal, persyaratan induksi/izin kerja, dan kebutuhan dokumen. Informasi ini membantu tim melakukan penilaian awal."
     },
     {
       "type": "testimonials",
@@ -57,7 +88,7 @@
     {
       "type": "cta",
       "title": "Minta penawaran tertulis",
-      "text": "Kirim lokasi, jenis aset, dan target waktu. Penilaian risiko awal dan penawaran umumnya kami kirim pada hari kerja yang sama.",
+      "text": "Kirim lokasi, jenis aset, foto area kerja, dan target waktu. Tim kami akan melakukan penilaian awal dan menyiapkan penawaran tertulis.",
       "button": {
         "label": "Konsultasi via WhatsApp",
         "href": "#whatsapp"
@@ -65,5 +96,5 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12"
 }

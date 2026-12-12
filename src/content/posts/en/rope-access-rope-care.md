@@ -3,8 +3,8 @@ translationKey: post-rope-care
 slug: rope-access-rope-care
 title: "Rope Access Rope Care: Washing, Storage, and When to Retire a Rope"
 seo:
-  title: "Rope Access Rope Care and When to Retire a Rope"
-  description: "How to care for rope access kernmantle rope: tactile inspection, correct washing, UV-safe storage, and the signs a rope must be retired."
+  title: "Rope Access Rope Care: Inspection & Retirement"
+  description: "A general guide to rope access rope care: checks before and after use, storage, record keeping, and criteria for quarantining equipment."
 excerpt: "Rope is a rope access technician's lifeline. How to inspect, wash, and store rope correctly, and the signs it must be retired immediately."
 category: peralatan
 image: artikel/perawatan-tali-rope-access.jpg

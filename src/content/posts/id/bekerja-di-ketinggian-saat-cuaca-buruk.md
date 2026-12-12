@@ -4,7 +4,7 @@ slug: bekerja-di-ketinggian-saat-cuaca-buruk
 title: "Bekerja di Ketinggian saat Hujan, Angin, dan Petir: Kapan Harus Berhenti"
 seo:
   title: "Kerja di Ketinggian saat Hujan, Angin & Petir"
-  description: "Risiko cuaca untuk kerja di ketinggian dan rope access: hujan, angin kencang, petir, panas. Cara menetapkan batas cuaca dan kapan harus berhenti."
+  description: "Panduan menilai kondisi cuaca untuk pekerjaan di ketinggian, menetapkan batas penghentian kerja, dan memastikan keputusan aman di lokasi."
 excerpt: "Cuaca adalah bahaya yang paling sering diremehkan di pekerjaan ketinggian. Ini dampak hujan, angin, petir, dan panas, serta cara menetapkan batas aman sebelum bekerja."
 category: keselamatan
 image: artikel/bekerja-di-ketinggian-saat-cuaca-buruk.jpg

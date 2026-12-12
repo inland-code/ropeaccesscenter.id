@@ -3,8 +3,8 @@ translationKey: post-rope-access-salary
 slug: gaji-teknisi-rope-access
 title: "Gaji Teknisi Rope Access di Indonesia 2026: Kisaran, Faktor, dan Cara Naik"
 seo:
-  title: "Gaji Teknisi Rope Access di Indonesia 2026"
-  description: "Kisaran gaji teknisi rope access dan gondola di Indonesia dari lowongan publik 2026, faktor yang memengaruhinya, dan peran sertifikat TKPK."
+  title: "Gaji Teknisi Rope Access di Indonesia: Faktor Penentu"
+  description: "Faktor yang memengaruhi penghasilan teknisi rope access di Indonesia, seperti kompetensi, pengalaman, lokasi, jenis proyek, dan pola kerja."
 excerpt: "Berapa gaji teknisi rope access di Indonesia? Kisaran dari lowongan publik, faktor yang membuatnya naik, dan peran sertifikat TKPK dalam karier Anda."
 category: karier
 image: artikel/gaji-teknisi-rope-access.jpg

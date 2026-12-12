@@ -3,8 +3,8 @@ translationKey: post-prepare-tkpk-1
 slug: persiapan-ikut-pelatihan-tkpk-1
 title: "Persiapan Sebelum Ikut Pelatihan TKPK 1: Syarat, Kondisi Fisik, dan Apa yang Dibawa"
 seo:
-  title: "Persiapan Ikut Pelatihan TKPK 1: Syarat & Bekal"
-  description: "Persiapan pelatihan rope access TKPK 1 Kemnaker: syarat peserta, surat sehat, latihan fisik ringan, perlengkapan pribadi, dan gambaran kelasnya."
+  title: "Persiapan Pelatihan TKPK Tingkat 1 | RAC"
+  description: "Persiapan mengikuti TKPK Tingkat 1: persyaratan peserta, dokumen administrasi, kondisi kesehatan, perlengkapan pribadi, dan gambaran pelatihan."
 excerpt: "Baru pertama kali ikut pelatihan rope access? Ini persiapan yang membuat lima hari pelatihan TKPK 1 terasa lebih ringan dan hasilnya lebih maksimal."
 category: sertifikasi
 image: artikel/persiapan-ikut-pelatihan-tkpk-1.jpg

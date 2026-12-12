@@ -3,8 +3,8 @@ translationKey: post-irata-vs-tkpk
 slug: sertifikat-irata-vs-tkpk-kemnaker
 title: "Sertifikat IRATA vs TKPK Kemnaker: Mana yang Dibutuhkan untuk Kerja di Indonesia?"
 seo:
-  title: "IRATA vs TKPK Kemnaker: Mana yang Dibutuhkan?"
-  description: "Beda sertifikat IRATA dan TKPK Kemnaker: penerbit, jenjang, syarat naik tingkat, masa berlaku, dan mana yang wajib untuk kerja di Indonesia."
+  title: "IRATA vs TKPK Kemnaker: Perbedaan Sertifikasi"
+  description: "Pahami perbedaan skema IRATA dan TKPK Kemnaker, cakupan pengakuan, persyaratan, jenjang, serta kebutuhan proyek dan pemberi kerja."
 excerpt: "IRATA diakui internasional, TKPK diwajibkan regulasi Indonesia. Bedanya, kapan Anda butuh yang mana, dan mengapa banyak teknisi akhirnya memegang keduanya."
 category: sertifikasi
 image: artikel/sertifikat-irata-vs-tkpk-kemnaker.jpg

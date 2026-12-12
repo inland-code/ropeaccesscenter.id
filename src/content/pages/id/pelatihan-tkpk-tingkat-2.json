@@ -4,16 +4,16 @@
   "template": "course",
   "contentStatus": "review",
   "seo": {
-    "title": "Pelatihan TKPK Tingkat 2 Akses Tali Kemnaker | RAC",
-    "description": "Pelatihan TKPK Tingkat 2 Kemnaker RI: rigging titik tambat, sistem katrol, penyelamatan lanjutan, dan pengawasan teknisi Tingkat 1. Untuk pemegang TKPK 1."
+    "title": "Pelatihan TKPK Tingkat 2 Kemnaker untuk Akses Tali | RAC",
+    "description": "Pelatihan TKPK Tingkat 2 untuk kompetensi lanjutan akses tali. Cek prasyarat, materi, asesmen, dan jadwal kelas bersama Rope Access Center."
   },
   "hero": {
     "eyebrow": "Kemnaker RI · TKPK Tingkat 2",
-    "title": "Pelatihan TKPK Tingkat 2 — Teknisi Akses Tali Lanjutan",
-    "body": "Untuk pemegang TKPK Tingkat 1 yang siap memasang sistem tambat sendiri, menangani beban dengan sistem katrol, melakukan penyelamatan lanjutan, dan mengawasi teknisi Tingkat 1.",
+    "title": "Pelatihan TKPK Tingkat 2 — Kompetensi Lanjutan Akses Tali",
+    "body": "TKPK Tingkat 2 ditujukan bagi personel yang telah memenuhi prasyarat tingkat sebelumnya dan akan meningkatkan kompetensi teknis serta tanggung jawab kerja sesuai skema.",
     "ctas": [
       {
-        "label": "Daftar via WhatsApp",
+        "label": "Konsultasi persyaratan TKPK 2",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -81,7 +81,7 @@
   "sections": [
     {
       "type": "prose",
-      "body": "## Untuk siapa program ini\n\nProgram ini untuk teknisi TKPK Tingkat 1 yang sudah rutin bekerja di tali dan akan memegang peran memasang sistem serta menjaga keselamatan rekan satu tim.\n\n## Mengapa sertifikat Kemnaker\n\n[Permenaker No. 9 Tahun 2016](https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-ketenagakerjaan-nomor-9-tahun-2016) mewajibkan pekerjaan pada ketinggian dilakukan oleh tenaga kerja yang kompeten. Sertifikat dan lisensi K3 dari Kementerian Ketenagakerjaan RI adalah bukti kompetensi yang diakui secara nasional dan diperiksa oleh pengawas ketenagakerjaan, kontraktor, maupun pengelola gedung. Pelajari [skema TKPK dan TKBT](/sertifikasi/) selengkapnya.\n\n## Cara kami melatih\n\nTeori dan praktik dijalankan berdampingan: setiap materi langsung dipraktikkan di ketinggian dengan pengawasan instruktur, lalu diulang sampai benar. Peralatan latihan disediakan; peserta cukup membawa sepatu keselamatan dan pakaian kerja.\n\n## Setelah lulus\n\nSetelah mengumpulkan pengalaman kerja yang cukup, langkah berikutnya adalah [TKPK Tingkat 3](/pelatihan-tkpk-tingkat-3/)."
+      "body": "## Pokok kompetensi\n\n- Penyiapan dan pemeriksaan sistem akses tali sesuai ruang lingkup kompetensi.\n- Penggunaan sistem pengangkatan atau katrol sesuai materi dan prosedur.\n- Penanganan situasi darurat dan penyelamatan sesuai skema pelatihan.\n- Koordinasi dan pengawasan teknisi tingkat dasar sesuai batas kewenangan.\n\n## Prasyarat\n\nPeserta perlu menunjukkan bukti tingkat sebelumnya serta pengalaman atau dokumen lain yang dipersyaratkan skema. RAC memverifikasi dokumen peserta sebelum mengonfirmasi kelayakan pendaftaran.\n\n## Hasil pelatihan\n\nKompetensi dinilai melalui proses yang ditetapkan penyelenggara dan skema Kemnaker. Keikutsertaan tidak otomatis menjamin kelulusan atau penerbitan lisensi. Pelajari [skema TKPK dan TKBT](/sertifikasi/) selengkapnya.\n\n## Setelah lulus\n\nSetelah mengumpulkan pengalaman kerja yang cukup, langkah berikutnya adalah [TKPK Tingkat 3](/pelatihan-tkpk-tingkat-3/)."
     },
     {
       "type": "lists",
@@ -130,7 +130,7 @@
         },
         {
           "q": "Apa yang diuji untuk TKPK Tingkat 2?",
-          "a": "Uji kompetensi terdiri dari teori dan praktik: pemahaman regulasi K3 ketinggian, pemeriksaan peralatan, teknik kerja sesuai tingkat, dan penyelamatan. Peserta yang lulus menerima sertifikat kompetensi dan lisensi K3 dari Kemnaker RI."
+          "a": "Uji kompetensi terdiri dari teori dan praktik sesuai skema Kemnaker: pemahaman regulasi K3 ketinggian, pemeriksaan peralatan, teknik kerja sesuai tingkat, dan penyelamatan. Sertifikat dan lisensi K3 diterbitkan bagi peserta yang memenuhi persyaratan dan dinyatakan kompeten."
         },
         {
           "q": "Bagaimana membuktikan jam kerja untuk TKPK Tingkat 2?",
@@ -160,5 +160,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "TKPK Tingkat 2"
 }

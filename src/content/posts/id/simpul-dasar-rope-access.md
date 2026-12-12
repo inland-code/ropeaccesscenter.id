@@ -3,8 +3,8 @@ translationKey: post-rope-access-knots
 slug: simpul-dasar-rope-access
 title: "Simpul Dasar Rope Access: Figure Eight, Butterfly, Fisherman, dan Simpul Mati di Ujung Tali"
 seo:
-  title: "Simpul Dasar Rope Access dan Kegunaannya"
-  description: "Simpul yang paling sering dipakai dalam rope access: figure eight loop, alpine butterfly, double fisherman, dan stopper knot, beserta cara memeriksanya."
+  title: "Simpul Rope Access: Fungsi dan Pemeriksaan"
+  description: "Kenali simpul yang disebut dalam praktik rope access, fungsi penggunaannya, batasan, dan pentingnya pelatihan serta pemeriksaan oleh instruktur."
 excerpt: "Empat simpul yang dipakai hampir setiap hari oleh teknisi akses tali, fungsinya masing-masing, dan kebiasaan memeriksa yang mencegah kecelakaan."
 category: peralatan
 image: artikel/simpul-dasar-rope-access.jpg

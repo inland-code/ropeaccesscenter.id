@@ -5,15 +5,15 @@
   "contentStatus": "review",
   "seo": {
     "title": "Pelatihan TKPK Tingkat 3 Supervisor Akses Tali | RAC",
-    "description": "Pelatihan TKPK Tingkat 3 Kemnaker RI untuk supervisor akses tali: penilaian risiko, metode kerja, rencana penyelamatan, dan kepemimpinan tim."
+    "description": "Pelatihan TKPK Tingkat 3 untuk supervisor akses tali: perencanaan kerja, penilaian risiko, prosedur, pengawasan tim, dan rencana penyelamatan."
   },
   "hero": {
     "eyebrow": "Kemnaker RI · TKPK Tingkat 3",
     "title": "Pelatihan TKPK Tingkat 3 — Supervisor Akses Tali",
-    "body": "Tingkat tertinggi skema akses tali Kemnaker: merencanakan pekerjaan, menyusun prosedur dan rencana penyelamatan, serta bertanggung jawab atas keselamatan tim TKPK Tingkat 1 dan 2.",
+    "body": "TKPK Tingkat 3 berfokus pada tanggung jawab supervisor dalam merencanakan pekerjaan akses tali, mengendalikan risiko, dan memastikan tim bekerja sesuai prosedur serta kompetensinya.",
     "ctas": [
       {
-        "label": "Daftar via WhatsApp",
+        "label": "Tanyakan prasyarat TKPK Tingkat 3",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -81,7 +81,7 @@
   "sections": [
     {
       "type": "prose",
-      "body": "## Untuk siapa program ini\n\nProgram ini untuk teknisi TKPK Tingkat 2 berpengalaman yang akan memegang tanggung jawab penuh atas lokasi kerja akses tali.\n\n## Mengapa sertifikat Kemnaker\n\n[Permenaker No. 9 Tahun 2016](https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-ketenagakerjaan-nomor-9-tahun-2016) mewajibkan pekerjaan pada ketinggian dilakukan oleh tenaga kerja yang kompeten. Sertifikat dan lisensi K3 dari Kementerian Ketenagakerjaan RI adalah bukti kompetensi yang diakui secara nasional dan diperiksa oleh pengawas ketenagakerjaan, kontraktor, maupun pengelola gedung. Pelajari [skema TKPK dan TKBT](/sertifikasi/) selengkapnya.\n\n## Cara kami melatih\n\nTeori dan praktik dijalankan berdampingan: setiap materi langsung dipraktikkan di ketinggian dengan pengawasan instruktur, lalu diulang sampai benar. Peralatan latihan disediakan; peserta cukup membawa sepatu keselamatan dan pakaian kerja."
+      "body": "## Fokus kompetensi\n\n- Perencanaan metode kerja dan pengorganisasian tim.\n- Identifikasi bahaya dan penilaian risiko pekerjaan.\n- Penyusunan serta peninjauan rencana penyelamatan.\n- Pengawasan personel, peralatan, dan kepatuhan prosedur.\n- Koordinasi pekerjaan dan dokumentasi pelaksanaan.\n\n## Sasaran peserta\n\nProgram ditujukan bagi personel berpengalaman yang memenuhi prasyarat skema. Persyaratan tingkat sebelumnya, pengalaman, dan dokumen pendukung diverifikasi sebelum pendaftaran.\n\n## Tanggung jawab supervisor\n\nPeran supervisor mengikuti batas kompetensi, penugasan, dan prosedur perusahaan. Sertifikat pelatihan tidak menggantikan kewajiban pemberi kerja untuk menyediakan sistem kerja aman. Baca juga [tugas dan tanggung jawab TKPK Tingkat 3](/tugas-dan-tanggung-jawab-tkpk-tingkat-3/)."
     },
     {
       "type": "lists",
@@ -130,7 +130,7 @@
         },
         {
           "q": "Apa yang diuji untuk TKPK Tingkat 3?",
-          "a": "Uji kompetensi terdiri dari teori dan praktik: pemahaman regulasi K3 ketinggian, pemeriksaan peralatan, teknik kerja sesuai tingkat, dan penyelamatan. Peserta yang lulus menerima sertifikat kompetensi dan lisensi K3 dari Kemnaker RI."
+          "a": "Uji kompetensi terdiri dari teori dan praktik sesuai skema Kemnaker: pemahaman regulasi K3 ketinggian, pemeriksaan peralatan, teknik kerja sesuai tingkat, dan penyelamatan. Sertifikat dan lisensi K3 diterbitkan bagi peserta yang memenuhi persyaratan dan dinyatakan kompeten."
         },
         {
           "q": "Apa tanggung jawab pemegang TKPK Tingkat 3?",
@@ -160,5 +160,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "TKPK Tingkat 3"
 }

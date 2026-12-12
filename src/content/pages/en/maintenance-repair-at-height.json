@@ -4,13 +4,13 @@
   "template": "service",
   "contentStatus": "review",
   "seo": {
-    "title": "Rope Access Maintenance & Repair at Height | RAC",
-    "description": "Painting, roof repair, installation, and maintenance of towers, tanks, chimneys, and tall structures by rope access — no scaffolding, operations keep running."
+    "title": "Maintenance & Repair at Height | Rope Access RAC",
+    "description": "Maintenance and repair of tall structures by rope access: towers, tanks, stacks, roofs, and industrial facilities. Request an initial project review."
   },
   "hero": {
     "eyebrow": "Industrial Services",
-    "title": "Maintenance & Repair at Height",
-    "body": "Painting, repair, installation, and removal on towers, tanks, chimneys, roofs, and other tall structures — without scaffolding and without stopping operations longer than needed.",
+    "title": "Maintenance and Repair on Structures at Height",
+    "body": "RAC supports maintenance, installation, and repair work on buildings and industrial facilities. The scope and method are set based on the asset’s condition and a site review.",
     "ctas": [
       {
         "label": "Request a quotation",
@@ -26,12 +26,12 @@
   },
   "card": {
     "icon": "wrench",
-    "summary": "Painting, repair, installation, and removal on towers, tanks, chimneys, roofs, and other tall structures — without scaffolding and without stopping operations longer than needed."
+    "summary": "Painting, repairs, installation, and removal on towers, tanks, stacks, roofs, and other tall structures, based on a site review."
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## Why no scaffolding\n\nScaffolding a tall structure can take days to erect and strike, takes up space, and adds exposure for other workers. For local repairs, painting, or light installation, a rope access team rigs within hours and starts work. We break the costs down in our article on [rope access versus scaffolding](/en/rope-access-vs-scaffolding-inspection-cost/).\n\n## When scaffolding is still the right choice\n\nWe will tell you honestly: work that needs a wide platform for heavy materials, or very long stays at one point, usually suits scaffolding better. Our initial survey decides the most efficient method.\n\n## Working in live operations\n\nIn factories, warehouses, or buildings that keep operating, work is arranged with the site manager: permits to work, energy isolation where needed, and protection of the area below the work zone.\n\n## Need renovation or construction?\n\nFor work bigger than repairs at height — renovation, construction, or design — our group company [Inland](https://inland.co.id/en/services/) handles [contractor services](https://inland.co.id/en/contractor-services/) and [building maintenance](https://inland.co.id/en/building-maintenance-services/), while RAC delivers the parts that need rope access."
+      "body": "## Planning before execution\n\nEvery job is reviewed for loads and tools, structural condition, anchor points, chemical exposure, energy sources, exclusion zones, weather, and any isolation or shutdown needs. Not every job or load can be handled by rope access; for heavy materials or long work at one point, scaffolding may be better. We discuss the cost trade-off in [rope access versus scaffolding](/en/rope-access-vs-scaffolding-inspection-cost/).\n\n## Documentation\n\nProject documents follow the client’s requirements, including the method statement, risk assessment, permit to work, personnel records, equipment checks, and a completion report where agreed.\n\n## Information for a quotation\n\nShare the asset type, location, photos, details of the damage or work, materials, access, approximate quantities, and target dates.\n\n## Need renovation or construction?\n\nFor work beyond repairs at height, our group company [Inland](https://inland.co.id/en/services/) handles [contractor services](https://inland.co.id/en/contractor-services/) and [building maintenance](https://inland.co.id/en/building-maintenance-services/), while RAC handles the parts that need rope access."
     },
     {
       "type": "lists",
@@ -42,12 +42,10 @@
           "icon": "clipboard",
           "title": "Scope of work",
           "items": [
-            "Painting towers, tanks, chimneys, and steel structures",
-            "Repairing roofs, gutters, and wall cladding",
-            "Installing and removing signage, cables, netting, and lightning protection",
-            "Local concrete and corrosion repair",
-            "Sealant and waterproofing on high walls",
-            "Cleaning structures and ducts at height"
+            "Painting and coating to specification",
+            "Minor repairs to building or structural elements based on inspection and personnel competence",
+            "Installing or removing components that can be handled by rope access",
+            "Maintenance of roofs, towers, tanks, stacks, and other tall structures"
           ]
         },
         {
@@ -105,7 +103,7 @@
         },
         {
           "title": "3. Delivery",
-          "text": "A team of Kemnaker-certified technicians works with a supervisor on site; the area below the work zone is secured.",
+          "text": "Rope access technicians work within their competence and assigned role, with a supervisor on site; the area below the work is secured.",
           "bullets": []
         },
         {
@@ -122,22 +120,22 @@
       "items": [
         {
           "q": "What work suits rope access?",
-          "a": "Local work spread over many points — repainting, repairs, light installation, cleaning — is usually most efficient by rope access. Heavy materials or very long stays at one point can suit scaffolding better."
+          "a": "Localised work spread over many points, such as repainting, repairs, light installation, and cleaning, often suits rope access. Heavy materials or long work at one point may suit scaffolding better. The decision follows a review."
         },
         {
-          "q": "Does the plant have to stop?",
-          "a": "Usually not. Work is scheduled with the site manager, with the work area protected and energy isolated only where necessary."
+          "q": "Does operation have to stop?",
+          "a": "It depends on the risk assessment. Work is scheduled with site management, including securing the work area and energy isolation where needed."
         },
         {
           "q": "Who supplies the materials?",
-          "a": "Either works: materials from the owner, or we procure them to an agreed specification. It is all set out in the quotation."
+          "a": "This can be agreed: materials from the asset owner, or procured by us to an approved specification. Everything is stated in the quotation."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Tell us about the job",
-      "text": "Send the location, the type of building or asset, and your target dates. We reply with a written quotation, usually the same working day.",
+      "text": "Send the location, building or asset type, photos of the work area, and target dates. Our team will review your needs and prepare a written quotation.",
       "button": {
         "label": "Discuss on WhatsApp",
         "href": "#whatsapp"
@@ -145,5 +143,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "Maintenance & Repair"
 }

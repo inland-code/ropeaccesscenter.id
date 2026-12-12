@@ -4,13 +4,13 @@
   "template": "service",
   "contentStatus": "review",
   "seo": {
-    "title": "Jasa Rope Access Pembersihan Kaca & Fasad Gedung | RAC",
-    "description": "Pembersihan kaca, sealant, dan perawatan fasad gedung tinggi dengan rope access: tanpa gondola, cepat dipasang, dikerjakan teknisi bersertifikat Kemnaker."
+    "title": "Jasa Pembersihan Kaca & Perawatan Fasad Gedung | RAC",
+    "description": "Pembersihan kaca, pemeriksaan sealant, dan perawatan fasad gedung dengan rope access. Konsultasikan kondisi bangunan, area kerja, dan jadwal."
   },
   "hero": {
     "eyebrow": "Layanan Industri",
-    "title": "Jasa Pembersihan Kaca & Perawatan Fasad Gedung",
-    "body": "Pembersihan kaca, penggantian sealant, perbaikan, dan pengecatan fasad gedung bertingkat dengan metode rope access — menjangkau area yang sulit dicapai gondola, tanpa instalasi permanen.",
+    "title": "Pembersihan Kaca dan Perawatan Fasad Gedung dengan Rope Access",
+    "body": "RAC mendukung pembersihan kaca dan pekerjaan perawatan fasad pada gedung bertingkat. Metode akses dipilih setelah kondisi bangunan, titik tambat, lingkungan sekitar, dan ruang lingkup pekerjaan ditinjau.",
     "ctas": [
       {
         "label": "Minta penawaran",
@@ -26,12 +26,12 @@
   },
   "card": {
     "icon": "building",
-    "summary": "Pembersihan kaca, penggantian sealant, perbaikan, dan pengecatan fasad gedung bertingkat dengan metode rope access — menjangkau area yang sulit dicapai gondola, tanpa instalasi permanen."
+    "summary": "Pembersihan kaca, pemeriksaan sealant, dan perawatan fasad gedung bertingkat dengan rope access, setelah kondisi bangunan dan titik tambat ditinjau."
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## Mengapa rope access untuk fasad\n\nGondola membutuhkan rel dan instalasi tetap di atap, dan sering tidak menjangkau lekukan fasad, kanopi, atau sisi gedung yang sempit. Rope access hanya membutuhkan titik tambat yang layak: sistem dipasang dalam hitungan jam, berpindah antar sisi gedung dengan cepat, dan tidak mengganggu aktivitas penghuni lebih lama dari yang diperlukan.\n\n## Keselamatan penghuni dan pejalan kaki\n\nArea di bawah titik kerja diberi pembatas dan rambu, peralatan diikat agar tidak jatuh, dan setiap tim bekerja dengan pengawas serta rencana penyelamatan. Untuk gedung yang beroperasi penuh, pekerjaan dapat dijadwalkan di luar jam sibuk.\n\n## Perawatan rutin\n\nKaca yang dibersihkan teratur dan sealant yang diganti tepat waktu mencegah noda permanen, rembesan air, dan kerusakan bingkai. Kami dapat menyusun jadwal perawatan berkala — bulanan, triwulanan, atau tahunan — sesuai kondisi gedung.\n\n## Satu grup dengan Inland\n\nRAC adalah bagian dari grup Inland. Untuk perawatan gedung yang lebih menyeluruh — dari [pembersihan kaca gedung](https://inland.co.id/jasa-pembersihan-kaca-gedung-dengan-metode-akses-tali-rope-access/) hingga [perawatan gedung](https://inland.co.id/jasa-perawatan-gedung/) dan renovasi — tim Inland dan RAC bekerja bersama dengan standar keselamatan yang sama."
+      "body": "## Metode dan pengendalian\n\nSebelum pekerjaan, tim perlu meninjau akses atap, titik tambat, kondisi cuaca, area publik di bawah pekerjaan, potensi benda jatuh, kebutuhan pembatasan area, serta prosedur tanggap darurat. Metode rope access tidak otomatis cocok untuk semua jenis fasad.\n\n## Jadwal perawatan\n\nFrekuensi pembersihan ditentukan oleh jenis bangunan, paparan lingkungan, material fasad, dan standar pemeliharaan pemilik gedung. RAC dapat membantu menyusun ruang lingkup pekerjaan berkala setelah survei.\n\n## Data untuk penawaran\n\nKirim alamat gedung, tinggi dan bentuk bangunan, jenis fasad, perkiraan luas, foto area, akses atap, serta jadwal yang diinginkan.\n\n## Satu grup dengan Inland\n\nRAC adalah bagian dari grup Inland. Untuk perawatan gedung yang lebih menyeluruh, seperti [pembersihan kaca gedung](https://inland.co.id/jasa-pembersihan-kaca-gedung-dengan-metode-akses-tali-rope-access/), [perawatan gedung](https://inland.co.id/jasa-perawatan-gedung/), dan renovasi, hubungi Inland."
     },
     {
       "type": "lists",
@@ -42,12 +42,10 @@
           "icon": "clipboard",
           "title": "Lingkup pekerjaan",
           "items": [
-            "Pembersihan kaca dan panel ACP/komposit",
-            "Penggantian dan pemasangan ulang sealant kaca serta sambungan fasad",
-            "Perbaikan dan pengecatan ulang fasad",
-            "Penanganan rembesan dan waterproofing dinding luar",
-            "Pembersihan talang, kanopi, dan skylight",
-            "Inspeksi visual fasad dengan dokumentasi foto"
+            "Pembersihan permukaan kaca dan elemen fasad sesuai material serta metode yang disetujui",
+            "Pemeriksaan visual kondisi sealant dan sambungan fasad",
+            "Penggantian sealant atau perbaikan minor bila termasuk ruang lingkup",
+            "Pengecatan atau perawatan elemen fasad sesuai spesifikasi proyek"
           ]
         },
         {
@@ -105,7 +103,7 @@
         },
         {
           "title": "3. Pelaksanaan",
-          "text": "Tim teknisi bersertifikat Kemnaker bekerja dengan pengawas di lokasi; area di bawah titik kerja diamankan.",
+          "text": "Tim teknisi akses tali bekerja sesuai kompetensi dan tugasnya, dengan pengawas di lokasi; area di bawah titik kerja diamankan.",
           "bullets": []
         },
         {
@@ -122,26 +120,26 @@
       "items": [
         {
           "q": "Seberapa sering kaca gedung perlu dibersihkan?",
-          "a": "Umumnya setiap 3–6 bulan, tergantung lokasi, polusi, dan jenis kaca. Gedung di dekat jalan raya atau kawasan industri biasanya perlu lebih sering. Kami bisa merekomendasikan jadwal setelah melihat kondisi gedung."
+          "a": "Tergantung jenis bangunan, paparan lingkungan, material fasad, dan standar pemeliharaan pemilik gedung. Gedung di dekat jalan raya atau kawasan industri biasanya perlu lebih sering. Rekomendasi jadwal disusun setelah survei."
         },
         {
-          "q": "Apakah rope access seaman gondola?",
-          "a": "Rope access memakai dua sistem tali independen — tali kerja dan tali pengaman — sehingga kegagalan satu sistem tidak menyebabkan jatuh. Dengan teknisi bersertifikat, rencana penyelamatan, dan peralatan yang diperiksa setiap hari, metode ini sangat aman untuk pekerjaan fasad."
+          "q": "Bagaimana keselamatan rope access dikendalikan?",
+          "a": "Rope access memakai dua sistem tali independen (tali kerja dan tali pengaman), personel sesuai kompetensinya, peralatan yang diperiksa, pembatasan area di bawah, dan rencana penyelamatan. Kelayakan metode tetap dinilai untuk setiap gedung."
         },
         {
           "q": "Apakah area di bawah harus ditutup?",
-          "a": "Area tepat di bawah titik kerja diberi pembatas selama pekerjaan berlangsung. Pembatas bergeser mengikuti posisi tim, sehingga akses gedung tetap berjalan."
+          "a": "Area di bawah titik kerja diberi pembatas selama pekerjaan berlangsung. Luas dan perpindahan pembatas diatur bersama pengelola gedung."
         },
         {
           "q": "Bisa bekerja di luar jam kantor?",
-          "a": "Bisa. Untuk gedung yang ramai, pekerjaan dapat dijadwalkan pagi hari, akhir pekan, atau di luar jam operasional, selama kondisi cuaca dan pencahayaan aman."
+          "a": "Bisa dibahas. Untuk gedung yang ramai, pekerjaan dapat dijadwalkan di luar jam sibuk selama kondisi cuaca, pencahayaan, dan aturan gedung memungkinkan."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Ceritakan pekerjaan Anda",
-      "text": "Kirim lokasi, jenis bangunan atau aset, dan target waktu. Kami balas dengan penawaran tertulis, umumnya pada hari kerja yang sama.",
+      "text": "Kirim lokasi, jenis bangunan atau aset, foto area kerja, dan target waktu. Tim kami akan meninjau kebutuhan dan menyiapkan penawaran tertulis.",
       "button": {
         "label": "Diskusikan via WhatsApp",
         "href": "#whatsapp"
@@ -149,5 +147,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "Perawatan Fasad"
 }

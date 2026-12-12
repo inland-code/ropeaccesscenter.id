@@ -4,13 +4,13 @@
   "template": "service",
   "contentStatus": "review",
   "seo": {
-    "title": "Penyediaan Teknisi Rope Access Bersertifikat Kemnaker | RAC",
-    "description": "Penyediaan teknisi akses tali TKPK dan pekerja TKBT bersertifikat Kemnaker untuk proyek Anda — harian atau per proyek, lengkap dengan dokumen kompetensi."
+    "title": "Penyediaan Teknisi Rope Access TKPK & TKBT | RAC",
+    "description": "Penyediaan teknisi akses tali TKPK dan pekerja bangunan tinggi TKBT sesuai kebutuhan proyek, kualifikasi, durasi penugasan, dan persyaratan klien."
   },
   "hero": {
     "eyebrow": "Layanan Industri",
-    "title": "Penyediaan Teknisi Akses Tali Bersertifikat Kemnaker",
-    "body": "Teknisi akses tali TKPK dan pekerja bangunan tinggi TKBT bersertifikat Kemnaker untuk memperkuat tim Anda — harian atau per proyek, lengkap dengan dokumen kompetensi.",
+    "title": "Penyediaan Teknisi Akses Tali sesuai Kebutuhan Proyek",
+    "body": "RAC membantu perusahaan memenuhi kebutuhan personel akses tali dan pekerja bangunan tinggi untuk penugasan proyek. Penempatan disesuaikan dengan jenis pekerjaan, tingkat kompetensi, pengalaman, dan persyaratan lokasi.",
     "ctas": [
       {
         "label": "Minta penawaran",
@@ -26,12 +26,12 @@
   },
   "card": {
     "icon": "users",
-    "summary": "Teknisi akses tali TKPK dan pekerja bangunan tinggi TKBT bersertifikat Kemnaker untuk memperkuat tim Anda — harian atau per proyek, lengkap dengan dokumen kompetensi."
+    "summary": "Teknisi akses tali TKPK dan pekerja bangunan tinggi TKBT untuk penugasan proyek, sesuai tingkat kompetensi dan persyaratan lokasi."
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## Tenaga yang siap bekerja\n\nKontraktor sering membutuhkan tambahan teknisi ketinggian untuk periode singkat — shutdown, pekerjaan musiman, atau proyek mendesak. Kami menyediakan teknisi dengan sertifikat dan lisensi K3 dari Kemnaker sesuai tingkat yang dibutuhkan, dari [TKPK Tingkat 1](/pelatihan-tkpk-tingkat-1/) hingga supervisor [TKPK Tingkat 3](/pelatihan-tkpk-tingkat-3/), serta pekerja [TKBT](/pelatihan-tkbt-tingkat-1/) untuk pekerjaan struktur.\n\n## Dokumen lengkap sebelum mobilisasi\n\nSalinan sertifikat dan lisensi, data diri, serta surat keterangan sehat setiap teknisi diserahkan sebelum mobilisasi, sehingga proses induksi di lokasi Anda berjalan cepat.\n\n## Fleksibel sesuai proyek\n\nJumlah teknisi, durasi, dan susunan tim (termasuk supervisor) disesuaikan dengan lingkup pekerjaan. Teknisi dapat bekerja di bawah supervisor Anda atau sebagai tim lengkap dengan supervisor dari RAC."
+      "body": "## Verifikasi sebelum penugasan\n\nKualifikasi, lisensi, pengalaman, kondisi kesehatan kerja, induksi, dan dokumen pendukung diperiksa sesuai persyaratan klien serta ketentuan yang berlaku. Peran dan batas kewenangan setiap personel dicantumkan, dari [TKPK Tingkat 1](/pelatihan-tkpk-tingkat-1/) hingga supervisor [TKPK Tingkat 3](/pelatihan-tkpk-tingkat-3/), serta pekerja [TKBT](/pelatihan-tkbt-tingkat-1/).\n\n## Skema penempatan\n\nDurasi, lokasi, jadwal, akomodasi, pengawasan, peralatan, dan tanggung jawab operasional dibahas sebelum penawaran. Ketersediaan personel mengikuti jadwal dan kecocokan kualifikasi.\n\n## Informasi untuk permintaan\n\nSertakan jumlah personel, tingkat TKPK/TKBT, jenis pekerjaan, lokasi, durasi, jadwal, persyaratan sertifikasi, dan kebutuhan peralatan."
     },
     {
       "type": "lists",
@@ -42,10 +42,9 @@
           "icon": "clipboard",
           "title": "Lingkup pekerjaan",
           "items": [
-            "Teknisi akses tali TKPK Tingkat 1 dan 2",
-            "Supervisor akses tali TKPK Tingkat 3",
-            "Pekerja bangunan tinggi TKBT Tingkat 1 dan 2",
-            "Tim lengkap dengan supervisor dan rencana penyelamatan",
+            "Teknisi akses tali sesuai tingkat kompetensi dan lingkup tugas",
+            "Pekerja bangunan tinggi sesuai kebutuhan pekerjaan pada struktur",
+            "Personel pendukung sesuai struktur tim dan persyaratan proyek",
             "Penugasan harian, mingguan, atau per proyek"
           ]
         },
@@ -64,7 +63,7 @@
           "icon": "check-circle",
           "title": "Yang Anda terima",
           "items": [
-            "Teknisi bersertifikat dan berlisensi Kemnaker",
+            "Personel sesuai kualifikasi yang disepakati",
             "Salinan dokumen kompetensi dan kesehatan",
             "Peralatan pribadi yang sudah diperiksa",
             "Laporan kehadiran dan pekerjaan"
@@ -89,7 +88,7 @@
         },
         {
           "title": "3. Pelaksanaan",
-          "text": "Tim teknisi bersertifikat Kemnaker bekerja dengan pengawas di lokasi; area di bawah titik kerja diamankan.",
+          "text": "Tim teknisi akses tali bekerja sesuai kompetensi dan tugasnya, dengan pengawas di lokasi; area di bawah titik kerja diamankan.",
           "bullets": []
         },
         {
@@ -106,7 +105,7 @@
       "items": [
         {
           "q": "Berapa cepat teknisi bisa dimobilisasi?",
-          "a": "Tergantung jumlah, tingkat sertifikasi, dan lokasi. Untuk wilayah Jabodetabek, mobilisasi umumnya bisa diatur dalam hitungan hari setelah kesepakatan."
+          "a": "Tergantung jumlah personel, tingkat kompetensi, lokasi, dan kelengkapan dokumen. Perkiraan waktu mobilisasi disampaikan saat penawaran."
         },
         {
           "q": "Apakah teknisi membawa peralatan sendiri?",
@@ -114,14 +113,14 @@
         },
         {
           "q": "Bisakah teknisi dikirim ke luar Jawa?",
-          "a": "Bisa, dengan pengaturan transportasi dan akomodasi yang disepakati bersama."
+          "a": "Bisa dibahas, dengan pengaturan transportasi dan akomodasi yang disepakati bersama."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Ceritakan pekerjaan Anda",
-      "text": "Kirim lokasi, jenis bangunan atau aset, dan target waktu. Kami balas dengan penawaran tertulis, umumnya pada hari kerja yang sama.",
+      "text": "Kirim jumlah personel, tingkat TKPK/TKBT, jenis pekerjaan, lokasi, dan durasi. Tim kami akan memeriksa ketersediaan dan menyiapkan penawaran.",
       "button": {
         "label": "Diskusikan via WhatsApp",
         "href": "#whatsapp"
@@ -129,5 +128,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "Penyediaan Teknisi"
 }

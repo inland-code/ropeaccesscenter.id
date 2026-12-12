@@ -3,8 +3,8 @@ translationKey: post-choosing-certification
 slug: memilih-sertifikasi-akses-tali
 title: "TKPK atau TKBT? Memilih Sertifikasi Kemnaker untuk Kerja di Ketinggian"
 seo:
-  title: "TKPK atau TKBT? Memilih Sertifikasi Kerja di Ketinggian"
-  description: "Perbedaan sertifikasi Kemnaker TKPK (akses tali) dan TKBT (bangunan tinggi): jenis pekerjaan, tingkat, prasyarat, dan cara memilih untuk teknisi maupun perusahaan."
+  title: "TKPK atau TKBT? Memilih Sertifikasi Ketinggian"
+  description: "Pilih jalur TKPK atau TKBT berdasarkan jenis pekerjaan, metode akses, peran, prasyarat, dan kebutuhan kompetensi di tempat kerja."
 excerpt: "Dua skema Kemnaker untuk kerja di ketinggian, dua cara kerja yang berbeda. Panduan praktis untuk teknisi dan manajer HSE yang harus memilih sertifikasi yang benar-benar dibutuhkan."
 category: sertifikasi
 image: artikel/memilih-sertifikasi-akses-tali.jpg

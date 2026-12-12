@@ -3,8 +3,8 @@ translationKey: post-inhouse-training
 slug: in-house-work-at-height-training
 title: "In-House Work-at-Height Training for Companies: When It Fits and How to Prepare"
 seo:
-  title: "In-House Work-at-Height Training for Companies"
-  description: "When in-house TKPK/TKBT training beats public classes, what a company needs to prepare, and how to schedule training so operations keep running."
+  title: "In-House TKPK & TKBT Training for Companies"
+  description: "What to consider for in-house work-at-height training: number of participants, location, facilities, schedule, requirements, and operational coordination."
 excerpt: "Need many workers certified at once? In-house training can be more efficient. When to choose it, what to prepare, and how the process runs."
 category: sertifikasi
 image: artikel/pelatihan-k3-ketinggian-in-house-perusahaan.jpg
