@@ -29,6 +29,9 @@ Skill proyek di `.claude/skills/`: `tambah-artikel`, `update-jadwal`, `cek-sebel
 
 ## Arsitektur singkat
 
+Panduan lengkap untuk developer, engineer, dan Claude: **`docs/DEVELOPER.md`** (peta grup, arsitektur, model konten,
+build & audit, resep umum, masalah umum).
+
 - **Astro 7 statis** (`trailingSlash: 'always'`, `build.format: 'directory'`), Tailwind v4, admin Preact di `/admin`.
 - **Cloudflare Worker** (`worker/`) hanya untuk `/api/*` (`run_worker_first`): formulir kontak → D1 `rac-db` → WhatsApp,
   login GitHub OAuth (cookie HMAC), API dashboard (commit via GitHub contents API), dan **cron IndexNow** tiap jam.
