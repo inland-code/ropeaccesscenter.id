@@ -3,8 +3,8 @@ translationKey: post-anchor-points
 slug: titik-angkur-rope-access
 title: "Titik Angkur pada Rope Access: Syarat, Jenis, dan Cara Memilihnya"
 seo:
-  title: "Titik Angkur Rope Access: Syarat, Jenis & Cara Memilih"
-  description: "Panduan titik angkur untuk rope access: jenis angkur, kekuatan menurut EN 795, angkur terpisah untuk dua tali, dan kesalahan pemasangan umum."
+  title: "Titik Angkur Rope Access: Perencanaan & Pemeriksaan"
+  description: "Hal yang perlu dipertimbangkan dalam perencanaan titik angkur rope access: struktur dasar, desain, inspeksi, dokumentasi, dan standar yang relevan."
 excerpt: "Seluruh sistem rope access bergantung pada titik angkur. Jenis-jenisnya, berapa kekuatan yang diminta standar, dan kesalahan pemasangan yang sering kami temui."
 category: keselamatan
 image: artikel/titik-angkur-rope-access.jpg

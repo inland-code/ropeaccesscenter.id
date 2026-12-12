@@ -3,8 +3,8 @@ translationKey: post-audit-checklist
 slug: kesiapan-audit-k3-ketinggian
 title: "Daftar Simak Sebelum Auditor Datang: K3 Pekerjaan Ketinggian"
 seo:
-  title: "Daftar Simak Audit K3 Pekerjaan di Ketinggian"
-  description: "Daftar simak dokumen K3 pekerjaan ketinggian untuk menghadapi audit klien maupun inspeksi Disnaker, lengkap dengan temuan yang paling sering muncul."
+  title: "Checklist Dokumen Audit K3 Pekerjaan di Ketinggian"
+  description: "Persiapan dokumen K3 kerja di ketinggian untuk audit klien atau inspeksi: kompetensi, izin kerja, penilaian risiko, alat, dan rencana rescue."
 excerpt: "Sembilan berkas yang hampir selalu diminta, dan tiga di antaranya yang paling sering tidak siap."
 category: kepatuhan
 image: artikel/kesiapan-audit-k3-ketinggian.jpg

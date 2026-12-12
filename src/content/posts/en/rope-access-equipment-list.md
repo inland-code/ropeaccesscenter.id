@@ -3,8 +3,8 @@ translationKey: post-rope-access-equipment
 slug: rope-access-equipment-list
 title: "Rope Access Equipment and What It Does: A Complete Beginner's List"
 seo:
-  title: "Rope Access Equipment List and What Each Item Does"
-  description: "A complete rope access equipment list: full body harness, descender, ascenders, backup device, carabiners, kernmantle rope, helmet, and the standards to check."
+  title: "Rope Access Equipment and What Each Part Does"
+  description: "Learn what rope access equipment does, from harness, descender, ascender, and backup device to connectors, ropes, and helmets, and why compatibility matters."
 excerpt: "From harness to backup device: what goes in a rope access kit, what each item does, and which standards to check before you buy or use it."
 category: peralatan
 image: artikel/peralatan-rope-access-dan-fungsinya.jpg

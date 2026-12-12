@@ -3,8 +3,8 @@ translationKey: post-what-is-rope-access
 slug: apa-itu-rope-access
 title: "Apa Itu Rope Access? Pengertian, Cara Kerja, dan Aturannya di Indonesia"
 seo:
-  title: "Apa Itu Rope Access? Pengertian, Cara Kerja & Aturannya"
-  description: "Pengertian rope access (akses tali), cara kerja sistem dua tali, kapan dipakai dibanding gondola atau perancah, dan regulasi K3 ketinggian di Indonesia."
+  title: "Apa Itu Rope Access? Pengertian dan Prinsip Kerja"
+  description: "Pelajari pengertian rope access, prinsip sistem kerja dan pengaman, contoh penggunaan, batasan metode, serta perencanaan K3 pekerjaan."
 excerpt: "Metode kerja di ketinggian dengan dua sistem tali independen. Ini cara kerjanya, kapan metode ini dipilih, dan aturan yang berlaku di Indonesia."
 category: keselamatan
 image: artikel/apa-itu-rope-access.jpg

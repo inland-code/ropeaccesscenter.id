@@ -3,8 +3,8 @@ translationKey: post-irata-vs-tkpk
 slug: irata-vs-tkpk-kemnaker
 title: "IRATA vs Kemnaker TKPK: Which Rope Access Certificate Do You Need in Indonesia?"
 seo:
-  title: "IRATA vs TKPK Kemnaker: Which Do You Need?"
-  description: "IRATA versus Kemnaker TKPK rope access certification: issuer, levels, progression rules, validity, and which one is mandatory for work in Indonesia."
+  title: "IRATA vs Kemnaker TKPK: Certification Differences"
+  description: "Understand the differences between the IRATA and Kemnaker TKPK schemes: recognition, requirements, levels, and what projects and employers need."
 excerpt: "IRATA is recognised internationally; TKPK is required by Indonesian regulation. The differences, when you need which, and why many technicians end up holding both."
 category: sertifikasi
 image: artikel/sertifikat-irata-vs-tkpk-kemnaker.jpg

@@ -3,8 +3,8 @@ translationKey: post-choose-vendor
 slug: choosing-a-rope-access-contractor
 title: "How to Choose a Rope Access Contractor for Buildings and Industry: 8 Documents to Ask For"
 seo:
-  title: "Choosing a Rope Access Contractor: 8 Key Documents"
-  description: "A guide for building managers and HSE teams choosing a rope access contractor: certificates, licences, method statement, rescue plan, equipment logs."
+  title: "Choosing a Rope Access Contractor: HSE Checklist"
+  description: "A checklist for choosing a rope access contractor: personnel competence, work methods, risk assessment, rescue plan, equipment, insurance, and records."
 excerpt: "The cheapest quote is not the measure of a good rope access contractor. Eight documents building managers and HSE teams should ask for before signing."
 category: layanan
 image: artikel/cara-memilih-vendor-rope-access.jpg

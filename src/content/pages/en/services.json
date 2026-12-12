@@ -5,16 +5,16 @@
   "navLabel": "Services",
   "contentStatus": "review",
   "seo": {
-    "title": "Industrial Rope Access Services: Inspection & Rescue | RAC",
-    "description": "RAC rope access services: glass cleaning & façades, maintenance and repair at height, inspection & NDT, standby rescue, and Kemnaker-certified technicians."
+    "title": "Industrial Rope Access: Inspection, Maintenance & Rescue | RAC",
+    "description": "Rope access services for inspection, facade maintenance, structural repairs, standby rescue, and technician supply. Discuss your project with RAC."
   },
   "hero": {
-    "eyebrow": "Services",
-    "title": "Work at Height, Done Properly",
-    "body": "Glass cleaning, façade care, repairs, inspection, and rescue at height — no scaffolding, no gondola, delivered by Kemnaker-certified technicians.",
+    "eyebrow": "Rope access services for buildings and industry",
+    "title": "Work at Height with Clear Planning",
+    "body": "RAC supports work in high or hard-to-reach areas using rope access. Every request is reviewed based on the asset type, access, site conditions, scope, and safety requirements.",
     "ctas": [
       {
-        "label": "Request a quotation",
+        "label": "Request a consultation and quote",
         "href": "#whatsapp",
         "variant": "whatsapp"
       }
@@ -25,8 +25,39 @@
       "type": "page-cards",
       "eyebrow": "Services",
       "title": "Industrial rope access services",
-      "intro": "Every job begins with a written risk assessment and a rescue plan approved by the supervisor — before anyone touches a rope.",
+      "intro": "Visual inspection and NDT support, glass cleaning and facade maintenance, repairs at height, standby rescue, and TKPK/TKBT technician supply to suit the project’s needs and qualifications.",
       "of": "service"
+    },
+    {
+      "type": "value-cards",
+      "eyebrow": "How we work",
+      "title": "Project stages",
+      "items": [
+        {
+          "title": "1. Initial information",
+          "text": "Collecting details of the asset, location, type of work, and target dates.",
+          "bullets": []
+        },
+        {
+          "title": "2. Review",
+          "text": "Reviewing access, potential hazards, and whether rope access is suitable.",
+          "bullets": []
+        },
+        {
+          "title": "3. Planning",
+          "text": "Assigning personnel and setting the work method, risk controls, and rescue plan.",
+          "bullets": []
+        },
+        {
+          "title": "4. Execution",
+          "text": "Carrying out the work, checking the results, and handing over documentation as agreed.",
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "body": "## When is rope access considered?\n\nIt can be considered when work points are hard to reach, access is only needed temporarily, or scaffolding or a gondola is impractical. The choice of method should still be based on a technical and site risk assessment.\n\n## Information for a quotation\n\nPrepare the project location, asset type, photos of the work area, scope, approximate quantities, schedule, induction or permit-to-work requirements, and documentation needs. This helps the team carry out an initial assessment."
     },
     {
       "type": "testimonials",
@@ -57,7 +88,7 @@
     {
       "type": "cta",
       "title": "Request a written quotation",
-      "text": "Send the location, asset type, and target dates. We usually send an initial risk assessment and quotation the same working day.",
+      "text": "Send the location, asset type, photos of the work area, and target dates. Our team will do an initial assessment and prepare a written quotation.",
       "button": {
         "label": "Talk to us on WhatsApp",
         "href": "#whatsapp"
@@ -65,5 +96,5 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12"
 }

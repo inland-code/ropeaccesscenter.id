@@ -3,8 +3,8 @@ translationKey: post-choose-training-provider
 slug: choosing-rope-access-training-provider
 title: "How to Choose a Legitimate Rope Access Training Provider: 7 Things to Check"
 seo:
-  title: "How to Choose a Rope Access Training Provider"
-  description: "Seven things to check before booking rope access training in Indonesia: Kemnaker certificate, PJK3, instructors, facilities, rescue practice, and total cost."
+  title: "How to Choose the Right Rope Access Training Provider"
+  description: "What to check before choosing rope access training: the provider’s legal status, scheme, instructors, facilities, practical work, and fees."
 excerpt: "A certificate nobody recognises is no certificate at all. Seven things to check before you pay for rope access or work-at-height training."
 category: sertifikasi
 image: artikel/cara-memilih-tempat-pelatihan-rope-access.jpg

@@ -3,8 +3,8 @@ translationKey: post-kemnaker-vs-bnsp
 slug: kemnaker-vs-bnsp-k3-certification
 title: "Kemnaker vs BNSP Work-at-Height Certificates: What Is the Difference?"
 seo:
-  title: "Kemnaker vs BNSP Safety Certificates: The Difference"
-  description: "How a Kemnaker K3 certificate and licence differs from a BNSP competency certificate for work at height in Indonesia: issuer, legal basis, and what sites ask for."
+  title: "Kemnaker vs BNSP K3 Certification: What Is the Difference?"
+  description: "Learn the difference between Kemnaker certification or licences and BNSP competence certification. Check schemes and requirements with the official bodies."
 excerpt: "Two certification routes that are often confused. Who issues them, what rules they rest on, and how to make sure your certificate matches what the employer asks for."
 category: kepatuhan
 image: artikel/sertifikasi-k3-kemnaker-vs-bnsp.jpg

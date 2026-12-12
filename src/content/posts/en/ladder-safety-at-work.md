@@ -3,8 +3,8 @@ translationKey: post-ladder-safety
 slug: ladder-safety-at-work
 title: "How to Work Safely with Ladders at Height"
 seo:
-  title: "Ladder Safety at Work: A Practical K3 Guide"
-  description: "A practical guide to ladder safety at work: when a ladder is the right tool, pre-use checks, angle and tying, and the habits that lead to falls."
+  title: "Using Ladders Safely at Work | K3 Guide"
+  description: "A guide to ladder use at work: selection, inspection, placement, securing, and the situations where a ladder should not be used."
 excerpt: "Ladders look trivial, yet many falls start here. When a ladder is acceptable, and how to inspect, set up, and climb it safely."
 category: keselamatan
 image: artikel/cara-aman-bekerja-dengan-tangga.jpg

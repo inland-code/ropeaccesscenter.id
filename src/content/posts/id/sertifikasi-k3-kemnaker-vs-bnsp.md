@@ -3,8 +3,8 @@ translationKey: post-kemnaker-vs-bnsp
 slug: sertifikasi-k3-kemnaker-vs-bnsp
 title: "Sertifikat K3 Kemnaker vs BNSP untuk Kerja di Ketinggian: Apa Bedanya?"
 seo:
-  title: "Sertifikat K3 Kemnaker vs BNSP: Apa Bedanya?"
-  description: "Perbedaan sertifikat dan lisensi K3 Kemnaker dengan sertifikat kompetensi BNSP untuk kerja di ketinggian: penerbit, dasar aturan, dan mana yang diminta di lapangan."
+  title: "Sertifikasi K3 Kemnaker vs BNSP: Apa Bedanya?"
+  description: "Kenali perbedaan sertifikasi atau lisensi Kemnaker dan sertifikasi kompetensi BNSP. Verifikasi skema dan persyaratan pada lembaga resmi."
 excerpt: "Dua jalur sertifikasi yang sering tertukar. Siapa penerbitnya, apa dasar aturannya, dan cara memastikan sertifikat yang Anda pegang sesuai permintaan pemberi kerja."
 category: kepatuhan
 image: artikel/sertifikasi-k3-kemnaker-vs-bnsp.jpg

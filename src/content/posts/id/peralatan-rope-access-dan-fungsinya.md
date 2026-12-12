@@ -3,8 +3,8 @@ translationKey: post-rope-access-equipment
 slug: peralatan-rope-access-dan-fungsinya
 title: "Peralatan Rope Access dan Fungsinya: Daftar Lengkap untuk Pemula"
 seo:
-  title: "Peralatan Rope Access dan Fungsinya: Daftar Lengkap"
-  description: "Daftar peralatan rope access dan fungsinya: full body harness, descender, ascender, backup device, karabiner, tali kernmantle, helm, dan standarnya."
+  title: "Peralatan Rope Access dan Fungsi Setiap Komponen"
+  description: "Kenali fungsi peralatan rope access seperti harness, descender, ascender, backup device, konektor, tali, dan helm serta pentingnya kompatibilitas."
 excerpt: "Dari harness sampai backup device: apa saja isi kit rope access, fungsi tiap alat, dan standar yang perlu dicek sebelum membeli atau memakainya."
 category: peralatan
 image: artikel/peralatan-rope-access-dan-fungsinya.jpg

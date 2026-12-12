@@ -5,15 +5,15 @@
   "contentStatus": "review",
   "seo": {
     "title": "TKPK Level 3 Rope Access Supervisor Training | RAC",
-    "description": "Kemnaker TKPK Level 3 training for rope access supervisors in Indonesia: risk assessment, method statements, rescue planning, and team leadership."
+    "description": "TKPK Level 3 training for rope access supervisors: work planning, risk assessment, procedures, team supervision, and rescue planning."
   },
   "hero": {
     "eyebrow": "Kemnaker RI · TKPK Level 3",
     "title": "TKPK Level 3 Training — Rope Access Supervisor",
-    "body": "The top grade of the Kemnaker rope access scheme: planning the work, writing procedures and rescue plans, and taking responsibility for the safety of TKPK Level 1 and 2 teams.",
+    "body": "TKPK Level 3 focuses on the supervisor’s responsibility for planning rope access work, controlling risk, and making sure the team works to procedure and within its competence.",
     "ctas": [
       {
-        "label": "Enrol via WhatsApp",
+        "label": "Ask about TKPK Level 3 prerequisites",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -81,7 +81,7 @@
   "sections": [
     {
       "type": "prose",
-      "body": "## Who this programme is for\n\nThis programme is for experienced TKPK Level 2 technicians who will carry full responsibility for a rope access worksite.\n\n## Why a Kemnaker certificate\n\n[Ministry of Manpower Regulation 9/2016](https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-ketenagakerjaan-nomor-9-tahun-2016) requires work at height to be carried out by competent workers. The certificate and K3 licence issued by Indonesia’s Ministry of Manpower (Kemnaker RI) are nationally recognised proof of competence, checked by labour inspectors, contractors, and building managers alike. Read more about the [TKPK and TKBT schemes](/en/certification/).\n\n## How we teach\n\nTheory and practice run side by side: every topic is practised at height under instructor supervision and repeated until it is right. Training equipment is provided; trainees only need safety boots and work clothing."
+      "body": "## Competence focus\n\n- Planning work methods and organising the team.\n- Identifying hazards and assessing job risk.\n- Preparing and reviewing rescue plans.\n- Supervising personnel, equipment, and procedure compliance.\n- Coordinating work and documenting execution.\n\n## Who it is for\n\nExperienced personnel who meet the scheme’s prerequisites. Previous levels, experience, and supporting documents are checked before enrolment.\n\n## Supervisor responsibilities\n\nA supervisor’s role follows their competence, assignment, and company procedures. A training certificate does not replace the employer’s duty to provide a safe system of work. See also [TKPK Level 3 duties](/en/tkpk-level-3-duties/)."
     },
     {
       "type": "lists",
@@ -130,7 +130,7 @@
         },
         {
           "q": "What is tested for TKPK Level 3?",
-          "a": "The competency test covers theory and practice: work-at-height regulation, equipment inspection, technique for the grade, and rescue. Successful candidates receive a competency certificate and K3 licence from Kemnaker RI."
+          "a": "The competence assessment covers theory and practice under the Kemnaker scheme: K3 regulations for work at height, equipment inspection, techniques for the level, and rescue. K3 certificates and licences are issued to participants who meet the requirements and are assessed as competent."
         },
         {
           "q": "What is a TKPK Level 3 holder responsible for?",
@@ -160,5 +160,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "TKPK Level 3"
 }

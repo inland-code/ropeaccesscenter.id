@@ -3,8 +3,8 @@ translationKey: post-tested-rescue-plan
 slug: tested-rescue-plan
 title: "An Untested Rescue Plan Is Not a Plan"
 seo:
-  title: "An Untested Rescue Plan Is Not a Plan"
-  description: "Why rescue plans must be proven on the real site, how to measure response time, and the three failures found most often during audits."
+  title: "A Work-at-Height Rescue Plan Must Be Tested"
+  description: "Why a rescue plan must be tested and fitted to the site, personnel, equipment, communication, and realistic emergency scenarios."
 excerpt: "Suspension trauma can turn fatal within tens of minutes. Yet most rescue plan documents are never run once before a real incident."
 category: keselamatan
 image: artikel/rencana-penyelamatan-yang-teruji.jpg

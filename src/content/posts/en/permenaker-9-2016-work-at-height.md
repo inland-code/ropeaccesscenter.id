@@ -3,8 +3,8 @@ translationKey: post-permenaker-9-2016
 slug: permenaker-9-2016-work-at-height
 title: "Regulation 9/2016 Explained: Indonesia's Work-at-Height Safety Rules"
 seo:
-  title: "Permenaker 9/2016 Explained: Work-at-Height Rules"
-  description: "A plain-language summary of Indonesia's Regulation 9/2016 on work-at-height safety: five mandatory elements, TKBT and TKPK competency, employer duties."
+  title: "Permenaker 9 of 2016: K3 for Work at Height"
+  description: "A summary of key topics in Permenaker No. 9 of 2016 on K3 for work at height. Check the official text for application and updates."
 excerpt: "Indonesia's main work-at-height regulation in plain language: the five mandatory elements, who must be competent, and what it means for employers."
 category: kepatuhan
 image: artikel/permenaker-9-tahun-2016-k3-ketinggian.jpg

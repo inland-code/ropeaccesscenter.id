@@ -4,7 +4,7 @@ slug: choosing-rope-access-certification
 title: "TKPK or TKBT? Choosing a Kemnaker Work-at-Height Certificate"
 seo:
   title: "TKPK or TKBT? Choosing a Work-at-Height Certificate"
-  description: "How Kemnaker TKPK (rope access) and TKBT (high structures) certification differ: type of work, levels, prerequisites, and how to choose."
+  description: "Choose between TKPK and TKBT based on the type of work, access method, role, prerequisites, and the competence needed at your workplace."
 excerpt: "Two Kemnaker schemes for work at height, two different ways of working. A practical guide for technicians and HSE managers choosing the certification they actually need."
 category: sertifikasi
 image: artikel/memilih-sertifikasi-akses-tali.jpg

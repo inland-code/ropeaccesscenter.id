@@ -3,8 +3,8 @@ translationKey: post-ppe-inspection
 slug: memeriksa-apd-akses-tali
 title: "Memeriksa APD Akses Tali: Yang Dilihat Mata, Yang Terlewat Catatan"
 seo:
-  title: "Memeriksa APD Akses Tali: Yang Sering Terlewat"
-  description: "Panduan praktis pemeriksaan APD akses tali: pemeriksaan harian, inspeksi enam bulanan, kriteria pensiun alat, dan sistem pencatatan riwayat."
+  title: "Cara Memeriksa APD Rope Access: Checklist Dasar"
+  description: "Panduan prinsip pemeriksaan APD akses tali, pencatatan riwayat, karantina alat yang diragukan, dan kepatuhan pada petunjuk produsen."
 excerpt: "Pemeriksaan sebelum pakai hanya separuh pekerjaan. Separuh lainnya adalah riwayat yang membuat Anda tahu kapan sebuah alat harus pensiun."
 category: peralatan
 image: artikel/memeriksa-apd-akses-tali.jpg

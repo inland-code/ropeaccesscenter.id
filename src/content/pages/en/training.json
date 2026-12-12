@@ -6,12 +6,12 @@
   "contentStatus": "review",
   "seo": {
     "title": "TKPK & TKBT Work-at-Height Training (Kemnaker) | RAC",
-    "description": "RAC training programmes certified by Kemnaker RI: TKPK Levels 1–3 for rope access and TKBT Levels 1–2 for high structures. Open and in-house courses."
+    "description": "TKPK Levels 1–3 and TKBT Levels 1–2 training for work at height. Learn about the programmes, prerequisites, schedule, and how to enrol with RAC."
   },
   "hero": {
-    "eyebrow": "Training",
-    "title": "Training That Prepares You for the Job, Not Just the Exam",
-    "body": "Kemnaker-certified work-at-height training — from zero experience to supervisor, for rope access (TKPK) and high structures (TKBT).",
+    "eyebrow": "Work-at-height training focused on job competence",
+    "title": "Choose a Training Programme to Match the Work",
+    "body": "RAC runs Kemnaker RI-certified TKPK and TKBT training under the available schemes. The right programme depends on the type of work, experience, participant requirements, and the competence level you need.",
     "ctas": [
       {
         "label": "See course dates",
@@ -19,7 +19,7 @@
         "variant": "dark"
       },
       {
-        "label": "Ask on WhatsApp",
+        "label": "Discuss a programme",
         "href": "#whatsapp",
         "variant": "outline"
       }
@@ -55,26 +55,26 @@
     {
       "type": "value-cards",
       "eyebrow": "How to enrol",
-      "title": "Four steps to a Kemnaker certificate",
+      "title": "How to enrol",
       "items": [
         {
-          "title": "1. Consultation",
-          "text": "Tell us about your work and experience; we help you choose the right programme and grade.",
+          "title": "1. Choose a programme",
+          "text": "Contact RAC and choose the programme that fits the tasks you will carry out.",
           "bullets": []
         },
         {
-          "title": "2. Enrolment & documents",
-          "text": "Send your details, a medical statement, and proof of experience (for Levels 2 and 3).",
+          "title": "2. Check requirements",
+          "text": "Check the age, health, experience, and document requirements.",
           "bullets": []
         },
         {
-          "title": "3. Training",
-          "text": "Theory and practice at height with instructor support until you are test-ready.",
+          "title": "3. Confirm",
+          "text": "Confirm the schedule, location, fees, and terms before payment.",
           "bullets": []
         },
         {
-          "title": "4. Test & certificate",
-          "text": "A competency test under Kemnaker rules; successful candidates receive a certificate and K3 licence.",
+          "title": "4. Training & assessment",
+          "text": "Complete enrolment, then attend the training and competence assessment under Kemnaker rules.",
           "bullets": []
         }
       ]
@@ -110,5 +110,5 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12"
 }

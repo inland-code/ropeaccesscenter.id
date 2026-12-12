@@ -3,8 +3,8 @@ translationKey: post-ladder-safety
 slug: cara-aman-bekerja-dengan-tangga
 title: "Cara Aman Bekerja dengan Tangga di Ketinggian"
 seo:
-  title: "Cara Aman Bekerja dengan Tangga: Panduan K3"
-  description: "Panduan K3 memakai tangga di tempat kerja: kapan tangga boleh dipakai, pemeriksaan sebelum pakai, sudut dan pengikatan, serta kebiasaan yang menyebabkan jatuh."
+  title: "Cara Aman Menggunakan Tangga di Tempat Kerja | K3"
+  description: "Panduan penggunaan tangga di tempat kerja: pemilihan, pemeriksaan, penempatan, pengikatan, dan kondisi saat tangga tidak boleh digunakan."
 excerpt: "Tangga terlihat sepele, tetapi banyak kecelakaan jatuh berawal dari sini. Kapan tangga boleh dipakai, cara memeriksa, memasang, dan menaikinya dengan aman."
 category: keselamatan
 image: artikel/cara-aman-bekerja-dengan-tangga.jpg

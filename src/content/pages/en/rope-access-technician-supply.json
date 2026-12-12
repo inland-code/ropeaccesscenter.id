@@ -4,13 +4,13 @@
   "template": "service",
   "contentStatus": "review",
   "seo": {
-    "title": "Kemnaker-Certified Rope Access Technician Supply | RAC",
-    "description": "Supply of Kemnaker-certified TKPK rope access technicians and TKBT workers for your project — by the day or per project, with competency documents."
+    "title": "Rope Access Technician Supply: TKPK & TKBT | RAC",
+    "description": "Supply of TKPK rope access technicians and TKBT tall-structure workers to suit the project, qualifications, assignment length, and client requirements."
   },
   "hero": {
     "eyebrow": "Industrial Services",
-    "title": "Kemnaker-Certified Rope Access Technician Supply",
-    "body": "Kemnaker-certified TKPK rope access technicians and TKBT high-structure workers to strengthen your team — by the day or per project, with competency documents.",
+    "title": "Rope Access Technician Supply for Your Project",
+    "body": "RAC helps companies meet their need for rope access technicians and tall-structure workers on project assignments. Placement is matched to the type of work, competence level, experience, and site requirements.",
     "ctas": [
       {
         "label": "Request a quotation",
@@ -26,12 +26,12 @@
   },
   "card": {
     "icon": "users",
-    "summary": "Kemnaker-certified TKPK rope access technicians and TKBT high-structure workers to strengthen your team — by the day or per project, with competency documents."
+    "summary": "TKPK rope access technicians and TKBT tall-structure workers for project assignments, matched to competence level and site requirements."
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## People ready to work\n\nContractors often need extra height technicians for a short period — shutdowns, seasonal work, or urgent projects. We supply technicians holding Kemnaker certificates and K3 licences at the grade you need, from [TKPK Level 1](/en/tkpk-level-1-training/) to [TKPK Level 3](/en/tkpk-level-3-training/) supervisors, plus [TKBT](/en/tkbt-level-1-training/) workers for structural work.\n\n## Documents in place before mobilisation\n\nCopies of each technician’s certificate and licence, personal details, and fitness statement are handed over before mobilisation, so induction on your site is quick.\n\n## Flexible to the project\n\nNumbers, duration, and team make-up (including supervisors) are matched to the scope. Technicians can work under your supervisor or as a complete team with an RAC supervisor."
+      "body": "## Checks before assignment\n\nQualifications, licences, experience, occupational fitness, induction, and supporting documents are checked against the client’s requirements and applicable rules. Each person’s role and limits of authority are stated, from [TKPK Level 1](/en/tkpk-level-1-training/) to [TKPK Level 3](/en/tkpk-level-3-training/) supervisors, plus [TKBT](/en/tkbt-level-1-training/) workers.\n\n## Placement arrangements\n\nDuration, location, schedule, accommodation, supervision, equipment, and operational responsibilities are discussed before the quotation. Availability depends on schedules and matching qualifications.\n\n## Information for a request\n\nInclude the number of personnel, TKPK/TKBT level, type of work, location, duration, schedule, certification requirements, and equipment needs."
     },
     {
       "type": "lists",
@@ -42,10 +42,9 @@
           "icon": "clipboard",
           "title": "Scope of work",
           "items": [
-            "TKPK Level 1 and 2 rope access technicians",
-            "TKPK Level 3 rope access supervisors",
-            "TKBT Level 1 and 2 high-structure workers",
-            "Complete teams with a supervisor and rescue plan",
+            "Rope access technicians matched to competence level and task scope",
+            "Tall-structure workers for work on structures",
+            "Support personnel to suit the team structure and project requirements",
             "Daily, weekly, or per-project assignments"
           ]
         },
@@ -64,8 +63,8 @@
           "icon": "check-circle",
           "title": "What you receive",
           "items": [
-            "Kemnaker-certified and licensed technicians",
-            "Copies of competency and medical documents",
+            "Personnel with the agreed qualifications",
+            "Copies of competence and health documents",
             "Inspected personal equipment",
             "Attendance and work reports"
           ]
@@ -89,7 +88,7 @@
         },
         {
           "title": "3. Delivery",
-          "text": "A team of Kemnaker-certified technicians works with a supervisor on site; the area below the work zone is secured.",
+          "text": "Rope access technicians work within their competence and assigned role, with a supervisor on site; the area below the work is secured.",
           "bullets": []
         },
         {
@@ -106,7 +105,7 @@
       "items": [
         {
           "q": "How quickly can technicians mobilise?",
-          "a": "It depends on numbers, certification grade, and location. In Greater Jakarta, mobilisation can usually be arranged within days of agreement."
+          "a": "It depends on the number of personnel, competence level, location, and document readiness. An estimated mobilisation time is given with the quotation."
         },
         {
           "q": "Do technicians bring their own equipment?",
@@ -114,14 +113,14 @@
         },
         {
           "q": "Can technicians travel outside Java?",
-          "a": "Yes, with transport and accommodation agreed in advance."
+          "a": "This can be discussed, with transport and accommodation arranged by agreement."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Tell us about the job",
-      "text": "Send the location, the type of building or asset, and your target dates. We reply with a written quotation, usually the same working day.",
+      "text": "Send the number of personnel, TKPK/TKBT level, type of work, location, and duration. Our team will check availability and prepare a quotation.",
       "button": {
         "label": "Discuss on WhatsApp",
         "href": "#whatsapp"
@@ -129,5 +128,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "Technician Supply"
 }

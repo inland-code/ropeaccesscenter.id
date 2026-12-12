@@ -3,8 +3,8 @@ translationKey: post-industrial-rope-access
 slug: industrial-rope-access-tanks-stacks-towers
 title: "Industrial Rope Access: Tanks, Stacks, Towers, and Steel Structures"
 seo:
-  title: "Industrial Rope Access: Tanks, Stacks & Towers"
-  description: "When rope access fits industrial work: tanks, stacks, towers, and steel structures. Advantages, limits, safety rules, and what asset owners should prepare."
+  title: "Industrial Rope Access for Tanks, Stacks & Towers"
+  description: "When rope access can be used on tanks, stacks, towers, and steel structures. Learn the benefits, limits, and how to prepare a project."
 excerpt: "In plants, power stations, and oil and gas facilities, rope access is often the fastest way to reach inspection points without scaffolding. When the method fits."
 category: layanan
 image: artikel/rope-access-industri-tangki-cerobong-menara.jpg

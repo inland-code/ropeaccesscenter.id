@@ -3,8 +3,8 @@ translationKey: post-work-at-height-permit
 slug: work-at-height-permit
 title: "The Work-at-Height Permit: What It Must Contain and How to Use It"
 seo:
-  title: "Work-at-Height Permit: Contents and How to Use It"
-  description: "A guide to the work-at-height permit to work: required contents, who signs it, weather limits, the rescue plan, and the mistakes we see most often."
+  title: "Work-at-Height Permit: Components and Process"
+  description: "The components of a work-at-height permit: responsible persons, risk assessment, hazard controls, rescue plan, and site coordination."
 excerpt: "A permit is not just a form to sign. Used properly, it forces the team to check everything important before anyone goes up."
 category: kepatuhan
 image: artikel/izin-kerja-di-ketinggian.jpg

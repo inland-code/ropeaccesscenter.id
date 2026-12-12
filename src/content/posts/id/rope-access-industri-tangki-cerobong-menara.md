@@ -3,8 +3,8 @@ translationKey: post-industrial-rope-access
 slug: rope-access-industri-tangki-cerobong-menara
 title: "Rope Access untuk Industri: Tangki, Cerobong, Menara, dan Struktur Baja"
 seo:
-  title: "Rope Access Industri: Tangki, Cerobong & Menara"
-  description: "Kapan rope access dipakai di industri: tangki, cerobong, menara, dan struktur baja. Keunggulan, batasan, persyaratan K3, dan persiapan pemilik aset."
+  title: "Rope Access Industri untuk Tangki, Cerobong & Menara"
+  description: "Kapan rope access dapat digunakan pada tangki, cerobong, menara, dan struktur baja. Pelajari manfaat, batasan, dan persiapan proyek."
 excerpt: "Di pabrik, pembangkit, dan fasilitas migas, rope access sering menjadi cara tercepat menjangkau titik inspeksi tanpa perancah. Ini gambaran kapan metode ini cocok."
 category: layanan
 image: artikel/rope-access-industri-tangki-cerobong-menara.jpg

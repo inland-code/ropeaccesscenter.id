@@ -3,8 +3,8 @@ translationKey: post-suspension-trauma
 slug: suspension-trauma-harness-hang
 title: "Suspension Trauma: The Danger of Hanging Too Long in a Harness and How to Prevent It"
 seo:
-  title: "Suspension Trauma: Why Harness Hangs Must Be Short"
-  description: "What suspension trauma is, the warning signs, why a suspended worker must be brought down within minutes, and first aid in line with OSHA and HSE guidance."
+  title: "Suspension Trauma: The Risk of Hanging in a Harness"
+  description: "The risk of suspension trauma, signs to recognise, prevention, and why rescue planning and trained first aid matter."
 excerpt: "A worker who survives a fall is not necessarily safe. Hanging motionless in a harness can cause fainting within minutes. What every team needs to know."
 category: keselamatan
 image: artikel/suspension-trauma-bahaya-tergantung-di-harness.jpg

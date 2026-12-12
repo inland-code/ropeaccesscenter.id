@@ -3,8 +3,8 @@ translationKey: post-rope-access-knots
 slug: rope-access-knots
 title: "Basic Rope Access Knots: Figure Eight, Butterfly, Fisherman's, and the Stopper Knot"
 seo:
-  title: "Basic Rope Access Knots and What They Are For"
-  description: "The knots used most in rope access: figure eight loop, alpine butterfly, double fisherman's, and the stopper knot at the rope end, plus how to check them."
+  title: "Rope Access Knots: Purpose and Inspection"
+  description: "Knots referred to in rope access practice, what they are used for, their limits, and why training and instructor checks matter."
 excerpt: "Four knots rope access technicians use almost every day, what each one is for, and the checking habits that prevent accidents."
 category: peralatan
 image: artikel/simpul-dasar-rope-access.jpg

@@ -4,7 +4,7 @@ slug: working-at-height-bad-weather
 title: "Working at Height in Rain, Wind, and Lightning: When to Stop"
 seo:
   title: "Working at Height in Rain, Wind & Lightning"
-  description: "Weather risks for work at height and rope access: rain, high wind, lightning, and heat. How to set weather limits and when work must stop."
+  description: "How to assess weather for work at height, set stop-work limits, and make sure safe decisions are made on site."
 excerpt: "Weather is the most underestimated hazard in work at height. The effects of rain, wind, lightning, and heat, and how to set safe limits before starting."
 category: keselamatan
 image: artikel/bekerja-di-ketinggian-saat-cuaca-buruk.jpg

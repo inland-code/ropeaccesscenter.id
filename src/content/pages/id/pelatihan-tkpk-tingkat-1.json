@@ -4,16 +4,16 @@
   "template": "course",
   "contentStatus": "review",
   "seo": {
-    "title": "Pelatihan TKPK Tingkat 1 Akses Tali Kemnaker | RAC",
-    "description": "Pelatihan TKPK Tingkat 1 bersertifikat Kemnaker RI: K3 ketinggian, APD, manuver tali, dan penyelamatan dasar. Tanpa pengalaman sebelumnya. Daftar di RAC."
+    "title": "Pelatihan TKPK Tingkat 1 Kemnaker untuk Akses Tali | RAC",
+    "description": "Pelajari pelatihan TKPK Tingkat 1 untuk kompetensi dasar akses tali: persyaratan peserta, materi, praktik, asesmen, dan pendaftaran."
   },
   "hero": {
     "eyebrow": "Kemnaker RI · TKPK Tingkat 1",
-    "title": "Pelatihan TKPK Tingkat 1 — Teknisi Akses Tali Dasar",
-    "body": "Program awal kerja dengan sistem akses tali sesuai Permenaker No. 9 Tahun 2016: K3 ketinggian, pemeriksaan APD, manuver tali, dan penyelamatan dasar — diakhiri uji kompetensi Kemnaker RI.",
+    "title": "Pelatihan TKPK Tingkat 1 — Kompetensi Dasar Akses Tali",
+    "body": "Program TKPK Tingkat 1 ditujukan bagi peserta yang akan mempelajari dasar keselamatan dan teknik kerja menggunakan sistem akses tali, sesuai Permenaker No. 9 Tahun 2016. Persyaratan peserta dan skema sertifikasi dikonfirmasi sebelum mendaftar.",
     "ctas": [
       {
-        "label": "Daftar via WhatsApp",
+        "label": "Tanyakan jadwal TKPK Tingkat 1",
         "href": "#whatsapp",
         "variant": "whatsapp"
       },
@@ -81,7 +81,7 @@
   "sections": [
     {
       "type": "prose",
-      "body": "## Untuk siapa program ini\n\nProgram ini untuk pekerja yang baru akan bekerja dengan akses tali — teknisi gedung, pekerja perawatan fasad, teknisi menara, welder, atau inspektur — yang perlu menjangkau area yang tidak bisa dicapai perancah atau gondola.\n\n## Mengapa sertifikat Kemnaker\n\n[Permenaker No. 9 Tahun 2016](https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-ketenagakerjaan-nomor-9-tahun-2016) mewajibkan pekerjaan pada ketinggian dilakukan oleh tenaga kerja yang kompeten. Sertifikat dan lisensi K3 dari Kementerian Ketenagakerjaan RI adalah bukti kompetensi yang diakui secara nasional dan diperiksa oleh pengawas ketenagakerjaan, kontraktor, maupun pengelola gedung. Pelajari [skema TKPK dan TKBT](/sertifikasi/) selengkapnya.\n\n## Cara kami melatih\n\nTeori dan praktik dijalankan berdampingan: setiap materi langsung dipraktikkan di ketinggian dengan pengawasan instruktur, lalu diulang sampai benar. Peralatan latihan disediakan; peserta cukup membawa sepatu keselamatan dan pakaian kerja.\n\n## Setelah lulus\n\nSetelah mengumpulkan pengalaman kerja yang cukup, langkah berikutnya adalah [TKPK Tingkat 2](/pelatihan-tkpk-tingkat-2/)."
+      "body": "## Fokus pembelajaran\n\n- Prinsip K3 pekerjaan pada ketinggian dan pengenalan bahaya.\n- Pengenalan, pemeriksaan, dan penggunaan alat pelindung diri serta peralatan akses tali.\n- Dasar sistem tali, manuver, perpindahan, dan posisi kerja sesuai materi resmi.\n- Komunikasi, prosedur kerja, dan pengenalan penyelamatan dasar.\n\n## Siapa yang perlu mengikuti?\n\nProgram ini relevan bagi calon teknisi yang akan menjalankan tugas akses tali pada tingkat dasar, misalnya teknisi gedung, pekerja perawatan fasad, teknisi menara, atau inspektur. Kesesuaian peserta tetap mengikuti persyaratan resmi, termasuk kesehatan kerja dan dokumen administrasi.\n\n## Persiapan peserta\n\nSiapkan identitas, dokumen pendaftaran, surat keterangan sehat bila dipersyaratkan, serta perlengkapan pribadi yang diinformasikan penyelenggara. Jangan berlatih teknik tali secara mandiri tanpa instruktur dan sistem pengamanan yang sesuai. Baca juga [persiapan ikut pelatihan TKPK 1](/persiapan-ikut-pelatihan-tkpk-1/).\n\n## Kelulusan dan dokumen\n\nPenerbitan sertifikat atau lisensi mengikuti kehadiran, pemenuhan persyaratan, hasil asesmen, dan ketentuan Kemnaker RI. Rincian dokumen yang diterima dikonfirmasi sebelum pendaftaran. Pelajari [skema TKPK dan TKBT](/sertifikasi/) selengkapnya.\n\n## Setelah lulus\n\nSetelah mengumpulkan pengalaman kerja yang cukup, langkah berikutnya adalah [TKPK Tingkat 2](/pelatihan-tkpk-tingkat-2/)."
     },
     {
       "type": "lists",
@@ -130,7 +130,7 @@
         },
         {
           "q": "Apa yang diuji untuk TKPK Tingkat 1?",
-          "a": "Uji kompetensi terdiri dari teori dan praktik: pemahaman regulasi K3 ketinggian, pemeriksaan peralatan, teknik kerja sesuai tingkat, dan penyelamatan. Peserta yang lulus menerima sertifikat kompetensi dan lisensi K3 dari Kemnaker RI."
+          "a": "Uji kompetensi terdiri dari teori dan praktik sesuai skema Kemnaker: pemahaman regulasi K3 ketinggian, pemeriksaan peralatan, teknik kerja sesuai tingkat, dan penyelamatan. Sertifikat dan lisensi K3 diterbitkan bagi peserta yang memenuhi persyaratan dan dinyatakan kompeten."
         },
         {
           "q": "Apa beda TKPK Tingkat 1 dengan TKBT Tingkat 1?",
@@ -160,5 +160,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "TKPK Tingkat 1"
 }

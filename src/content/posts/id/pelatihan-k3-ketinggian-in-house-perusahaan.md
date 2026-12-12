@@ -3,8 +3,8 @@ translationKey: post-inhouse-training
 slug: pelatihan-k3-ketinggian-in-house-perusahaan
 title: "Pelatihan K3 Ketinggian In-House untuk Perusahaan: Kapan Tepat dan Cara Menyiapkannya"
 seo:
-  title: "Pelatihan K3 Ketinggian In-House untuk Perusahaan"
-  description: "Kapan pelatihan TKPK/TKBT in-house lebih tepat dari kelas reguler, apa yang perlu disiapkan perusahaan, dan cara mengatur jadwal agar operasional tetap jalan."
+  title: "Pelatihan TKPK & TKBT In-House untuk Perusahaan"
+  description: "Pertimbangan memilih pelatihan K3 ketinggian in-house: jumlah peserta, lokasi, fasilitas, jadwal, persyaratan, dan koordinasi operasional."
 excerpt: "Butuh sertifikasi untuk banyak pekerja sekaligus? Pelatihan in-house bisa lebih efisien. Ini kapan memilihnya, apa yang perlu disiapkan, dan bagaimana prosesnya."
 category: sertifikasi
 image: artikel/pelatihan-k3-ketinggian-in-house-perusahaan.jpg

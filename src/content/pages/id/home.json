@@ -5,20 +5,20 @@
   "contentStatus": "review",
   "seo": {
     "title": "Pelatihan TKPK & TKBT Kemnaker dan Jasa Rope Access | RAC",
-    "description": "Pelatihan dan sertifikasi K3 kerja di ketinggian dari Kemnaker RI — TKPK (akses tali) dan TKBT (bangunan tinggi) — serta jasa rope access untuk gedung dan industri."
+    "description": "Pelatihan K3 kerja di ketinggian TKPK dan TKBT serta jasa rope access untuk inspeksi, perawatan fasad, perbaikan, dan standby rescue. Konsultasikan kebutuhan Anda."
   },
   "hero": {
-    "eyebrow": "Akses Aman. Standar Lebih Tinggi.",
+    "eyebrow": "Pelatihan K3 dan layanan rope access untuk pekerjaan di ketinggian",
     "title": "Kami Melatih. Kami Mengerjakan.",
-    "body": "Pelatihan dan sertifikasi K3 kerja di ketinggian dari Kemnaker RI — TKPK untuk akses tali dan TKBT untuk bangunan tinggi — serta jasa rope access untuk gedung dan industri.",
+    "body": "RAC membantu perusahaan meningkatkan kompetensi tenaga kerja sekaligus menangani kebutuhan akses di gedung dan fasilitas industri. Mulai dari pelatihan TKPK/TKBT hingga inspeksi, perawatan, dan dukungan penyelamatan, dengan perencanaan kerja dan dokumentasi yang jelas.",
     "ctas": [
       {
-        "label": "Jelajahi pelatihan",
+        "label": "Lihat program pelatihan",
         "href": "training",
         "variant": "dark"
       },
       {
-        "label": "Layanan industri",
+        "label": "Konsultasi layanan",
         "href": "services",
         "variant": "outline"
       }
@@ -36,7 +36,7 @@
         {
           "icon": "certificate",
           "title": "Sertifikat Kemnaker RI",
-          "text": "Sertifikat & lisensi K3 sesuai Permenaker 9/2016."
+          "text": "Pelatihan TKPK & TKBT dengan sertifikat dan lisensi K3 Kemnaker RI."
         },
         {
           "icon": "helmet",
@@ -54,7 +54,7 @@
       "type": "page-cards",
       "eyebrow": "Pelatihan",
       "title": "Program Sertifikasi Kemnaker RI",
-      "intro": "TKPK Tingkat 1–3 untuk akses tali dan TKBT Tingkat 1–2 untuk bangunan tinggi — dari nol pengalaman hingga supervisor.",
+      "intro": "TKPK Tingkat 1–3 untuk kompetensi pekerjaan dengan metode akses tali dan TKBT Tingkat 1–2 untuk pekerjaan pada bangunan dan struktur tinggi. Tersedia kelas reguler dan in-house sesuai ketersediaan program.",
       "of": "course",
       "featuredOnly": true,
       "limit": 4,
@@ -67,7 +67,7 @@
       "type": "page-cards",
       "eyebrow": "Layanan",
       "title": "Jasa Rope Access untuk Gedung & Industri",
-      "intro": "Dikerjakan teknisi bersertifikat Kemnaker, dengan penilaian risiko dan rencana penyelamatan di setiap pekerjaan.",
+      "intro": "Inspeksi visual dan dukungan NDT, pembersihan kaca dan perawatan fasad, perbaikan di ketinggian, standby rescue, serta penyediaan teknisi. Setiap pekerjaan dimulai dari penilaian risiko, metode kerja, dan rencana penyelamatan.",
       "of": "service",
       "cta": {
         "label": "Semua layanan",
@@ -77,8 +77,8 @@
     {
       "type": "value-cards",
       "eyebrow": "Tentang Kami",
-      "title": "Keselamatan adalah prioritas, keunggulan adalah standar.",
-      "intro": "Rope Access Center (RAC) adalah brand pelatihan dan jasa akses tali dari grup Inland. Sejak 2024 kami menyelenggarakan pelatihan K3 kerja di ketinggian bersertifikat Kemnaker RI, sekaligus mengerjakan pekerjaan di ketinggian untuk gedung dan industri.",
+      "title": "Dua kebutuhan, satu fokus: keselamatan",
+      "intro": "Rope Access Center (RAC) adalah brand pelatihan dan jasa akses tali dari grup Inland. Sejak 2024 kami menyelenggarakan pelatihan K3 kerja di ketinggian bersertifikat Kemnaker RI, dan kami menggabungkannya dengan pengalaman mengerjakan pekerjaan akses tali. Kami membantu perusahaan menyiapkan personel dan merencanakan pekerjaan sesuai ruang lingkup, kondisi lokasi, serta persyaratan K3 yang berlaku.",
       "items": [
         {
           "icon": "shield-check",
@@ -96,6 +96,33 @@
           "icon": "users",
           "title": "Pengalaman Lapangan",
           "text": "Tim yang sehari-hari mengerjakan perawatan gedung bersama Inland — yang kami ajarkan adalah yang kami kerjakan.",
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "type": "value-cards",
+      "eyebrow": "Cara kerja",
+      "title": "Bagaimana pekerjaan dimulai",
+      "items": [
+        {
+          "title": "1. Diskusi kebutuhan",
+          "text": "Membahas kebutuhan, lokasi, aset, dan target waktu.",
+          "bullets": []
+        },
+        {
+          "title": "2. Peninjauan awal",
+          "text": "Meninjau ruang lingkup serta kondisi akses.",
+          "bullets": []
+        },
+        {
+          "title": "3. Rencana kerja",
+          "text": "Menyusun metode kerja, penilaian risiko, dan rencana penyelamatan sesuai kebutuhan proyek.",
+          "bullets": []
+        },
+        {
+          "title": "4. Penawaran & pelaksanaan",
+          "text": "Penawaran tertulis, persetujuan, lalu pelaksanaan dan dokumentasi pekerjaan.",
           "bullets": []
         }
       ]
@@ -135,8 +162,8 @@
     {
       "type": "cta",
       "eyebrow": "Siap membawa tim Anda ke tingkat berikutnya?",
-      "title": "Mari bangun pekerjaan di ketinggian yang lebih aman.",
-      "text": "Pelatihan bersertifikat Kemnaker untuk tim Anda, atau tim rope access untuk pekerjaan di ketinggian — kami balas pada hari kerja yang sama.",
+      "title": "Ceritakan kebutuhan pelatihan atau pekerjaan Anda",
+      "text": "Sertakan jenis pekerjaan, lokasi, jumlah peserta atau area aset, serta target waktu agar tim kami dapat mengarahkan konsultasi dan menyiapkan penawaran.",
       "button": {
         "label": "Konsultasi via WhatsApp",
         "href": "#whatsapp"
@@ -144,5 +171,5 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12"
 }

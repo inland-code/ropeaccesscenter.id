@@ -3,8 +3,8 @@ translationKey: post-rope-rescue-basics
 slug: dasar-penyelamatan-rekan-di-tali
 title: "Dasar Penyelamatan Rekan di Tali: Dari Penurunan dari Atas hingga Pick-off"
 seo:
-  title: "Dasar Penyelamatan Rope Access: Lowering & Pick-off"
-  description: "Mengenal pilihan penyelamatan di rope access: urutan prioritas, penurunan dari angkur, pick-off oleh rekan, peralatan, dan mengapa harus dilatih rutin."
+  title: "Dasar Penyelamatan dalam Rope Access | RAC"
+  description: "Kenali prinsip perencanaan penyelamatan rope access, peran tim, kesiapan alat, komunikasi, dan pentingnya latihan sesuai skenario lokasi."
 excerpt: "Saat teknisi tak sadar di tali, tim harus menurunkannya dalam hitungan menit. Mengenal pilihan penyelamatan, dari yang paling sederhana hingga pick-off."
 category: keselamatan
 image: artikel/dasar-penyelamatan-rekan-di-tali.jpg

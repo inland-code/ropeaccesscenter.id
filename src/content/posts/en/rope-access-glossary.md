@@ -3,8 +3,8 @@ translationKey: post-glossary
 slug: rope-access-glossary
 title: "Rope Access Glossary: 30 Key Terms from Anchor to Y-Hang"
 seo:
-  title: "Rope Access Glossary: 30 Key Terms Explained"
-  description: "A glossary of rope access and work-at-height terms: anchor, rebelay, descender, ascender, backup device, TKPK, TKBT, K3 licence, and more, explained simply."
+  title: "Rope Access and Work-at-Height Glossary"
+  description: "Key rope access and work-at-height terms, from anchors and descenders to TKPK, TKBT, and safety devices."
 excerpt: "New to rope access? The terms technicians, supervisors, and HSE teams use most, explained briefly in plain language."
 category: sertifikasi
 image: artikel/istilah-rope-access.jpg

@@ -5,12 +5,12 @@
   "contentStatus": "review",
   "seo": {
     "title": "Standby Rescue & Rescue Planning at Height | RAC",
-    "description": "Kemnaker-certified standby rescue teams for work at height, writing and proving rescue plans, and on-site work-at-height safety support."
+    "description": "Standby rescue support for work at height, including review of emergency scenarios and rescue plans to suit the site conditions and project needs."
   },
   "hero": {
     "eyebrow": "Industrial Services",
-    "title": "Standby Rescue & Work-at-Height Rescue Planning",
-    "body": "A rescue team on standby during work at height, writing and proving rescue plans, and on-site height safety support — so every job has an answer if something goes wrong.",
+    "title": "Standby Rescue and Rescue Planning for Work at Height",
+    "body": "RAC helps companies prepare standby rescue personnel and rescue plans for work at height. Team make-up, equipment, and scenarios are set based on a site and job risk assessment.",
     "ctas": [
       {
         "label": "Request a quotation",
@@ -26,12 +26,12 @@
   },
   "card": {
     "icon": "lifebuoy",
-    "summary": "A rescue team on standby during work at height, writing and proving rescue plans, and on-site height safety support — so every job has an answer if something goes wrong."
+    "summary": "Standby rescue personnel and preparation or review of rescue plans for work at height, based on a site and risk assessment."
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## Why a rescue plan must be proven\n\nA worker hanging unconscious in a harness must be brought down within minutes. Relying on help from off site is almost always too slow. Every job at height therefore needs a rescue plan written for that site and already drilled — we cover this in our article [an untested rescue plan is not a plan](/en/tested-rescue-plan/).\n\n## What we do on site\n\nOur standby team arrives with inspected rescue equipment, joins the daily briefing with your workers, and is ready to act throughout the job. We can also test your existing rescue plan and recommend improvements.\n\n## Work-at-height safety support\n\nFor contractors and site owners, we help prepare work-at-height safety documents — risk assessments, permits to work, and checklists — in line with Ministry of Manpower Regulation 9/2016."
+      "body": "## A plan must fit the site\n\nA rescue plan needs to consider the access configuration, number of workers, likely emergencies, evacuation routes, available equipment, communication, access to medical services, and coordination with the site’s emergency team. We explain why in [a rescue plan must be tested](/en/tested-rescue-plan/).\n\n## Service limits\n\nStandby rescue does not replace the company’s own emergency response system or the employer’s duty to control risk. Roles, command, standby hours, area coverage, and escalation procedures are set in writing.\n\n## Information for a quotation\n\nSend the main work method, height and site layout, number of workers, job duration, risk scenarios, site emergency procedures, and the client’s HSE requirements."
     },
     {
       "type": "lists",
@@ -42,12 +42,10 @@
           "icon": "clipboard",
           "title": "Scope of work",
           "items": [
-            "Standby rescue team during work at height",
-            "Site-specific rescue plans",
-            "Rescue drills with your team",
-            "Rescue equipment supply",
-            "Support with height safety documents and permits",
-            "Daily safety briefings (toolbox talks)"
+            "Review of emergency scenarios relevant to the work",
+            "Preparing or reviewing a rescue plan",
+            "Standby rescue personnel on site for the agreed period",
+            "Rescue drills or plan testing where in scope"
           ]
         },
         {
@@ -65,10 +63,10 @@
           "icon": "check-circle",
           "title": "What you receive",
           "items": [
-            "A written rescue plan for your site",
-            "Drill records and rescue times",
-            "A Kemnaker-certified standby team",
-            "Daily reports during the assignment"
+            "Written rescue plan for the site",
+            "Drill records where in scope",
+            "Standby personnel with the agreed competence",
+            "Reports during the assignment"
           ]
         }
       ]
@@ -90,7 +88,7 @@
         },
         {
           "title": "3. Delivery",
-          "text": "A team of Kemnaker-certified technicians works with a supervisor on site; the area below the work zone is secured.",
+          "text": "Rope access technicians work within their competence and assigned role, with a supervisor on site; the area below the work is secured.",
           "bullets": []
         },
         {
@@ -107,22 +105,22 @@
       "items": [
         {
           "q": "When does a project need standby rescue?",
-          "a": "Every job at height needs on-site rescue capability. Standby rescue is most needed when the working team has no competent rescuer of its own, or for high-risk work such as shutdowns and high-rise construction."
+          "a": "Every job at height needs rescue capability on site. Standby rescue is considered when the work team lacks competent rescue personnel, or for higher-risk work based on the site assessment."
         },
         {
-          "q": "Can you test our existing rescue plan?",
-          "a": "Yes. We run it on the actual site with the equipment available, time it, and give written recommendations."
+          "q": "Can you review our existing rescue plan?",
+          "a": "This can be discussed. Review and drills follow the agreed scope, and improvement recommendations are given in writing."
         },
         {
           "q": "How long can the standby team stay?",
-          "a": "Flexibly — daily, weekly, or for the whole project, matched to your schedule."
+          "a": "It is set around your work schedule, for example daily, weekly, or for the duration of the project."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Tell us about the job",
-      "text": "Send the location, the type of building or asset, and your target dates. We reply with a written quotation, usually the same working day.",
+      "text": "Send the location, building or asset type, photos of the work area, and target dates. Our team will review your needs and prepare a written quotation.",
       "button": {
         "label": "Discuss on WhatsApp",
         "href": "#whatsapp"
@@ -130,5 +128,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "Standby Rescue"
 }

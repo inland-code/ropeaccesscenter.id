@@ -3,8 +3,8 @@ translationKey: post-rope-rescue-basics
 slug: rope-access-rescue-basics
 title: "Rope Rescue Basics: From Lowering from Above to the Pick-off"
 seo:
-  title: "Rope Access Rescue Basics: Lowering & Pick-off"
-  description: "An introduction to rope access rescue options: order of priority, lowering from the anchor, the colleague pick-off, equipment, and why regular drills matter."
+  title: "Rescue Basics in Rope Access | RAC"
+  description: "The principles of rope access rescue planning, team roles, equipment readiness, communication, and why drills must match site scenarios."
 excerpt: "When a technician is unconscious on the rope, the team must bring them down in minutes. The rescue options, from the simplest to the pick-off."
 category: keselamatan
 image: artikel/dasar-penyelamatan-rekan-di-tali.jpg

@@ -3,8 +3,8 @@ translationKey: post-tkbt-1-vs-2
 slug: tkbt-level-1-vs-level-2
 title: "TKBT Level 1 vs Level 2: Roles, Requirements, and When to Step Up"
 seo:
-  title: "TKBT Level 1 vs Level 2: Roles, Requirements & Path"
-  description: "How Kemnaker TKBT Level 1 and Level 2 certification for high-structure workers differ: roles on site, requirements, course content, and when to step up."
+  title: "TKBT Level 1 vs Level 2: The Differences | RAC"
+  description: "Compare TKBT Levels 1 and 2 by role, competence, prerequisites, content, and responsibilities under the applicable scheme."
 excerpt: "Two Kemnaker certification grades for workers who climb towers, steel frames, and scaffolds. How they differ, and when it is time to move up to Level 2."
 category: sertifikasi
 image: artikel/perbedaan-tkbt-1-dan-tkbt-2.jpg

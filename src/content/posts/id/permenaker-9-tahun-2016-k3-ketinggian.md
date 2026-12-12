@@ -3,8 +3,8 @@ translationKey: post-permenaker-9-2016
 slug: permenaker-9-tahun-2016-k3-ketinggian
 title: "Permenaker 9 Tahun 2016: Ringkasan Aturan K3 Pekerjaan di Ketinggian"
 seo:
-  title: "Permenaker 9 Tahun 2016: Ringkasan K3 Kerja di Ketinggian"
-  description: "Ringkasan Permenaker No. 9 Tahun 2016 tentang K3 pekerjaan pada ketinggian: lima persyaratan wajib, kompetensi TKBT dan TKPK, serta kewajiban pengusaha."
+  title: "Permenaker 9 Tahun 2016: K3 Pekerjaan di Ketinggian"
+  description: "Ringkasan topik penting Permenaker No. 9 Tahun 2016 tentang K3 pekerjaan pada ketinggian. Periksa naskah resmi untuk penerapan dan pembaruan."
 excerpt: "Aturan utama kerja di ketinggian di Indonesia, diringkas dalam bahasa lapangan: lima persyaratan wajib, siapa yang harus kompeten, dan apa artinya bagi pengusaha."
 category: kepatuhan
 image: artikel/permenaker-9-tahun-2016-k3-ketinggian.jpg

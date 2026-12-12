@@ -3,8 +3,8 @@ translationKey: post-audit-checklist
 slug: work-at-height-audit-checklist
 title: "A Checklist Before the Auditor Arrives: Work-at-Height Compliance"
 seo:
-  title: "Work-at-Height Audit Checklist Before the Auditor Arrives"
-  description: "A work-at-height HSE document checklist for client audits and labour inspections, with the findings that come up most often."
+  title: "Work-at-Height K3 Audit Document Checklist"
+  description: "Preparing work-at-height K3 documents for a client audit or inspection: competence, permits, risk assessment, equipment, and rescue plan."
 excerpt: "Nine documents that are almost always requested, and the three that are most often not ready."
 category: kepatuhan
 image: artikel/kesiapan-audit-k3-ketinggian.jpg

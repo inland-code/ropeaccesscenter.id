@@ -3,8 +3,8 @@ translationKey: post-ppe-inspection
 slug: rope-access-ppe-inspection
 title: "Inspecting Rope Access PPE: What the Eye Sees, What the Record Misses"
 seo:
-  title: "Inspecting Rope Access PPE: What Records Miss"
-  description: "A practical guide to rope access PPE inspection: daily checks, six-monthly inspections, retirement criteria, and keeping an equipment history."
+  title: "How to Inspect Rope Access PPE: A Basic Checklist"
+  description: "Principles of rope access PPE inspection, keeping history records, quarantining doubtful equipment, and following manufacturer instructions."
 excerpt: "The pre-use check is only half the job. The other half is the history that tells you when a piece of kit must retire."
 category: peralatan
 image: artikel/memeriksa-apd-akses-tali.jpg

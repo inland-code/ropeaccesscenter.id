@@ -3,8 +3,8 @@ translationKey: post-anchor-points
 slug: rope-access-anchor-points
 title: "Rope Access Anchor Points: Requirements, Types, and How to Choose Them"
 seo:
-  title: "Rope Access Anchor Points: Requirements & Types"
-  description: "A guide to anchor points for rope access and work at height: anchor types, strength under EN 795, separate anchors for both ropes, and common mistakes."
+  title: "Rope Access Anchor Points: Planning & Inspection"
+  description: "What to consider when planning rope access anchor points: the base structure, design, inspection, documentation, and relevant standards."
 excerpt: "Every rope access system depends on its anchors. The main types, what strength the standard asks for, and the rigging mistakes we see most often."
 category: keselamatan
 image: artikel/titik-angkur-rope-access.jpg

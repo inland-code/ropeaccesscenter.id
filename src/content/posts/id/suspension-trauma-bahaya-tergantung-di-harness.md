@@ -3,8 +3,8 @@ translationKey: post-suspension-trauma
 slug: suspension-trauma-bahaya-tergantung-di-harness
 title: "Suspension Trauma: Bahaya Tergantung Terlalu Lama di Harness dan Cara Mencegahnya"
 seo:
-  title: "Suspension Trauma: Bahaya Tergantung Lama di Harness"
-  description: "Apa itu suspension trauma, tanda-tandanya, mengapa korban harus diturunkan dalam hitungan menit, dan pertolongan pertama sesuai panduan OSHA dan HSE."
+  title: "Suspension Trauma: Risiko Tergantung pada Harness"
+  description: "Penjelasan risiko suspension trauma, tanda yang perlu dikenali, pencegahan, dan pentingnya rencana penyelamatan serta pertolongan sesuai pelatihan."
 excerpt: "Pekerja yang selamat dari jatuh belum tentu aman. Tergantung tak bergerak di harness bisa membuat pingsan dalam hitungan menit. Ini yang perlu diketahui setiap tim."
 category: keselamatan
 image: artikel/suspension-trauma-bahaya-tergantung-di-harness.jpg

@@ -3,8 +3,8 @@ translationKey: post-verify-certificate
 slug: verify-work-at-height-certificate
 title: "How to Verify a Work-at-Height K3 Certificate and License"
 seo:
-  title: "How to Verify a Work-at-Height K3 Certificate"
-  description: "A guide to checking TKPK or TKBT K3 certificates and licenses in Indonesia: documents to request, data to match, red flags, and where to confirm."
+  title: "How to Check a Work-at-Height Certificate | TKPK & TKBT"
+  description: "Check work-at-height certificates and licences through the issuer, identity, scheme, document number, validity, and official verification channels."
 excerpt: "Before assigning a technician to work at height, make sure their K3 certificate and license are genuine and valid. Practical steps any company can take."
 category: kepatuhan
 image: artikel/cara-cek-keaslian-sertifikat-k3-ketinggian.jpg

@@ -4,13 +4,13 @@
   "template": "service",
   "contentStatus": "review",
   "seo": {
-    "title": "Rope Access Glass Cleaning & Façade Maintenance | RAC",
-    "description": "Glass cleaning, sealant replacement, and façade maintenance for high-rise buildings by rope access: no gondola, fast set-up, Kemnaker-certified technicians."
+    "title": "Glass Cleaning & Building Facade Maintenance | RAC",
+    "description": "Glass cleaning, sealant inspection, and building facade maintenance by rope access. Discuss the building’s condition, work area, and schedule."
   },
   "hero": {
     "eyebrow": "Industrial Services",
-    "title": "Building Glass Cleaning & Façade Maintenance",
-    "body": "Glass cleaning, sealant replacement, repairs, and repainting for multi-storey façades by rope access — reaching areas a gondola cannot, with no permanent installation.",
+    "title": "Glass Cleaning and Building Facade Maintenance by Rope Access",
+    "body": "RAC supports glass cleaning and facade maintenance on multi-storey buildings. The access method is chosen after the building’s condition, anchor points, surroundings, and scope of work have been reviewed.",
     "ctas": [
       {
         "label": "Request a quotation",
@@ -26,12 +26,12 @@
   },
   "card": {
     "icon": "building",
-    "summary": "Glass cleaning, sealant replacement, repairs, and repainting for multi-storey façades by rope access — reaching areas a gondola cannot, with no permanent installation."
+    "summary": "Glass cleaning, sealant inspection, and facade maintenance on multi-storey buildings by rope access, after the building and anchor points are reviewed."
   },
   "sections": [
     {
       "type": "prose",
-      "body": "## Why rope access for façades\n\nA gondola needs rails and a permanent rooftop installation, and often cannot reach façade recesses, canopies, or narrow elevations. Rope access only needs suitable anchor points: systems are rigged within hours, move quickly between elevations, and disturb occupants no longer than necessary.\n\n## Protecting occupants and pedestrians\n\nThe area below the work zone is cordoned off and signed, tools are tethered against drops, and every team works with a supervisor and a rescue plan. For fully occupied buildings, work can be scheduled outside peak hours.\n\n## Planned maintenance\n\nGlass cleaned regularly and sealant replaced on time prevent permanent staining, water ingress, and frame damage. We can set up a planned maintenance schedule — monthly, quarterly, or yearly — to suit the building.\n\n## Part of the Inland group\n\nRAC is part of the Inland group. For wider building care — from [building glass cleaning](https://inland.co.id/en/building-glass-cleaning-services/) to [building maintenance](https://inland.co.id/en/building-maintenance-services/) and renovation — the Inland and RAC teams work together to the same safety standard."
+      "body": "## Method and controls\n\nBefore work starts, the team reviews roof access, anchor points, weather, public areas below the work, dropped-object risk, exclusion zones, and emergency procedures. Rope access is not automatically suitable for every facade.\n\n## Maintenance schedule\n\nCleaning frequency depends on the building type, environmental exposure, facade material, and the owner’s maintenance standards. RAC can help define a recurring scope of work after a survey.\n\n## Information for a quotation\n\nSend the building address, height and shape, facade type, approximate area, photos, roof access, and preferred schedule.\n\n## Part of the Inland group\n\nRAC is part of the Inland group. For wider building care, such as [building glass cleaning](https://inland.co.id/en/building-glass-cleaning-services/), [building maintenance](https://inland.co.id/en/building-maintenance-services/), and renovation, contact Inland."
     },
     {
       "type": "lists",
@@ -42,12 +42,10 @@
           "icon": "clipboard",
           "title": "Scope of work",
           "items": [
-            "Cleaning glass and ACP/composite panels",
-            "Replacing and re-sealing glazing and façade joints",
-            "Façade repair and repainting",
-            "Treating leaks and waterproofing external walls",
-            "Cleaning gutters, canopies, and skylights",
-            "Visual façade inspection with photo records"
+            "Cleaning glass and facade elements to suit the material and approved method",
+            "Visual inspection of sealant and facade joints",
+            "Sealant replacement or minor repairs where in scope",
+            "Painting or maintenance of facade elements to the project specification"
           ]
         },
         {
@@ -105,7 +103,7 @@
         },
         {
           "title": "3. Delivery",
-          "text": "A team of Kemnaker-certified technicians works with a supervisor on site; the area below the work zone is secured.",
+          "text": "Rope access technicians work within their competence and assigned role, with a supervisor on site; the area below the work is secured.",
           "bullets": []
         },
         {
@@ -122,26 +120,26 @@
       "items": [
         {
           "q": "How often should building glass be cleaned?",
-          "a": "Typically every 3–6 months, depending on location, pollution, and glass type. Buildings near main roads or industrial areas usually need it more often. We can recommend a schedule after seeing the building."
+          "a": "It depends on the building type, environmental exposure, facade material, and the owner’s maintenance standards. Buildings near main roads or industrial areas usually need it more often. A schedule is recommended after a survey."
         },
         {
-          "q": "Is rope access as safe as a gondola?",
-          "a": "Rope access uses two independent rope systems — a working line and a safety line — so the failure of one does not result in a fall. With certified technicians, a rescue plan, and equipment checked every day, it is a very safe method for façade work."
+          "q": "How is rope access safety controlled?",
+          "a": "Rope access uses two independent rope systems (working and safety lines), personnel matched to their competence, inspected equipment, exclusion zones below, and a rescue plan. Suitability is still assessed for each building."
         },
         {
           "q": "Does the area below have to be closed?",
-          "a": "The area directly below the work zone is cordoned off while work is under way. The cordon moves with the team, so the building stays accessible."
+          "a": "The area below the work point is cordoned off while work is under way. The size and movement of the cordon are agreed with building management."
         },
         {
           "q": "Can you work outside office hours?",
-          "a": "Yes. For busy buildings, work can be scheduled early in the morning, at weekends, or outside operating hours, as long as weather and light are safe."
+          "a": "This can be discussed. For busy buildings, work can be scheduled outside peak hours where weather, lighting, and building rules allow."
         }
       ]
     },
     {
       "type": "cta",
       "title": "Tell us about the job",
-      "text": "Send the location, the type of building or asset, and your target dates. We reply with a written quotation, usually the same working day.",
+      "text": "Send the location, building or asset type, photos of the work area, and target dates. Our team will review your needs and prepare a written quotation.",
       "button": {
         "label": "Discuss on WhatsApp",
         "href": "#whatsapp"
@@ -149,5 +147,6 @@
       "tone": "brand"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-12",
+  "navLabel": "Facade Maintenance"
 }

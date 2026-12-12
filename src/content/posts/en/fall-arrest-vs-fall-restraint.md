@@ -3,8 +3,8 @@ translationKey: post-fall-arrest-vs-restraint
 slug: fall-arrest-vs-fall-restraint
 title: "Fall Arrest, Fall Restraint, and Work Positioning: What Is the Difference?"
 seo:
-  title: "Fall Arrest vs Fall Restraint vs Work Positioning"
-  description: "The difference between fall arrest, fall restraint, and work positioning: how each works, when to use it, fall clearance, and the order of risk control."
+  title: "Fall Arrest, Fall Restraint and Work Positioning Explained"
+  description: "Understand the difference between fall arrest, fall restraint, and work positioning: what each system is for, its limits, and choosing by risk assessment."
 excerpt: "Three fall protection terms that are often confused. Which one prevents a fall, which one stops a fall, and why the order matters."
 category: keselamatan
 image: artikel/fall-arrest-vs-fall-restraint.jpg

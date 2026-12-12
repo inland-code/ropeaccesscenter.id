@@ -3,8 +3,8 @@ translationKey: post-prepare-tkpk-1
 slug: preparing-for-tkpk-level-1-training
 title: "Preparing for TKPK Level 1 Training: Requirements, Fitness, and What to Bring"
 seo:
-  title: "Preparing for TKPK Level 1: Requirements & Kit"
-  description: "How to prepare for Kemnaker TKPK Level 1 rope access training: requirements, medical certificate, light fitness, personal kit, and what to expect."
+  title: "Preparing for TKPK Level 1 Training | RAC"
+  description: "Preparing for TKPK Level 1: participant requirements, administrative documents, health, personal kit, and what the training involves."
 excerpt: "First rope access course? This preparation makes five days of TKPK Level 1 training easier and the results better."
 category: sertifikasi
 image: artikel/persiapan-ikut-pelatihan-tkpk-1.jpg

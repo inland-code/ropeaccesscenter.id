@@ -3,8 +3,8 @@ translationKey: post-fall-arrest-vs-restraint
 slug: fall-arrest-vs-fall-restraint
 title: "Fall Arrest, Fall Restraint, dan Work Positioning: Apa Bedanya?"
 seo:
-  title: "Fall Arrest, Fall Restraint & Work Positioning: Bedanya"
-  description: "Perbedaan fall arrest, fall restraint, dan work positioning: cara kerja, kapan dipakai, jarak bebas jatuh, dan urutan pengendalian risiko jatuh."
+  title: "Fall Arrest vs Fall Restraint vs Work Positioning"
+  description: "Pahami perbedaan fall arrest, fall restraint, dan work positioning, termasuk tujuan sistem, batas penggunaan, dan pemilihan berdasarkan penilaian risiko."
 excerpt: "Tiga istilah yang sering tertukar dalam perlindungan jatuh. Mana yang mencegah jatuh, mana yang menahan jatuh, dan mengapa urutannya penting."
 category: keselamatan
 image: artikel/fall-arrest-vs-fall-restraint.jpg

@@ -3,8 +3,8 @@ translationKey: post-career-map
 slug: rope-access-career-indonesia
 title: "The Rope Access Career Ladder in Indonesia: From TKPK 1 to TKPK 3"
 seo:
-  title: "Rope Access Career Ladder in Indonesia: TKPK 1 to 3"
-  description: "A career map for rope access technicians in Indonesia: Kemnaker TKPK certification levels, the hours to log, roles on site, and the extra skills employers look for."
+  title: "Rope Access Technician Careers in Indonesia: The TKPK Path"
+  description: "Learn about the rope access technician career path: building competence, work experience, responsibilities, and supporting skills."
 excerpt: "From beginner to supervisor: certification levels, the experience to build up, and the extra skills that make a rope access technician in demand."
 category: karier
 image: artikel/karier-akses-tali-indonesia.jpg

@@ -3,8 +3,8 @@ translationKey: post-rope-access-vs-scaffolding
 slug: rope-access-vs-scaffolding-inspection-cost
 title: "Recalculating Inspection Cost: Rope Access versus Scaffolding"
 seo:
-  title: "Inspection Cost: Rope Access vs Scaffolding"
-  description: "A cost analysis of rope access versus scaffolding for inspection, covering downtime, risk exposure, and erection time that comparisons usually miss."
+  title: "Rope Access vs Scaffolding for Inspection: Cost & Time"
+  description: "Weigh the total cost of inspection by rope access or scaffolding, including mobilisation, set-up time, access, operational disruption, and risk."
 excerpt: "An honest cost comparison does not stop at the scaffold hire rate. Three cost lines are almost always left out of the calculation."
 category: layanan
 image: artikel/inspeksi-tanpa-perancah.jpg

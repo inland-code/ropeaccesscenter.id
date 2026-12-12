@@ -3,8 +3,8 @@ translationKey: post-rope-care
 slug: perawatan-tali-rope-access
 title: "Perawatan Tali Rope Access: Cara Mencuci, Menyimpan, dan Kapan Tali Harus Pensiun"
 seo:
-  title: "Perawatan Tali Rope Access dan Kapan Harus Pensiun"
-  description: "Cara merawat tali kernmantle rope access: pemeriksaan raba, mencuci yang benar, penyimpanan jauh dari UV, dan tanda tali harus dipensiunkan."
+  title: "Perawatan Tali Rope Access: Inspeksi & Pensiun"
+  description: "Panduan umum perawatan tali rope access, pemeriksaan sebelum dan sesudah penggunaan, penyimpanan, pencatatan, serta kriteria karantina alat."
 excerpt: "Tali adalah nyawa teknisi akses tali. Cara memeriksa, mencuci, dan menyimpan tali dengan benar, serta tanda-tanda tali harus segera dipensiunkan."
 category: peralatan
 image: artikel/perawatan-tali-rope-access.jpg

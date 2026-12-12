@@ -3,8 +3,8 @@ translationKey: post-choose-training-provider
 slug: cara-memilih-tempat-pelatihan-rope-access
 title: "Cara Memilih Tempat Pelatihan Rope Access yang Resmi: 7 Hal yang Perlu Dicek"
 seo:
-  title: "Cara Memilih Tempat Pelatihan Rope Access yang Resmi"
-  description: "Tujuh hal yang perlu dicek sebelum mendaftar pelatihan rope access: sertifikat Kemnaker, PJK3, instruktur, fasilitas, praktik penyelamatan, dan biaya total."
+  title: "Cara Memilih Tempat Pelatihan Rope Access yang Tepat"
+  description: "Hal yang perlu diperiksa sebelum memilih pelatihan rope access: legalitas penyelenggara, skema, instruktur, fasilitas, praktik, dan biaya."
 excerpt: "Sertifikat yang tidak diakui sama dengan tidak bersertifikat. Tujuh hal yang perlu Anda cek sebelum membayar pelatihan rope access atau kerja di ketinggian."
 category: sertifikasi
 image: artikel/cara-memilih-tempat-pelatihan-rope-access.jpg
